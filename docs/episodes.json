@@ -1,5 +1,18 @@
 [
   {
+    "id": "2026-11-29-am",
+    "date": "2026-11-29",
+    "slot": "am",
+    "title": "晨报 · 科技研发早报",
+    "notes": "欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。\n\n1. Show HN: Venndetta, daily Venn diagram puzzles about real-world data（来源：Hacker News）\n   https://trost.co/venndetta/\n\n2. Show HN: I made a tiny live replica of SFO（来源：Hacker News）\n   https://tinysfo.com/\n\n3. Gmail \"Send as\" ends January 2027（来源：Hacker News）\n   https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing\n\n4. M 5.0 earthquake - 5 km SW of Manhattan Beach, CA（来源：Hacker News）\n   https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive\n\n5. Physics Breakthrough Simulator（来源：Hacker News）\n   https://pages.ethanmdavidson.com/ai-physics-breakthrough\n\n6. Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run（来源：Hacker News）\n   https://github.com/RiccardoSottini/AffrescoUI\n\n7. Show HN: Luciole Mono – terminal font designed for legibility（来源：Hacker News）\n   https://scriptor-pro.github.io/luciole-mono/",
+    "script": "欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。\n第1条，来自Hacker News。Show HN: Venndetta, daily Venn diagram puzzles about real-world data。\nHi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats and data! Please ch。\n第2条，来自Hacker News。Show HN: I made a tiny live replica of SFO。\nHey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up。\n第3条，来自Hacker News。Gmail \"Send as\" ends January 2027。\nArticle URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 166 # Comments: 121。\n第4条，来自Hacker News。M 5.0 earthquake - 5 km SW of Manhattan Beach, CA。\nArticle URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive Comments URL: https://news.ycombinator.com/item?id=50680175 Points: 114 # Comments: 48。\n第5条，来自Hacker News。Physics Breakthrough Simulator。\nArticle URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough Comments URL: https://news.ycombinator.com/item?id=50678273 Points: 139 # Comments: 54。\n第6条，来自Hacker News。Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run。\nArticle URL: https://github.com/RiccardoSottini/AffrescoUI Comments URL: https://news.ycombinator.com/item?id=50677861 Points: 79 # Comments: 68。\n第7条，来自Hacker News。Show HN: Luciole Mono – terminal font designed for legibility。\nTLDR : Atkinson Hyperlegible Mono alternative Luciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the 。\n以上就是今天的内容，我们明天见。",
+    "file": "episode-20261129-am.mp3",
+    "transcript": "episode-20261129-am.txt",
+    "vtt": "episode-20261129-am.vtt",
+    "bytes": 1049904,
+    "pub": "2026-11-28T22:41:30.887620+00:00"
+  },
+  {
     "id": "2026-11-29-pm",
     "date": "2026-11-29",
     "slot": "pm",
@@ -375,18 +388,5 @@
     "vtt": "episode-20261115-pm.vtt",
     "bytes": 929376,
     "pub": "2026-11-14T16:35:39.394808+00:00"
-  },
-  {
-    "id": "2026-11-14-am",
-    "date": "2026-11-14",
-    "slot": "am",
-    "title": "晨报 · 科技研发早报",
-    "notes": "欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。\n\n1. Live airband on all frequencies from KORS. Victoria, CA also ground stopped（来源：Hacker News）\n   https://orcasairband.com/\n\n2. All US airports are currently ground stopped（来源：Hacker News）\n   https://twitter.com/flightradar24/status/2121347654714077605\n\n3. Autonomous (YC F25) is hiring MTS to build AI agents that manage your wealth（来源：Hacker News）\n   https://atg.science/careers\n\n4. No AI Slop: A Manifesto（来源：Hacker News）\n   https://www.slopmanifesto.com/\n\n5. Technology as a Search Problem（来源：Hacker News）\n   https://www.construction-physics.com/p/technology-as-a-search-problem\n\n6. Perplexity Decider v1.3: Training, eval, and use cases（来源：Hacker News）\n   https://www.perplexity.ai/hub/blog/perplexity-decider\n\n7. Show HN: Isometric SF – A pixel-art map of the SF Bay Area（来源：Hacker News）\n   https://isometricsf.com/",
-    "script": "欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。\n第1条，来自Hacker News。Live airband on all frequencies from KORS. Victoria, CA also ground stopped。\nArticle URL: https://orcasairband.com/ Comments URL: https://news.ycombinator.com/item?id=50490593 Points: 14 # Comments: 0。\n第2条，来自Hacker News。All US airports are currently ground stopped。\nArticle URL: https://twitter.com/flightradar24/status/2121347654714077605 Comments URL: https://news.ycombinator.com/item?id=50489652 Points: 83 # Comments: 21。\n第3条，来自Hacker News。Autonomous (YC F25) is hiring MTS to build AI agents that manage your wealth。\nArticle URL: https://atg.science/careers Comments URL: https://news.ycombinator.com/item?id=50489589 Points: 0 # Comments: 0。\n第4条，来自Hacker News。No AI Slop: A Manifesto。\nArticle URL: https://www.slopmanifesto.com/ Comments URL: https://news.ycombinator.com/item?id=50488769 Points: 133 # Comments: 76。\n第5条，来自Hacker News。Technology as a Search Problem。\nArticle URL: https://www.construction-physics.com/p/technology-as-a-search-problem Comments URL: https://news.ycombinator.com/item?id=50488490 Points: 17 # Comments: 2。\n第6条，来自Hacker News。Perplexity Decider v1.3: Training, eval, and use cases。\nArticle URL: https://www.perplexity.ai/hub/blog/perplexity-decider Comments URL: https://news.ycombinator.com/item?id=50488464 Points: 70 # Comments: 13。\n第7条，来自Hacker News。Show HN: Isometric SF – A pixel-art map of the SF Bay Area。\nTechnical Write-up: https://www.justinchavez.com/blog/isometric-sf-how/ Hi HN! Showcasing this fun project. I took 1300 square miles of the SF Bay Area from Google Photorealistic 3D Tiles and transfor。\n以上就是今天的内容，我们明天见。",
-    "file": "episode-20261114-am.mp3",
-    "transcript": "episode-20261114-am.txt",
-    "vtt": "episode-20261114-am.vtt",
-    "bytes": 1126944,
-    "pub": "2026-11-13T22:41:51.053373+00:00"
   }
 ]

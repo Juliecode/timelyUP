@@ -13,40 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 17:07:52 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 22:41:30 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晨报 · 科技研发早报</title>
-      <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
-
-1. Live airband on all frequencies from KORS. Victoria, CA also ground stopped（来源：Hacker News）
-   https://orcasairband.com/
-
-2. All US airports are currently ground stopped（来源：Hacker News）
-   https://twitter.com/flightradar24/status/2121347654714077605
-
-3. Autonomous (YC F25) is hiring MTS to build AI agents that manage your wealth（来源：Hacker News）
-   https://atg.science/careers
-
-4. No AI Slop: A Manifesto（来源：Hacker News）
-   https://www.slopmanifesto.com/
-
-5. Technology as a Search Problem（来源：Hacker News）
-   https://www.construction-physics.com/p/technology-as-a-search-problem
-
-6. Perplexity Decider v1.3: Training, eval, and use cases（来源：Hacker News）
-   https://www.perplexity.ai/hub/blog/perplexity-decider
-
-7. Show HN: Isometric SF – A pixel-art map of the SF Bay Area（来源：Hacker News）
-   https://isometricsf.com/</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261114-am.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261114-am.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261114-am.mp3" length="1126944" type="audio/mpeg"/>
-      <pubDate>Fri, 13 Nov 2026 22:41:51 +0000</pubDate>
-    </item>
     <item>
       <title>晚报 · 科技研发早报</title>
       <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
@@ -887,6 +858,35 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261129-pm.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261129-pm.mp3" length="1130544" type="audio/mpeg"/>
       <pubDate>Sat, 28 Nov 2026 17:07:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>晨报 · 科技研发早报</title>
+      <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
+
+1. Show HN: Venndetta, daily Venn diagram puzzles about real-world data（来源：Hacker News）
+   https://trost.co/venndetta/
+
+2. Show HN: I made a tiny live replica of SFO（来源：Hacker News）
+   https://tinysfo.com/
+
+3. Gmail "Send as" ends January 2027（来源：Hacker News）
+   https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing
+
+4. M 5.0 earthquake - 5 km SW of Manhattan Beach, CA（来源：Hacker News）
+   https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive
+
+5. Physics Breakthrough Simulator（来源：Hacker News）
+   https://pages.ethanmdavidson.com/ai-physics-breakthrough
+
+6. Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run（来源：Hacker News）
+   https://github.com/RiccardoSottini/AffrescoUI
+
+7. Show HN: Luciole Mono – terminal font designed for legibility（来源：Hacker News）
+   https://scriptor-pro.github.io/luciole-mono/</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261129-am.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261129-am.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261129-am.mp3" length="1049904" type="audio/mpeg"/>
+      <pubDate>Sat, 28 Nov 2026 22:41:30 +0000</pubDate>
     </item>
   </channel>
 </rss>
