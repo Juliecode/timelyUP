@@ -1,5 +1,18 @@
 [
   {
+    "id": "2026-11-30-am",
+    "date": "2026-11-30",
+    "slot": "am",
+    "title": "晨报 · 科技研发早报",
+    "notes": "欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。\n\n1. The End of Robot Learning and the Last Research Agenda（来源：Hacker News）\n   https://vedder.io/misc/end_of_robot_learning.html\n\n2. Why I can't sell you a €1 email inbox（来源：Hacker News）\n   https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/\n\n3. Four federal cases trace $974M in Nvidia chips and servers to China（来源：Hacker News）\n   https://ailately.com/articles/chip-smuggling-route-to-china\n\n4. If you want failover to work well, use it often（来源：Hacker News）\n   https://bencane.com/posts/2026-11-25-failover-often/\n\n5. Salesforce: Turning a Freescale Dev Board into a Macintosh（来源：Hacker News）\n   https://bbenchoff.com/pages/Salesforce.html\n\n6. So you want to build a mainstream formally verifiable language（来源：Hacker News）\n   https://danilafe.com/blog/verifiable_language/\n\n7. Get a Cable Modem Go to Jail (1999)（来源：Hacker News）\n   http://telecom.csail.mit.edu/judy-sammel.html",
+    "script": "欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。\n第1条，来自Hacker News。The End of Robot Learning and the Last Research Agenda。\nArticle URL: https://vedder.io/misc/end_of_robot_learning.html Comments URL: https://news.ycombinator.com/item?id=50692592 Points: 7 # Comments: 1。\n第2条，来自Hacker News。Why I can't sell you a €1 email inbox。\nArticle URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 521 # Comments: 260。\n第3条，来自Hacker News。Four federal cases trace $974M in Nvidia chips and servers to China。\nArticle URL: https://ailately.com/articles/chip-smuggling-route-to-china Comments URL: https://news.ycombinator.com/item?id=50690625 Points: 137 # Comments: 63。\n第4条，来自Hacker News。If you want failover to work well, use it often。\nArticle URL: https://bencane.com/posts/2026-11-25-failover-often/ Comments URL: https://news.ycombinator.com/item?id=50689816 Points: 217 # Comments: 54。\n第5条，来自Hacker News。Salesforce: Turning a Freescale Dev Board into a Macintosh。\nArticle URL: https://bbenchoff.com/pages/Salesforce.html Comments URL: https://news.ycombinator.com/item?id=50689469 Points: 61 # Comments: 23。\n第6条，来自Hacker News。So you want to build a mainstream formally verifiable language。\nArticle URL: https://danilafe.com/blog/verifiable_language/ Comments URL: https://news.ycombinator.com/item?id=50687017 Points: 82 # Comments: 57。\n第7条，来自Hacker News。Get a Cable Modem Go to Jail (1999)。\nArticle URL: http://telecom.csail.mit.edu/judy-sammel.html Comments URL: https://news.ycombinator.com/item?id=50686078 Points: 182 # Comments: 81。\n以上就是今天的内容，我们明天见。",
+    "file": "episode-20261130-am.mp3",
+    "transcript": "episode-20261130-am.txt",
+    "vtt": "episode-20261130-am.vtt",
+    "bytes": 1175760,
+    "pub": "2026-11-29T22:41:16.452089+00:00"
+  },
+  {
     "id": "2026-11-30-pm",
     "date": "2026-11-30",
     "slot": "pm",
@@ -375,18 +388,5 @@
     "vtt": "episode-20261116-pm.vtt",
     "bytes": 1184112,
     "pub": "2026-11-15T16:26:52.592159+00:00"
-  },
-  {
-    "id": "2026-11-15-am",
-    "date": "2026-11-15",
-    "slot": "am",
-    "title": "晨报 · 科技研发早报",
-    "notes": "欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。\n\n1. Zugwise: Domain-Aware Game Reconstruction for Digitizing Handwritten Chess Scoresheets（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.14544\n\n2. Cleaning an Agent's History Hurts When the World Still Holds the Error（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.14654\n\n3. Together Compiler: Continual Compilation for AI Inference（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.14681\n\n4. When Should Semantic Priors Enter Partially-Identified Causal Discovery?（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.14736\n\n5. SynthCorp: A Platform for Creating Benchmarks for Data Agents（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.14765\n\n6. Rational Use of Time for Social Coordination in Humans and AI（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.14766\n\n7. Leaderboard Hacking: Preference-Based Model Evaluations are Vulnerable to Manipulation（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.14769",
-    "script": "欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。\n第1条，来自arXiv cs.AI。Zugwise: Domain-Aware Game Reconstruction for Digitizing Handwritten Chess Scoresheets。\narXiv:2611.14544v1 Announce Type: new Abstract: Digitizing handwritten chess scoresheets has been studied as a handwriting-recognition problem: read the move in each box and check that it is legal. Th。\n第2条，来自arXiv cs.AI。Cleaning an Agent's History Hurts When the World Still Holds the Error。\narXiv:2611.14654v1 Announce Type: new Abstract: Tool-using language-model agents accumulate histories of their own mistakes, and a system that compacts, repairs or hands off such a history decides wha。\n第3条，来自arXiv cs.AI。Together Compiler: Continual Compilation for AI Inference。\narXiv:2611.14681v1 Announce Type: new Abstract: Today's AI workloads are rapidly changing: new models are released more often, model architectures are increasingly diverse, and traffic distributions c。\n第4条，来自arXiv cs.AI。When Should Semantic Priors Enter Partially-Identified Causal Discovery?。\narXiv:2611.14736v1 Announce Type: new Abstract: Observational causal discovery often leaves causal di- rections unresolved or unstable. Large language mod- els (LLMs) can provide semantic information 。\n第5条，来自arXiv cs.AI。SynthCorp: A Platform for Creating Benchmarks for Data Agents。\narXiv:2611.14765v1 Announce Type: new Abstract: Current benchmarks for LLM-driven data agents saturate quickly and cannot target specific capabilities. We present SynthCorp, a platform that creates cu。\n第6条，来自arXiv cs.AI。Rational Use of Time for Social Coordination in Humans and AI。\narXiv:2611.14766v1 Announce Type: new Abstract: All social interactions are situated in time. Previous studies have shown that humans are able to use implicit temporal cues, such as the duration of a 。\n第7条，来自arXiv cs.AI。Leaderboard Hacking: Preference-Based Model Evaluations are Vulnerable to Manipulation。\narXiv:2611.14769v1 Announce Type: new Abstract: Arena-style rankings of language models are a widely used evaluation framework in online leaderboards, research papers, and model evaluation in producti。\n以上就是今天的内容，我们明天见。",
-    "file": "episode-20261115-am.mp3",
-    "transcript": "episode-20261115-am.txt",
-    "vtt": "episode-20261115-am.vtt",
-    "bytes": 929376,
-    "pub": "2026-11-14T22:40:55.406632+00:00"
   }
 ]
