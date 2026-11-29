@@ -13,40 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 22:41:30 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 17:07:17 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晚报 · 科技研发早报</title>
-      <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
-
-1. Zugwise: Domain-Aware Game Reconstruction for Digitizing Handwritten Chess Scoresheets（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.14544
-
-2. Cleaning an Agent's History Hurts When the World Still Holds the Error（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.14654
-
-3. Together Compiler: Continual Compilation for AI Inference（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.14681
-
-4. When Should Semantic Priors Enter Partially-Identified Causal Discovery?（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.14736
-
-5. SynthCorp: A Platform for Creating Benchmarks for Data Agents（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.14765
-
-6. Rational Use of Time for Social Coordination in Humans and AI（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.14766
-
-7. Leaderboard Hacking: Preference-Based Model Evaluations are Vulnerable to Manipulation（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.14769</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261115-pm.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261115-pm.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261115-pm.mp3" length="929376" type="audio/mpeg"/>
-      <pubDate>Sat, 14 Nov 2026 16:35:39 +0000</pubDate>
-    </item>
     <item>
       <title>晨报 · 科技研发早报</title>
       <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
@@ -887,6 +858,35 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261129-am.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261129-am.mp3" length="1049904" type="audio/mpeg"/>
       <pubDate>Sat, 28 Nov 2026 22:41:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>晚报 · 科技研发早报</title>
+      <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
+
+1. Salesforce: Turning a Freescale Dev Board into a Macintosh（来源：Hacker News）
+   https://bbenchoff.com/pages/Salesforce.html
+
+2. Crowdsourcing AI Agents to Solve P Equals NP（来源：Hacker News）
+   https://pequalnp.com/pnp
+
+3. So You Want to Build a Mainstream Formally Verifiable Language（来源：Hacker News）
+   https://danilafe.com/blog/verifiable_language/
+
+4. Get a Cable Modem Go to Jail (1999)（来源：Hacker News）
+   http://telecom.csail.mit.edu/judy-sammel.html
+
+5. Attention Kmart shoppers – music played over the store PA（来源：Hacker News）
+   https://www.attentionshoppers.net/
+
+6. Show HN: I made a tiny live replica of SFO（来源：Hacker News）
+   https://tinysfo.com/
+
+7. Gmail "Send as" ends January 2027（来源：Hacker News）
+   https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261130-pm.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261130-pm.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261130-pm.mp3" length="1082016" type="audio/mpeg"/>
+      <pubDate>Sun, 29 Nov 2026 17:07:17 +0000</pubDate>
     </item>
   </channel>
 </rss>

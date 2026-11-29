@@ -1,0 +1,16 @@
+欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
+第1条，来自Hacker News。Salesforce: Turning a Freescale Dev Board into a Macintosh。
+Article URL: https://bbenchoff.com/pages/Salesforce.html Comments URL: https://news.ycombinator.com/item?id=50689469 Points: 7 # Comments: 5。
+第2条，来自Hacker News。Crowdsourcing AI Agents to Solve P Equals NP。
+Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 81 # Comments: 73。
+第3条，来自Hacker News。So You Want to Build a Mainstream Formally Verifiable Language。
+Article URL: https://danilafe.com/blog/verifiable_language/ Comments URL: https://news.ycombinator.com/item?id=50687017 Points: 49 # Comments: 16。
+第4条，来自Hacker News。Get a Cable Modem Go to Jail (1999)。
+Article URL: http://telecom.csail.mit.edu/judy-sammel.html Comments URL: https://news.ycombinator.com/item?id=50686078 Points: 132 # Comments: 69。
+第5条，来自Hacker News。Attention Kmart shoppers – music played over the store PA。
+Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 425 # Comments: 121。
+第6条，来自Hacker News。Show HN: I made a tiny live replica of SFO。
+Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up。
+第7条，来自Hacker News。Gmail "Send as" ends January 2027。
+Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 531 # Comments: 287。
+以上就是今天的内容，我们明天见。

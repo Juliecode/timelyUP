@@ -1,5 +1,18 @@
 [
   {
+    "id": "2026-11-30-pm",
+    "date": "2026-11-30",
+    "slot": "pm",
+    "title": "晚报 · 科技研发早报",
+    "notes": "欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。\n\n1. Salesforce: Turning a Freescale Dev Board into a Macintosh（来源：Hacker News）\n   https://bbenchoff.com/pages/Salesforce.html\n\n2. Crowdsourcing AI Agents to Solve P Equals NP（来源：Hacker News）\n   https://pequalnp.com/pnp\n\n3. So You Want to Build a Mainstream Formally Verifiable Language（来源：Hacker News）\n   https://danilafe.com/blog/verifiable_language/\n\n4. Get a Cable Modem Go to Jail (1999)（来源：Hacker News）\n   http://telecom.csail.mit.edu/judy-sammel.html\n\n5. Attention Kmart shoppers – music played over the store PA（来源：Hacker News）\n   https://www.attentionshoppers.net/\n\n6. Show HN: I made a tiny live replica of SFO（来源：Hacker News）\n   https://tinysfo.com/\n\n7. Gmail \"Send as\" ends January 2027（来源：Hacker News）\n   https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+    "script": "欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。\n第1条，来自Hacker News。Salesforce: Turning a Freescale Dev Board into a Macintosh。\nArticle URL: https://bbenchoff.com/pages/Salesforce.html Comments URL: https://news.ycombinator.com/item?id=50689469 Points: 7 # Comments: 5。\n第2条，来自Hacker News。Crowdsourcing AI Agents to Solve P Equals NP。\nArticle URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 81 # Comments: 73。\n第3条，来自Hacker News。So You Want to Build a Mainstream Formally Verifiable Language。\nArticle URL: https://danilafe.com/blog/verifiable_language/ Comments URL: https://news.ycombinator.com/item?id=50687017 Points: 49 # Comments: 16。\n第4条，来自Hacker News。Get a Cable Modem Go to Jail (1999)。\nArticle URL: http://telecom.csail.mit.edu/judy-sammel.html Comments URL: https://news.ycombinator.com/item?id=50686078 Points: 132 # Comments: 69。\n第5条，来自Hacker News。Attention Kmart shoppers – music played over the store PA。\nArticle URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 425 # Comments: 121。\n第6条，来自Hacker News。Show HN: I made a tiny live replica of SFO。\nHey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up。\n第7条，来自Hacker News。Gmail \"Send as\" ends January 2027。\nArticle URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 531 # Comments: 287。\n以上就是今天的内容，我们明天见。",
+    "file": "episode-20261130-pm.mp3",
+    "transcript": "episode-20261130-pm.txt",
+    "vtt": "episode-20261130-pm.vtt",
+    "bytes": 1082016,
+    "pub": "2026-11-29T17:07:17.634529+00:00"
+  },
+  {
     "id": "2026-11-29-am",
     "date": "2026-11-29",
     "slot": "am",
@@ -375,18 +388,5 @@
     "vtt": "episode-20261115-am.vtt",
     "bytes": 929376,
     "pub": "2026-11-14T22:40:55.406632+00:00"
-  },
-  {
-    "id": "2026-11-15-pm",
-    "date": "2026-11-15",
-    "slot": "pm",
-    "title": "晚报 · 科技研发早报",
-    "notes": "欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。\n\n1. Zugwise: Domain-Aware Game Reconstruction for Digitizing Handwritten Chess Scoresheets（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.14544\n\n2. Cleaning an Agent's History Hurts When the World Still Holds the Error（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.14654\n\n3. Together Compiler: Continual Compilation for AI Inference（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.14681\n\n4. When Should Semantic Priors Enter Partially-Identified Causal Discovery?（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.14736\n\n5. SynthCorp: A Platform for Creating Benchmarks for Data Agents（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.14765\n\n6. Rational Use of Time for Social Coordination in Humans and AI（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.14766\n\n7. Leaderboard Hacking: Preference-Based Model Evaluations are Vulnerable to Manipulation（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.14769",
-    "script": "欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。\n第1条，来自arXiv cs.AI。Zugwise: Domain-Aware Game Reconstruction for Digitizing Handwritten Chess Scoresheets。\narXiv:2611.14544v1 Announce Type: new Abstract: Digitizing handwritten chess scoresheets has been studied as a handwriting-recognition problem: read the move in each box and check that it is legal. Th。\n第2条，来自arXiv cs.AI。Cleaning an Agent's History Hurts When the World Still Holds the Error。\narXiv:2611.14654v1 Announce Type: new Abstract: Tool-using language-model agents accumulate histories of their own mistakes, and a system that compacts, repairs or hands off such a history decides wha。\n第3条，来自arXiv cs.AI。Together Compiler: Continual Compilation for AI Inference。\narXiv:2611.14681v1 Announce Type: new Abstract: Today's AI workloads are rapidly changing: new models are released more often, model architectures are increasingly diverse, and traffic distributions c。\n第4条，来自arXiv cs.AI。When Should Semantic Priors Enter Partially-Identified Causal Discovery?。\narXiv:2611.14736v1 Announce Type: new Abstract: Observational causal discovery often leaves causal di- rections unresolved or unstable. Large language mod- els (LLMs) can provide semantic information 。\n第5条，来自arXiv cs.AI。SynthCorp: A Platform for Creating Benchmarks for Data Agents。\narXiv:2611.14765v1 Announce Type: new Abstract: Current benchmarks for LLM-driven data agents saturate quickly and cannot target specific capabilities. We present SynthCorp, a platform that creates cu。\n第6条，来自arXiv cs.AI。Rational Use of Time for Social Coordination in Humans and AI。\narXiv:2611.14766v1 Announce Type: new Abstract: All social interactions are situated in time. Previous studies have shown that humans are able to use implicit temporal cues, such as the duration of a 。\n第7条，来自arXiv cs.AI。Leaderboard Hacking: Preference-Based Model Evaluations are Vulnerable to Manipulation。\narXiv:2611.14769v1 Announce Type: new Abstract: Arena-style rankings of language models are a widely used evaluation framework in online leaderboards, research papers, and model evaluation in producti。\n以上就是今天的内容，我们明天见。",
-    "file": "episode-20261115-pm.mp3",
-    "transcript": "episode-20261115-pm.txt",
-    "vtt": "episode-20261115-pm.vtt",
-    "bytes": 929376,
-    "pub": "2026-11-14T16:35:39.394808+00:00"
   }
 ]
