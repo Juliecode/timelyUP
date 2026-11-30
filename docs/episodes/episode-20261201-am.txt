@@ -1,0 +1,16 @@
+欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
+第1条，来自Hacker News。Behringer shuts down its German development center after 37 Years。
+Article URL: https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html Comments URL: https://news.ycombinator.com/item?id=50705876 Points: 166 # Comments:。
+第2条，来自Hacker News。CrowdGPT – A Collaboratively Trained AI。
+Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 158 # Comments: 68。
+第3条，来自Hacker News。Show HN: Device, a free open-source DAW for Mac, Windows and Linux。
+Article URL: https://devicedaw.github.io/ Comments URL: https://news.ycombinator.com/item?id=50704595 Points: 44 # Comments: 15。
+第4条，来自Hacker News。Philip Emanuel Weidmann, developer of Heretic, found dead。
+Article URL: https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/ Comments URL: https://news.ycombinator.com/item?id=50704546 Points: 285 # Comments: 89。
+第5条，来自Hacker News。People must remain in control of the future。
+Article URL: https://openai.com/index/people-must-remain-in-control-of-the-future/ Comments URL: https://news.ycombinator.com/item?id=50704063 Points: 68 # Comments: 96。
+第6条，来自Hacker News。A 5090 has more transistors than existed on the planet in 1972。
+Article URL: https://piyh.github.io/transistor-history-vs-flagship-devices/ Comments URL: https://news.ycombinator.com/item?id=50703799 Points: 264 # Comments: 119。
+第7条，来自Hacker News。No WiFi on British Airways today: SSL certificate expired。
+Article URL: https://twitter.com/andrewjscott/status/2127358922671497266 Comments URL: https://news.ycombinator.com/item?id=50703573 Points: 161 # Comments: 87。
+以上就是今天的内容，我们明天见。
