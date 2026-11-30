@@ -13,40 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 22:41:16 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:38:10 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晚报 · 科技研发早报</title>
-      <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
-
-1. Emacs Is My Browser（来源：Hacker News）
-   https://joshblais.com/blog/emacs-as-my-browser/
-
-2. All AI-generated code should be Open Source（来源：Hacker News）
-   https://jakub.jankiewicz.org/blog/ai-code-open-source/
-
-3. Understanding Positional Embeddings in Modern LLMs（来源：Hacker News）
-   https://magazine.sebastianraschka.com/p/understanding-positional-embeddings
-
-4. Disk encryption on NetBSD – achieving secrecy（来源：Hacker News）
-   https://netbsd.org/~nia/disk-encrypt/
-
-5. Court denies motion to dismiss DRAM price fixing case（来源：Hacker News）
-   https://litnews.ai/articles/garciaguirre-samsung-sk-hynix-micron-dram-conspiracy-suit-survives-dismissal
-
-6. How did Woz write the Apple 1 BASIC before building the computer?（来源：Hacker News）
-   https://retrocomputing.stackexchange.com/questions/17957
-
-7. Lovable apps expose passport details and more than 200K private messages（来源：Hacker News）
-   https://www.crissyfield.de/research/lovable-en/</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261116-pm.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261116-pm.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261116-pm.mp3" length="1184112" type="audio/mpeg"/>
-      <pubDate>Sun, 15 Nov 2026 16:26:52 +0000</pubDate>
-    </item>
     <item>
       <title>晨报 · 科技研发早报</title>
       <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
@@ -887,6 +858,35 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261130-am.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261130-am.mp3" length="1175760" type="audio/mpeg"/>
       <pubDate>Sun, 29 Nov 2026 22:41:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>晚报 · 科技研发早报</title>
+      <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
+
+1. Behringer shuts down its German development center after 37 Years（来源：Hacker News）
+   https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html
+
+2. CrowdGPT – A Collaboratively Trained AI（来源：Hacker News）
+   https://www.crowdgpt.net/
+
+3. Show HN: Device, a free open-source DAW for Mac, Windows and Linux（来源：Hacker News）
+   https://devicedaw.github.io/
+
+4. Philip Emanuel Weidmann, developer of Heretic, found dead（来源：Hacker News）
+   https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/
+
+5. A 5090 has more transistors than existed on the planet in 1972（来源：Hacker News）
+   https://piyh.github.io/transistor-history-vs-flagship-devices/
+
+6. No WiFi on British Airways today cause their SSL certificate expired 4 days ago（来源：Hacker News）
+   https://twitter.com/andrewjscott/status/2127358922671497266
+
+7. DoorDash reduced LLM search costs by 98% without losing accuracy（来源：Hacker News）
+   https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261201-pm.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261201-pm.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261201-pm.mp3" length="1309824" type="audio/mpeg"/>
+      <pubDate>Mon, 30 Nov 2026 21:38:10 +0000</pubDate>
     </item>
   </channel>
 </rss>

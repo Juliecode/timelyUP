@@ -1,5 +1,18 @@
 [
   {
+    "id": "2026-12-01-pm",
+    "date": "2026-12-01",
+    "slot": "pm",
+    "title": "晚报 · 科技研发早报",
+    "notes": "欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。\n\n1. Behringer shuts down its German development center after 37 Years（来源：Hacker News）\n   https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html\n\n2. CrowdGPT – A Collaboratively Trained AI（来源：Hacker News）\n   https://www.crowdgpt.net/\n\n3. Show HN: Device, a free open-source DAW for Mac, Windows and Linux（来源：Hacker News）\n   https://devicedaw.github.io/\n\n4. Philip Emanuel Weidmann, developer of Heretic, found dead（来源：Hacker News）\n   https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/\n\n5. A 5090 has more transistors than existed on the planet in 1972（来源：Hacker News）\n   https://piyh.github.io/transistor-history-vs-flagship-devices/\n\n6. No WiFi on British Airways today cause their SSL certificate expired 4 days ago（来源：Hacker News）\n   https://twitter.com/andrewjscott/status/2127358922671497266\n\n7. DoorDash reduced LLM search costs by 98% without losing accuracy（来源：Hacker News）\n   https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+    "script": "欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。\n第1条，来自Hacker News。Behringer shuts down its German development center after 37 Years。\nArticle URL: https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html Comments URL: https://news.ycombinator.com/item?id=50705876 Points: 81 # Comments: 。\n第2条，来自Hacker News。CrowdGPT – A Collaboratively Trained AI。\nArticle URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 68 # Comments: 29。\n第3条，来自Hacker News。Show HN: Device, a free open-source DAW for Mac, Windows and Linux。\nArticle URL: https://devicedaw.github.io/ Comments URL: https://news.ycombinator.com/item?id=50704595 Points: 29 # Comments: 4。\n第4条，来自Hacker News。Philip Emanuel Weidmann, developer of Heretic, found dead。\nArticle URL: https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/ Comments URL: https://news.ycombinator.com/item?id=50704546 Points: 210 # Comments: 65。\n第5条，来自Hacker News。A 5090 has more transistors than existed on the planet in 1972。\nArticle URL: https://piyh.github.io/transistor-history-vs-flagship-devices/ Comments URL: https://news.ycombinator.com/item?id=50703799 Points: 227 # Comments: 94。\n第6条，来自Hacker News。No WiFi on British Airways today cause their SSL certificate expired 4 days ago。\nArticle URL: https://twitter.com/andrewjscott/status/2127358922671497266 Comments URL: https://news.ycombinator.com/item?id=50703573 Points: 139 # Comments: 68。\n第7条，来自Hacker News。DoorDash reduced LLM search costs by 98% without losing accuracy。\nArticle URL: https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/ Comments URL: https://news.ycombinator.com/item?id=50703563 Points: 135 # Comments:。\n以上就是今天的内容，我们明天见。",
+    "file": "episode-20261201-pm.mp3",
+    "transcript": "episode-20261201-pm.txt",
+    "vtt": "episode-20261201-pm.vtt",
+    "bytes": 1309824,
+    "pub": "2026-11-30T21:38:10.448706+00:00"
+  },
+  {
     "id": "2026-11-30-am",
     "date": "2026-11-30",
     "slot": "am",
@@ -375,18 +388,5 @@
     "vtt": "episode-20261116-am.vtt",
     "bytes": 1263168,
     "pub": "2026-11-15T22:41:18.228834+00:00"
-  },
-  {
-    "id": "2026-11-16-pm",
-    "date": "2026-11-16",
-    "slot": "pm",
-    "title": "晚报 · 科技研发早报",
-    "notes": "欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。\n\n1. Emacs Is My Browser（来源：Hacker News）\n   https://joshblais.com/blog/emacs-as-my-browser/\n\n2. All AI-generated code should be Open Source（来源：Hacker News）\n   https://jakub.jankiewicz.org/blog/ai-code-open-source/\n\n3. Understanding Positional Embeddings in Modern LLMs（来源：Hacker News）\n   https://magazine.sebastianraschka.com/p/understanding-positional-embeddings\n\n4. Disk encryption on NetBSD – achieving secrecy（来源：Hacker News）\n   https://netbsd.org/~nia/disk-encrypt/\n\n5. Court denies motion to dismiss DRAM price fixing case（来源：Hacker News）\n   https://litnews.ai/articles/garciaguirre-samsung-sk-hynix-micron-dram-conspiracy-suit-survives-dismissal\n\n6. How did Woz write the Apple 1 BASIC before building the computer?（来源：Hacker News）\n   https://retrocomputing.stackexchange.com/questions/17957\n\n7. Lovable apps expose passport details and more than 200K private messages（来源：Hacker News）\n   https://www.crissyfield.de/research/lovable-en/",
-    "script": "欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。\n第1条，来自Hacker News。Emacs Is My Browser。\nArticle URL: https://joshblais.com/blog/emacs-as-my-browser/ Comments URL: https://news.ycombinator.com/item?id=50507553 Points: 10 # Comments: 1。\n第2条，来自Hacker News。All AI-generated code should be Open Source。\nArticle URL: https://jakub.jankiewicz.org/blog/ai-code-open-source/ Comments URL: https://news.ycombinator.com/item?id=50507303 Points: 188 # Comments: 128。\n第3条，来自Hacker News。Understanding Positional Embeddings in Modern LLMs。\nArticle URL: https://magazine.sebastianraschka.com/p/understanding-positional-embeddings Comments URL: https://news.ycombinator.com/item?id=50506376 Points: 86 # Comments: 1。\n第4条，来自Hacker News。Disk encryption on NetBSD – achieving secrecy。\nArticle URL: https://netbsd.org/~nia/disk-encrypt/ Comments URL: https://news.ycombinator.com/item?id=50504277 Points: 75 # Comments: 15。\n第5条，来自Hacker News。Court denies motion to dismiss DRAM price fixing case。\nArticle URL: https://litnews.ai/articles/garciaguirre-samsung-sk-hynix-micron-dram-conspiracy-suit-survives-dismissal Comments URL: https://news.ycombinator.com/item?id=50502988 Points: 360 # Comments。\n第6条，来自Hacker News。How did Woz write the Apple 1 BASIC before building the computer?。\nArticle URL: https://retrocomputing.stackexchange.com/questions/17957 Comments URL: https://news.ycombinator.com/item?id=50501594 Points: 271 # Comments: 142。\n第7条，来自Hacker News。Lovable apps expose passport details and more than 200K private messages。\nArticle URL: https://www.crissyfield.de/research/lovable-en/ Comments URL: https://news.ycombinator.com/item?id=50499017 Points: 937 # Comments: 358。\n以上就是今天的内容，我们明天见。",
-    "file": "episode-20261116-pm.mp3",
-    "transcript": "episode-20261116-pm.txt",
-    "vtt": "episode-20261116-pm.vtt",
-    "bytes": 1184112,
-    "pub": "2026-11-15T16:26:52.592159+00:00"
   }
 ]
