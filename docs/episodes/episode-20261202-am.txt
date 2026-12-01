@@ -1,0 +1,16 @@
+欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
+第1条，来自arXiv cs.AI。Toward Social World Models: Emergent Stories and Playable Cinematic Worlds。
+arXiv:2611.35062v1 Announce Type: new Abstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relatio。
+第2条，来自arXiv cs.AI。After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner。
+arXiv:2611.35069v1 Announce Type: new Abstract: CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representation of grounded actions with batched stat。
+第3条，来自arXiv cs.AI。Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems。
+arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-depend。
+第4条，来自arXiv cs.AI。A Preregistered Replication of TreeOPSD on Qwen3-4B。
+arXiv:2611.35156v1 Announce Type: new Abstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfe。
+第5条，来自arXiv cs.AI。Alphabet-Sequence Analogical Reasoning Across Large Language Models。
+arXiv:2611.35158v1 Announce Type: new Abstract: Recent advances in analogical reasoning by large language models have raised the question of whether these capabilities extend across model families or 。
+第6条，来自arXiv cs.AI。ForecastBench-Sim: Forecasting Simulated Worlds。
+arXiv:2611.35160v1 Announce Type: new Abstract: Predicting how a complex system will evolve is among the most general tests of reasoning under uncertainty, and among the hardest to benchmark. Real-wor。
+第7条，来自arXiv cs.AI。Silicon Formalism: Rules, Standards, and Judge AI。
+arXiv:2611.35183v1 Announce Type: new Abstract: This paper replicates a judicial experiment originally conducted on 61 U.S. federal judges, this time with GPT-5 as the decision-maker. The experiment i。
+以上就是今天的内容，我们明天见。

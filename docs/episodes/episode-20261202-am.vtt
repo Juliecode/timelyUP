@@ -1,0 +1,113 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.828
+欢迎收听今天的科技研发早报。
+
+2
+00:00:02.828 --> 00:00:06.053
+以下是今天精选的几条前沿进展。
+
+3
+00:00:06.053 --> 00:00:09.236
+第1条，来自arXiv cs.AI。
+
+4
+00:00:09.236 --> 00:00:13.333
+Toward Social World Models: Emergent Stories and Playable Cinematic Worlds。
+
+5
+00:00:13.333 --> 00:00:26.906
+arXiv:2611.35062v1 Announce Type: new Abstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relatio。
+
+6
+00:00:26.906 --> 00:00:30.216
+第2条，来自arXiv cs.AI。
+
+7
+00:00:30.216 --> 00:00:35.007
+After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner。
+
+8
+00:00:35.007 --> 00:00:44.498
+arXiv:2611.35069v1 Announce Type: new Abstract: CuDPlan was an early GPU planner for cost-optimal classical planning.
+
+9
+00:00:44.498 --> 00:00:49.047
+It combined a compact postfix representation of grounded actions with batched stat。
+
+10
+00:00:49.047 --> 00:00:52.403
+第3条，来自arXiv cs.AI。
+
+11
+00:00:52.403 --> 00:00:57.345
+Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems。
+
+12
+00:00:57.345 --> 00:01:08.827
+arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles.
+
+13
+00:01:08.827 --> 00:01:11.188
+They are most useful for data-depend。
+
+14
+00:01:11.188 --> 00:01:14.556
+第4条，来自arXiv cs.AI。
+
+15
+00:01:14.556 --> 00:01:19.047
+A Preregistered Replication of TreeOPSD on Qwen3-4B。
+
+16
+00:01:19.047 --> 00:01:37.017
+arXiv:2611.35156v1 Announce Type: new Abstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfe。
+
+17
+00:01:37.017 --> 00:01:40.316
+第5条，来自arXiv cs.AI。
+
+18
+00:01:40.316 --> 00:01:44.089
+Alphabet-Sequence Analogical Reasoning Across Large Language Models。
+
+19
+00:01:44.089 --> 00:01:56.612
+arXiv:2611.35158v1 Announce Type: new Abstract: Recent advances in analogical reasoning by large language models have raised the question of whether these capabilities extend across model families or 。
+
+20
+00:01:56.612 --> 00:01:59.876
+第6条，来自arXiv cs.AI。
+
+21
+00:01:59.876 --> 00:02:03.244
+ForecastBench-Sim: Forecasting Simulated Worlds。
+
+22
+00:02:03.244 --> 00:02:15.269
+arXiv:2611.35160v1 Announce Type: new Abstract: Predicting how a complex system will evolve is among the most general tests of reasoning under uncertainty, and among the hardest to benchmark.
+
+23
+00:02:15.269 --> 00:02:16.381
+Real-wor。
+
+24
+00:02:16.516 --> 00:02:19.880
+第7条，来自arXiv cs.AI。
+
+25
+00:02:19.880 --> 00:02:23.823
+Silicon Formalism: Rules, Standards, and Judge AI。
+
+26
+00:02:23.823 --> 00:02:38.286
+arXiv:2611.35183v1 Announce Type: new Abstract: This paper replicates a judicial experiment originally conducted on 61 U.S. federal judges, this time with GPT-5 as the decision-maker.
+
+27
+00:02:38.286 --> 00:02:39.640
+The experiment i。
+
+28
+00:02:39.640 --> 00:02:42.453
+以上就是今天的内容，我们明天见。

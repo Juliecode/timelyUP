@@ -1,5 +1,18 @@
 [
   {
+    "id": "2026-12-02-am",
+    "date": "2026-12-02",
+    "slot": "am",
+    "title": "晨报 · 科技研发早报",
+    "notes": "欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。\n\n1. Toward Social World Models: Emergent Stories and Playable Cinematic Worlds（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.35062\n\n2. After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.35069\n\n3. Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.35150\n\n4. A Preregistered Replication of TreeOPSD on Qwen3-4B（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.35156\n\n5. Alphabet-Sequence Analogical Reasoning Across Large Language Models（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.35158\n\n6. ForecastBench-Sim: Forecasting Simulated Worlds（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.35160\n\n7. Silicon Formalism: Rules, Standards, and Judge AI（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.35183",
+    "script": "欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。\n第1条，来自arXiv cs.AI。Toward Social World Models: Emergent Stories and Playable Cinematic Worlds。\narXiv:2611.35062v1 Announce Type: new Abstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relatio。\n第2条，来自arXiv cs.AI。After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner。\narXiv:2611.35069v1 Announce Type: new Abstract: CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representation of grounded actions with batched stat。\n第3条，来自arXiv cs.AI。Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems。\narXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-depend。\n第4条，来自arXiv cs.AI。A Preregistered Replication of TreeOPSD on Qwen3-4B。\narXiv:2611.35156v1 Announce Type: new Abstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfe。\n第5条，来自arXiv cs.AI。Alphabet-Sequence Analogical Reasoning Across Large Language Models。\narXiv:2611.35158v1 Announce Type: new Abstract: Recent advances in analogical reasoning by large language models have raised the question of whether these capabilities extend across model families or 。\n第6条，来自arXiv cs.AI。ForecastBench-Sim: Forecasting Simulated Worlds。\narXiv:2611.35160v1 Announce Type: new Abstract: Predicting how a complex system will evolve is among the most general tests of reasoning under uncertainty, and among the hardest to benchmark. Real-wor。\n第7条，来自arXiv cs.AI。Silicon Formalism: Rules, Standards, and Judge AI。\narXiv:2611.35183v1 Announce Type: new Abstract: This paper replicates a judicial experiment originally conducted on 61 U.S. federal judges, this time with GPT-5 as the decision-maker. The experiment i。\n以上就是今天的内容，我们明天见。",
+    "file": "episode-20261202-am.mp3",
+    "transcript": "episode-20261202-am.txt",
+    "vtt": "episode-20261202-am.vtt",
+    "bytes": 975024,
+    "pub": "2026-12-01T22:41:42.522209+00:00"
+  },
+  {
     "id": "2026-12-01-am",
     "date": "2026-12-01",
     "slot": "am",
@@ -375,18 +388,5 @@
     "vtt": "episode-20261117-am.vtt",
     "bytes": 970560,
     "pub": "2026-11-16T22:41:08.351216+00:00"
-  },
-  {
-    "id": "2026-11-17-pm",
-    "date": "2026-11-17",
-    "slot": "pm",
-    "title": "晚报 · 科技研发早报",
-    "notes": "欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。\n\n1. When Should LLM Agents Forget? Memory Filtering Under Query-Critical Resolver Errors（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.17338\n\n2. Does the Ranking Hold? A Practitioner-Facing Audit of Hallucination Detectors on Small, Quantized, On-Device LLMs（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.17339\n\n3. LoRAWeaver: Directional Adapter Routing in LoRA Representation Space（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.17340\n\n4. Tabular Population Priors as Structured Retrieval for EHR Medication Set Prediction（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.17341\n\n5. An Operationalization of Opaque Serial Depth（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.17495\n\n6. Advancing Quantization for R&R Models with Microscaling Formats（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.17501\n\n7. A Push Down the Mountain: Framing Effects and Internal State Interventions on Collusive Behavior in a Long-Horizon LLM Agent（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.17515",
-    "script": "欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。\n第1条，来自arXiv cs.AI。When Should LLM Agents Forget? Memory Filtering Under Query-Critical Resolver Errors。\narXiv:2611.17338v1 Announce Type: new Abstract: LLM memory systems often delete facts classified as stale. We show that this hard-filtering step can reduce downstream accuracy when resolver errors del。\n第2条，来自arXiv cs.AI。Does the Ranking Hold? A Practitioner-Facing Audit of Hallucination Detectors on Small, Quantized, On-Device LLMs。\narXiv:2611.17339v1 Announce Type: new Abstract: Hallucination detection for large language models is dominated by methods evaluated on 7B-70B research models with abundant sampling budgets and exact-m。\n第3条，来自arXiv cs.AI。LoRAWeaver: Directional Adapter Routing in LoRA Representation Space。\narXiv:2611.17340v1 Announce Type: new Abstract: Large language models are expensive to update through full retraining. Parameter-efficient fine-tuning reduces the cost of adaptation, but repeated adap。\n第4条，来自arXiv cs.AI。Tabular Population Priors as Structured Retrieval for EHR Medication Set Prediction。\narXiv:2611.17341v1 Announce Type: new Abstract: Medication prediction from electronic health records is a fixed vocabulary structured prediction problem, yet recent clinical RAG systems often treat it。\n第5条，来自arXiv cs.AI。An Operationalization of Opaque Serial Depth。\narXiv:2611.17495v1 Announce Type: new Abstract: Chain-of-thought (CoT) is currently a valuable tool for overseeing AI models, but some architectural shifts could significantly reduce CoT monitorabilit。\n第6条，来自arXiv cs.AI。Advancing Quantization for R&R Models with Microscaling Formats。\narXiv:2611.17501v1 Announce Type: new Abstract: Recommendation and Ranking (R&amp;R) models, particularly in digital advertising, require massive inference throughput but exhibit extreme sensitivity t。\n第7条，来自arXiv cs.AI。A Push Down the Mountain: Framing Effects and Internal State Interventions on Collusive Behavior in a Long-Horizon LLM Agent。\narXiv:2611.17515v1 Announce Type: new Abstract: Can sustained gain-loss (valence) framing sway an LLM agent toward market manipulation? We place Gemma 3 12B into the seat of a defendant in the London 。\n以上就是今天的内容，我们明天见。",
-    "file": "episode-20261117-pm.mp3",
-    "transcript": "episode-20261117-pm.txt",
-    "vtt": "episode-20261117-pm.vtt",
-    "bytes": 970560,
-    "pub": "2026-11-16T18:50:21.582202+00:00"
   }
 ]

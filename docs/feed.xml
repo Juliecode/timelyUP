@@ -13,40 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 22:41:13 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 22:41:42 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晚报 · 科技研发早报</title>
-      <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
-
-1. When Should LLM Agents Forget? Memory Filtering Under Query-Critical Resolver Errors（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.17338
-
-2. Does the Ranking Hold? A Practitioner-Facing Audit of Hallucination Detectors on Small, Quantized, On-Device LLMs（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.17339
-
-3. LoRAWeaver: Directional Adapter Routing in LoRA Representation Space（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.17340
-
-4. Tabular Population Priors as Structured Retrieval for EHR Medication Set Prediction（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.17341
-
-5. An Operationalization of Opaque Serial Depth（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.17495
-
-6. Advancing Quantization for R&amp;R Models with Microscaling Formats（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.17501
-
-7. A Push Down the Mountain: Framing Effects and Internal State Interventions on Collusive Behavior in a Long-Horizon LLM Agent（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.17515</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261117-pm.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261117-pm.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261117-pm.mp3" length="970560" type="audio/mpeg"/>
-      <pubDate>Mon, 16 Nov 2026 18:50:21 +0000</pubDate>
-    </item>
     <item>
       <title>晨报 · 科技研发早报</title>
       <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
@@ -887,6 +858,35 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261201-am.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261201-am.mp3" length="1272816" type="audio/mpeg"/>
       <pubDate>Mon, 30 Nov 2026 22:41:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>晨报 · 科技研发早报</title>
+      <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
+
+1. Toward Social World Models: Emergent Stories and Playable Cinematic Worlds（来源：arXiv cs.AI）
+   https://arxiv.org/abs/2611.35062
+
+2. After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner（来源：arXiv cs.AI）
+   https://arxiv.org/abs/2611.35069
+
+3. Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems（来源：arXiv cs.AI）
+   https://arxiv.org/abs/2611.35150
+
+4. A Preregistered Replication of TreeOPSD on Qwen3-4B（来源：arXiv cs.AI）
+   https://arxiv.org/abs/2611.35156
+
+5. Alphabet-Sequence Analogical Reasoning Across Large Language Models（来源：arXiv cs.AI）
+   https://arxiv.org/abs/2611.35158
+
+6. ForecastBench-Sim: Forecasting Simulated Worlds（来源：arXiv cs.AI）
+   https://arxiv.org/abs/2611.35160
+
+7. Silicon Formalism: Rules, Standards, and Judge AI（来源：arXiv cs.AI）
+   https://arxiv.org/abs/2611.35183</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261202-am.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261202-am.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261202-am.mp3" length="975024" type="audio/mpeg"/>
+      <pubDate>Tue, 01 Dec 2026 22:41:42 +0000</pubDate>
     </item>
   </channel>
 </rss>
