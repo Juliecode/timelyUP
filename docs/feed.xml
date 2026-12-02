@@ -13,40 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 22:41:42 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:03:46 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晨报 · 科技研发早报</title>
-      <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
-
-1. When Should LLM Agents Forget? Memory Filtering Under Query-Critical Resolver Errors（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.17338
-
-2. Does the Ranking Hold? A Practitioner-Facing Audit of Hallucination Detectors on Small, Quantized, On-Device LLMs（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.17339
-
-3. LoRAWeaver: Directional Adapter Routing in LoRA Representation Space（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.17340
-
-4. Tabular Population Priors as Structured Retrieval for EHR Medication Set Prediction（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.17341
-
-5. An Operationalization of Opaque Serial Depth（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.17495
-
-6. Advancing Quantization for R&amp;R Models with Microscaling Formats（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.17501
-
-7. A Push Down the Mountain: Framing Effects and Internal State Interventions on Collusive Behavior in a Long-Horizon LLM Agent（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.17515</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261117-am.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261117-am.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261117-am.mp3" length="970560" type="audio/mpeg"/>
-      <pubDate>Mon, 16 Nov 2026 22:41:08 +0000</pubDate>
-    </item>
     <item>
       <title>晚报 · 科技研发早报</title>
       <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
@@ -887,6 +858,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261202-am.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261202-am.mp3" length="975024" type="audio/mpeg"/>
       <pubDate>Tue, 01 Dec 2026 22:41:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>晚报 · 智驾与执行器前沿速递：从人形机器人关节进展到车规级功率半导体创新</title>
+      <description>各位研发工程师朋友，大家好，欢迎收听今天的科技早报与技术分析。我是你们的主播。今天我们从全球最新资讯中，精选了 7 条覆盖 AI 前沿、汽车智能化和机器人的重磅技术动态。特别是人形机器人的关节执行器、稀土永磁替代方案以及车载功率器件的最新进展，对我们从事转向系统和电机控制的工程师来说非常有启发。接下来，我们直接进入今天的详细内容。
+
+1. Niron Magnetics to build $1.8 billion rare-earth-free magnet plant in Alabama（来源：Charged EVs）
+   应用分析：目前现阶段在量产EPS和机器人关节上，铁氮化物等无稀土永磁体在转矩密度、高温退磁特性和综合成本上仍需验证，短期内无法直接替换现有的高性能NdFeB（钕铁硼）电机。但在前瞻研发阶段，建议密切关注其材料特性的磁性能数据，评估其在低成本C-EPS或非关键辅助电机上的可行性。
+   https://chargedevs.com/newswire/niron-magnetics-to-build-1-8-billion-rare-earth-free-magnet-plant-in-alabama/
+
+2. Nidec Mobility selects onsemi SiC JFETs for hybrid-vehicle DC-DC converters（来源：Charged EVs）
+   应用分析：如果你的团队正在研发面向800V高压平台或线控转向的冗余域控/集中式电源架构，SiC JFET的常开特性与高效开关表现值得纳入高压DC-DC或逆变器功率级设计的技术预研中，有助于进一步提升功率密度。
+   https://chargedevs.com/newswire/nidec-mobility-selects-onsemi-sic-jfets-for-hybrid-vehicle-dc-dc-converters/
+
+3. Xpeng exec says China's legged robot export controls won't affect Iron, H2 2027 global deliveries intact（来源：CnEVPost）
+   应用分析：可以持续关注小鹏Iron在关节电机、减速机集成以及一体化控制器上的工程实现。人形机器人的高集成度关节设计思路，对于我们把EPS电机、减速机构和控制器进一步紧凑化集成的软硬件架构设计，有很好的技术溢出和参考价值。
+   https://cnevpost.com/2026/12/02/xpeng-china-legged-robot-export-controls-wont-affect-iron/
+
+4. Proception takes hands-first approach with Pro-1 robot（来源：The Robot Report）
+   应用分析：腱绳驱动带来的柔性传动和非线性摩擦补偿，非常考验状态观测器与前馈控制的设计。如果你在做EPS的路感还原、摩擦补偿或回正控制，可以借鉴其在处理多自由度柔性传动和力矩精确追踪时的控制算法思路。
+   https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/
+
+5. CATL, SAIC-GM-Wuling strike battery swap deal to build 1-million-vehicle ecosystem（来源：Charged EVs）
+   应用分析：作为底盘和EPS工程师，换电车型的整车质心变化、前轴载荷分布调整会对转向助力特性和回正手感产生实际影响。我们需要在前期标定阶段，针对换电车型不同的载荷状态，考虑建立自适应的助力曲线或动态阻尼补偿策略。
+   https://cnevpost.com/2026/02/catl-saic-gm-wuling-battery-swap-deal-1-million-vehicle-ecosystem/
+
+6. Embedded Embraces AI Agents For Development（来源：EE Times）
+   应用分析：在日常工作中，可以尝试引入AI工具辅助编写底层嵌入式C代码、编写单元测试用例，或者辅助处理MATLAB/Simulink模型的代码生成配置。但在涉及功能安全（ISO 26262）的关键控制代码（如FOC电流环和安全监控逻辑）时，必须坚持人工严格审查和HIL台架验证，不能盲目全盘依赖AI。
+   https://www.eetimes.com/embedded-embraces-ai-agents-for-development/
+
+7. Accelerating LLM Inference for Physical AI with Speculative Decoding（来源：EE Times）
+   应用分析：对于我们探索用AI/数据驱动方法（如神经网络观测器、基于强化学习的非线性控制优化）替代传统PID或模型预测控制时，边缘端算力和推理延迟是最大瓶颈。推测解码等边缘加速方案为未来在车载MCU或域控上部署端到端AI控制策略提供了可行的硬件和算法优化路径。
+   https://www.eetimes.com/physical-ai-speculative-decoding</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261202-pm.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261202-pm.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261202-pm.mp3" length="1760976" type="audio/mpeg"/>
+      <pubDate>Wed, 02 Dec 2026 06:03:46 +0000</pubDate>
     </item>
   </channel>
 </rss>
