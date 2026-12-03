@@ -13,40 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 03 Dec 2026 09:41:05 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:08:40 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晚报 · 科技研发早报</title>
-      <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
-
-1. NEBench R1: a Reasoning Benchmark for Evaluating Nuclear Domain Competence in Large Language Models（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.21682
-
-2. Chain-of-Thought Controllability Can Reduce Chain-of-Thought Monitorability（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.21799
-
-3. How Much of SAR Vehicle Recognition Is the Vehicle? Background Shortcuts, Angle Gaps and Partial Libraries on MSTAR and ATRNet-STAR（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.21827
-
-4. Auditors Struggle to Catch Sabotage In End-to-End Transcripts of AI Safety Research（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.21832
-
-5. Language Models Can Rewrite Their Own Weights（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.21885
-
-6. DNeo: Your Parallel Draft Model Needs Better Target Feature Encoding（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.21925
-
-7. SLED: Sensor SLicing from Edge to Datacenter（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.21937</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261119-pm.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261119-pm.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261119-pm.mp3" length="956304" type="audio/mpeg"/>
-      <pubDate>Wed, 18 Nov 2026 17:29:26 +0000</pubDate>
-    </item>
     <item>
       <title>晨报 · 科技研发早报</title>
       <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
@@ -908,6 +879,39 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261203-pm.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261203-pm.mp3" length="1191456" type="audio/mpeg"/>
       <pubDate>Thu, 03 Dec 2026 09:41:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>晨报 · 研发工程师科技早报：聚焦AI前沿、汽车智能化与机器人关键进展</title>
+      <description>各位研发工程师朋友们大家好，今天是技术早报时间。今天我们从全球开源社区与行业动态中，精选了 7 条最具技术价值的硬核资讯，重点覆盖 AI 前沿突破、汽车电子与电驱智能化、以及机器人执行器方向。让我们直奔主题，看看今天有哪些值得关注的底层技术演进。
+
+1. Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement（来源：arXiv cs.LG）
+   应用分析：在当前的 EPS 控制器和底盘域控中，虽然我们不直接运行大语言模型，但对于基于神经网络观测器的复杂非线性系统辨识和全状态实时估计，这类兼顾精度与常数级计算复杂度的线性化架构极具参考价值。我们可以关注其在边缘端推理延迟方面的表现，评估其未来迁移到车载轻量化实时控制算法中的可行性。
+   https://arxiv.org/abs/2612.02459
+
+2. SympNO: Intrinsic structure-preserving symplectic neural operator for Hamiltonian PDEs（来源：arXiv cs.LG）
+   应用分析：在进行永磁同步电机的多物理场设计和非线性控制建模时，传统的有限元仿真计算量巨大。我们可以尝试利用 SympNO 这类保持物理结构不变的神经算子，建立高精度的电机与传动系统降阶模型，用于仿真分析转矩脉动和温度场变化，大幅提升算法在 MATLAB 仿真中的迭代与标定效率。
+   https://arxiv.org/abs/2612.02459
+
+3. onsemi Expands Automotive Power Collaboration with Toyota Industries and Nidec Mobility（来源：Power Electronics News）
+   应用分析：作为从事电机控制和逆变器软硬件开发的工程师，碳化硅器件的开关特性、驱动电路设计以及高频下的 EMI 抑制至关重要。我们在进行新一代高效逆变器和驱动控制器选型时，需重点跟踪这类车规级功率器件（如 EliteSiC JFETs）的动态特性，优化我们的死区补偿、PWM 调制策略及损耗模型。
+   https://www.powerelectronicsnews.com/onsemi-expands-automotive-power-collaboration-with-toyota-industries-and-nidec-mobility/
+
+4. Advanced Magnet Lab offers single-piece PM-360 SmFeN magnets for electric motors（来源：）
+   应用分析：在 P-EPS、R-EPS 或是机器人关节用永磁同步电机的电磁设计中，电机的退磁风险和高温下的性能衰减一直是技术难点。我们可以采购该单片式 SmFeN 永磁体样品进行台架测试，评估其在极端温度和弱磁控制工况下的磁通表现，探索其在减少稀土依赖、提升电机热稳定性及降低成本方面的应用潜力。
+
+5. Advanced Magnet Lab offers single-piece PM-360 SmFeN magnets for electric motors（来源：Charged EVs）
+   应用分析：在进行高转矩密度永磁同步电机设计时，退磁边界和高温稳定性是核心考核指标。我们可以将该材料引入磁路仿真与台架验证环节，评估其在无传感器控制高转速区域的表现，为未来高性能、低成本的 EPS 电机选型提供实质性数据支持。
+   https://chargedevs.com/newswire/advanced-magnet-lab-offers-single-piece-pm-360-smfen-magnets-for-electric-motors
+
+6. SafeWorld collaborates with NVIDIA to further safety testing for robotics（来源：）
+   应用分析：在推进线控转向系统的架构设计和功能安全（ISO 26262）验证时，传统的软硬件故障注入和台架测试正面临效率瓶颈。我们可以关注英伟达及相关安全测试工作流在仿真与虚拟验证（HIL/SIL）方面的最新方法，将其引入到 EPS 及线控转向系统冗余切换与故障降级策略的自动化验证中。
+
+7. Xpeng humanoid robot to be priced over $44,740, CEO sees 50% margin（来源：）
+   应用分析：人形机器人的旋转与线性关节执行器在电机选型、FOC 控制、转矩脉动抑制以及高功率密度设计上，与汽车 EPS 电机和线控转向执行器高度重合。我们可以密切关注头部主机厂在机器人关节供应链和控制算法上的技术溢出，将其在电机轻量化、高响应控制上的工程经验反哺到汽车转向系统研发中。</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261204-am.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261204-am.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261204-am.mp3" length="1975536" type="audio/mpeg"/>
+      <pubDate>Thu, 03 Dec 2026 21:08:40 +0000</pubDate>
     </item>
   </channel>
 </rss>
