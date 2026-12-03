@@ -13,40 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 17:00:11 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:41:05 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晨报 · 科技研发早报</title>
-      <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
-
-1. Human.md（来源：Hacker News）
-   https://www.human-md.ai/
-
-2. Launch HN: StarSling (YC P25) – Self-improving CI for agent-volume repos（来源：Hacker News）
-   https://starsling.dev
-
-3. Advancing computer-use agents for healthcare teams（来源：Hacker News）
-   https://openai.com/index/advancing-computer-use-for-healthcare-teams/
-
-4. MAI Code 2 and Code 2 Flash（来源：Hacker News）
-   https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/
-
-5. Not Everything Needs an LLM（来源：Hacker News）
-   https://newsletter.posthog.com/p/decision-models
-
-6. Apple Services Down（来源：Hacker News）
-   https://developer.apple.com/system-status/
-
-7. GPT‑6.2 Astra and Sol（来源：Hacker News）
-   https://openai.com/index/introducing-gpt-6-2-astra-sol/</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261118-am.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261118-am.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261118-am.mp3" length="1093248" type="audio/mpeg"/>
-      <pubDate>Tue, 17 Nov 2026 22:41:11 +0000</pubDate>
-    </item>
     <item>
       <title>晚报 · 科技研发早报</title>
       <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
@@ -901,6 +872,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261203-am.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261203-am.mp3" length="1448784" type="audio/mpeg"/>
       <pubDate>Wed, 02 Dec 2026 17:00:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>晚报 · 聚焦汽车电子、电机控制与机器人前沿：车载永磁材料、智能转向与AI控制动态</title>
+      <description>各位研发工程师朋友大家好，欢迎收听今天的科技早报。今天我们重点关注汽车智能化、电机与功率电子、以及机器人和AI前沿的最新动态。作为底层控制和嵌入式研发人员，今天有几条关于新型永磁材料、电机电压应力治理以及人形机器人商业化的资讯非常值得我们深入剖析。接下来让我们直奔主题。
+
+1. Advanced Magnet Lab offers single-piece PM-360 SmFeN magnets for electric motors（来源：Charged EVs）
+   应用分析：对于正在做EPS电机选型和转矩密度提升的我们来说，可以申请该材料进行样品测试。评估其在高温下的退磁特性、机械强度以及配合FOC控制时的反电动势波形，看是否能用在对成本和抗退磁要求极高的P-EPS或R-EPS电机上。
+   https://chargedevs.com/newswire/advanced-magnet-lab-offers-single-piece-pm-360-smfen-magnets-for-electric-motors/
+
+2. Smart Coils: A Solution to Uneven Voltage Stress Distribution in SiC-Driven AC Motors（来源：Power Electronics News）
+   应用分析：在我们的控制器软硬件开发中，若向高压SiC逆变器演进，高dv/dt带来的绕组局部放电和轴承电流是老难题。该技术提供了硬件层面的思路，我们可以关注其在电机端部的阻抗匹配设计，提升系统功能安全和EMC表现。
+   https://www.powerelectronicsnews.com/Smart-Coils-A-Solution-to-Uneven-Voltage-Stress-Distribution-in-SiC-Driven-AC-Motors/
+
+3. Xpeng humanoid robot to be priced over $44,740, CEO sees 50% margin（来源：CnEVPost）
+   应用分析：作为从事汽车EPS和转向架构的工程师，人形机器人的关节伺服电机控制策略、转矩脉动抑制以及高功率密度设计与我们的线控转向（Steer-by-Wire）执行机构完美契合。我们可以借鉴其供应链成本控制和执行器冗余架构的工程经验。
+   https://cnevpost.com/2026/12/03/xpeng-humanoid-robot-to-be-priced-over-usd-44740/
+
+4. Google says its new Gemini 4 voice model is faster — and can speak before you do（来源：The Verge）
+   应用分析：在我们的车机与底盘跨域融合开发中，极低延迟的语音交互可以更好地与车辆动态标定、驾驶模式切换结合。虽然不直接参与底层FOC控制，但可以作为高层语音调校指令的输入通道，提升智能座舱对底盘状态的控制体验。
+   https://www.theverge.com/tech/1048977/google-gemini-4-live-launch
+
+5. SafeWorld collaborates with NVIDIA to further safety testing for robotics（来源：The Robot Report）
+   应用分析：在进行EPS和线控转向的ISO 26262功能安全设计与故障诊断降级验证时，我们可以参考其针对AI智能体的安全测试工作流，引入虚拟仿真（MIL/SIL/HIL）中的极限场景生成与自动化安全边界测试方法。
+   https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/
+
+6. Nio's all-new ET5 Touring to begin deliveries in April 2027 with major upgrades, president says（来源：CnEVPost）
+   应用分析：作为底盘和EPS研发人员，主流车企的产品大改款周期意味着我们要提前对转向手感调校、NVH性能以及底盘域控软件架构进行前瞻性迭代。我们要关注其平台化架构对转向系统在响应速度和鲁棒性上的新指标要求。
+   https://cnevpost.com/2026/12/03/nio-new-et5-touring-begin-deliveries-april-2027-major-upgrades/
+
+7. Can AI Master the Art of Analog Design?（来源：EE Times）
+   应用分析：在EPS控制器硬件开发中，功率级驱动电路、电流采样滤波电路和电源管理芯片的模拟设计常常需要大量反复调试。我们可以关注和尝试这类物理感知AI工具，用来辅助优化PCB版图寄生参数提取和电流采样噪声抑制，缩短设计闭环周期。
+   https://www.eetimes.com/can-ai-master-the-art-of-analog-design/</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261203-pm.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261203-pm.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261203-pm.mp3" length="1191456" type="audio/mpeg"/>
+      <pubDate>Thu, 03 Dec 2026 09:41:05 +0000</pubDate>
     </item>
   </channel>
 </rss>

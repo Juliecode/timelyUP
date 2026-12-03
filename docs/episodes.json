@@ -1,5 +1,18 @@
 [
   {
+    "id": "2026-12-03-pm",
+    "date": "2026-12-03",
+    "slot": "pm",
+    "title": "晚报 · 聚焦汽车电子、电机控制与机器人前沿：车载永磁材料、智能转向与AI控制动态",
+    "notes": "各位研发工程师朋友大家好，欢迎收听今天的科技早报。今天我们重点关注汽车智能化、电机与功率电子、以及机器人和AI前沿的最新动态。作为底层控制和嵌入式研发人员，今天有几条关于新型永磁材料、电机电压应力治理以及人形机器人商业化的资讯非常值得我们深入剖析。接下来让我们直奔主题。\n\n1. Advanced Magnet Lab offers single-piece PM-360 SmFeN magnets for electric motors（来源：Charged EVs）\n   应用分析：对于正在做EPS电机选型和转矩密度提升的我们来说，可以申请该材料进行样品测试。评估其在高温下的退磁特性、机械强度以及配合FOC控制时的反电动势波形，看是否能用在对成本和抗退磁要求极高的P-EPS或R-EPS电机上。\n   https://chargedevs.com/newswire/advanced-magnet-lab-offers-single-piece-pm-360-smfen-magnets-for-electric-motors/\n\n2. Smart Coils: A Solution to Uneven Voltage Stress Distribution in SiC-Driven AC Motors（来源：Power Electronics News）\n   应用分析：在我们的控制器软硬件开发中，若向高压SiC逆变器演进，高dv/dt带来的绕组局部放电和轴承电流是老难题。该技术提供了硬件层面的思路，我们可以关注其在电机端部的阻抗匹配设计，提升系统功能安全和EMC表现。\n   https://www.powerelectronicsnews.com/Smart-Coils-A-Solution-to-Uneven-Voltage-Stress-Distribution-in-SiC-Driven-AC-Motors/\n\n3. Xpeng humanoid robot to be priced over $44,740, CEO sees 50% margin（来源：CnEVPost）\n   应用分析：作为从事汽车EPS和转向架构的工程师，人形机器人的关节伺服电机控制策略、转矩脉动抑制以及高功率密度设计与我们的线控转向（Steer-by-Wire）执行机构完美契合。我们可以借鉴其供应链成本控制和执行器冗余架构的工程经验。\n   https://cnevpost.com/2026/12/03/xpeng-humanoid-robot-to-be-priced-over-usd-44740/\n\n4. Google says its new Gemini 4 voice model is faster — and can speak before you do（来源：The Verge）\n   应用分析：在我们的车机与底盘跨域融合开发中，极低延迟的语音交互可以更好地与车辆动态标定、驾驶模式切换结合。虽然不直接参与底层FOC控制，但可以作为高层语音调校指令的输入通道，提升智能座舱对底盘状态的控制体验。\n   https://www.theverge.com/tech/1048977/google-gemini-4-live-launch\n\n5. SafeWorld collaborates with NVIDIA to further safety testing for robotics（来源：The Robot Report）\n   应用分析：在进行EPS和线控转向的ISO 26262功能安全设计与故障诊断降级验证时，我们可以参考其针对AI智能体的安全测试工作流，引入虚拟仿真（MIL/SIL/HIL）中的极限场景生成与自动化安全边界测试方法。\n   https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/\n\n6. Nio's all-new ET5 Touring to begin deliveries in April 2027 with major upgrades, president says（来源：CnEVPost）\n   应用分析：作为底盘和EPS研发人员，主流车企的产品大改款周期意味着我们要提前对转向手感调校、NVH性能以及底盘域控软件架构进行前瞻性迭代。我们要关注其平台化架构对转向系统在响应速度和鲁棒性上的新指标要求。\n   https://cnevpost.com/2026/12/03/nio-new-et5-touring-begin-deliveries-april-2027-major-upgrades/\n\n7. Can AI Master the Art of Analog Design?（来源：EE Times）\n   应用分析：在EPS控制器硬件开发中，功率级驱动电路、电流采样滤波电路和电源管理芯片的模拟设计常常需要大量反复调试。我们可以关注和尝试这类物理感知AI工具，用来辅助优化PCB版图寄生参数提取和电流采样噪声抑制，缩短设计闭环周期。\n   https://www.eetimes.com/can-ai-master-the-art-of-analog-design/",
+    "script": "各位研发工程师朋友大家好，欢迎收听今天的科技早报。我是你们的技术分析师。今天我们重点精选了七条涵盖汽车底盘、电机控制、功率电子以及机器人和AI前沿的重要资讯。让我们逐一来看看对我们的日常研发有哪些务实的价值。首先第一条来自Charged EVs，先进磁体实验室推出了单片PM-360钆铁氮永磁材料，供电机开发者进行原型测试。这对我们做永磁同步电机选型和提升转矩密度非常重要。钆铁氮作为新型磁材，能降低稀土供应链风险。我们的应用建议是：可以申请样品进行台架测试，重点评估其在高温下的退磁特性以及在FOC矢量控制下的反电动势波形，看能否在P-EPS或R-EPS电机中落地。第二条关注功率电子。Power Electronics News报道了一种针对SiC驱动交流电机的智能线圈技术，利用快速氮化镓开关解决电压应力分布不均问题。这对我们应对高压SiC逆变器带来的绕组局部放电和轴承电流痛点很有启发。硬件开发中，我们可以关注其在电机端部的阻抗匹配设计，提升系统的功能安全与EMC表现。第三条看机器人与汽车的交叉点。CnEVPost报道，小鹏汽车CEO预计其人形机器人业务在未来三 to 五年利润将超过汽车业务，定价超过四万四千多美元，毛利率达百分之五十。这反映出机器人执行器与汽车底盘在电机控制和减速机构上的高度同源。我们可以借鉴其供应链成本控制和执行器冗余架构的经验，将其快速转为我们线控转向执行机构的参考。第四条来自The Verge，谷歌发布了更快的Gemini 4 Live语音模型，响应速度提升了三倍，并支持多模态 proactive video。在车端交互上，超低延迟的语音能更好地与驾驶模式和底盘动态调校指令结合，提升智能座舱的整体驾乘体验。第五条聚焦机器人安全。The Robot Report报道，SafeWorld正与英伟达合作推进机器人安全测试工作流与基准。这对我们从事EPS和线控转向的ISO 26262功能安全设计与故障诊断降级非常有参考价值，我们可以借鉴其在虚拟仿真中的极限场景生成与安全边界测试方法。第六条关注整车动态。CnEVPost报道，蔚来全新ET5 Touring将在二零二六年十二月十九日开启预售，并于二零二七年四月开始交付。主流车企的高频产品迭代要求我们在底盘和EPS软硬件上保持前瞻性，持续优化转向手感调校和NVH性能。最后第七条来自EE Times，探讨了物理感知AI模型如何加速模拟电路设计与自动化仿真。在我们的EPS控制器硬件开发中，功率级电路和电流采样滤波的模拟设计常常耗费大量精力。我们可以关注并尝试这类物理感知AI工具，辅助优化寄生参数和噪声抑制，缩短设计闭环周期。以上就是今天早报的全部内容。感谢收听，我们明天见。",
+    "file": "episode-20261203-pm.mp3",
+    "transcript": "episode-20261203-pm.txt",
+    "vtt": "episode-20261203-pm.vtt",
+    "bytes": 1191456,
+    "pub": "2026-12-03T09:41:05.153349+00:00"
+  },
+  {
     "id": "2026-12-03-am",
     "date": "2026-12-03",
     "slot": "am",
@@ -375,18 +388,5 @@
     "vtt": "episode-20261119-pm.vtt",
     "bytes": 956304,
     "pub": "2026-11-18T17:29:26.200950+00:00"
-  },
-  {
-    "id": "2026-11-18-am",
-    "date": "2026-11-18",
-    "slot": "am",
-    "title": "晨报 · 科技研发早报",
-    "notes": "欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。\n\n1. Human.md（来源：Hacker News）\n   https://www.human-md.ai/\n\n2. Launch HN: StarSling (YC P25) – Self-improving CI for agent-volume repos（来源：Hacker News）\n   https://starsling.dev\n\n3. Advancing computer-use agents for healthcare teams（来源：Hacker News）\n   https://openai.com/index/advancing-computer-use-for-healthcare-teams/\n\n4. MAI Code 2 and Code 2 Flash（来源：Hacker News）\n   https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/\n\n5. Not Everything Needs an LLM（来源：Hacker News）\n   https://newsletter.posthog.com/p/decision-models\n\n6. Apple Services Down（来源：Hacker News）\n   https://developer.apple.com/system-status/\n\n7. GPT‑6.2 Astra and Sol（来源：Hacker News）\n   https://openai.com/index/introducing-gpt-6-2-astra-sol/",
-    "script": "欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。\n第1条，来自Hacker News。Human.md。\nArticle URL: https://www.human-md.ai/ Comments URL: https://news.ycombinator.com/item?id=50537962 Points: 43 # Comments: 32。\n第2条，来自Hacker News。Launch HN: StarSling (YC P25) – Self-improving CI for agent-volume repos。\nWe’re Yonas and Daniel and we’re building StarSling ( https://starsling.dev ), fast GitHub Actions runners with AI agents that ship PRs to continuously improve your tests and workflows. Every CI job g。\n第3条，来自Hacker News。Advancing computer-use agents for healthcare teams。\nArticle URL: https://openai.com/index/advancing-computer-use-for-healthcare-teams/ Comments URL: https://news.ycombinator.com/item?id=50535898 Points: 27 # Comments: 19。\n第4条，来自Hacker News。MAI Code 2 and Code 2 Flash。\nArticle URL: https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/ Comments URL: https://news.ycombinator.com/item?id=50535885 Points: 224 # Comments: 106。\n第5条，来自Hacker News。Not Everything Needs an LLM。\nArticle URL: https://newsletter.posthog.com/p/decision-models Comments URL: https://news.ycombinator.com/item?id=50535740 Points: 42 # Comments: 7。\n第6条，来自Hacker News。Apple Services Down。\nArticle URL: https://developer.apple.com/system-status/ Comments URL: https://news.ycombinator.com/item?id=50535238 Points: 558 # Comments: 306。\n第7条，来自Hacker News。GPT‑6.2 Astra and Sol。\nArticle URL: https://openai.com/index/introducing-gpt-6-2-astra-sol/ Comments URL: https://news.ycombinator.com/item?id=50535230 Points: 942 # Comments: 588。\n以上就是今天的内容，我们明天见。",
-    "file": "episode-20261118-am.mp3",
-    "transcript": "episode-20261118-am.txt",
-    "vtt": "episode-20261118-am.vtt",
-    "bytes": 1093248,
-    "pub": "2026-11-17T22:41:11.471609+00:00"
   }
 ]
