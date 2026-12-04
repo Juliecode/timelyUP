@@ -13,40 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:41:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:20:02 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晚报 · 科技研发早报</title>
-      <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
-
-1. NEBench R1: a Reasoning Benchmark for Evaluating Nuclear Domain Competence in Large Language Models（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.21682
-
-2. Chain-of-Thought Controllability Can Reduce Chain-of-Thought Monitorability（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.21799
-
-3. How Much of SAR Vehicle Recognition Is the Vehicle? Background Shortcuts, Angle Gaps and Partial Libraries on MSTAR and ATRNet-STAR（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.21827
-
-4. Auditors Struggle to Catch Sabotage In End-to-End Transcripts of AI Safety Research（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.21832
-
-5. Language Models Can Rewrite Their Own Weights（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.21885
-
-6. DNeo: Your Parallel Draft Model Needs Better Target Feature Encoding（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.21925
-
-7. SLED: Sensor SLicing from Edge to Datacenter（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.21937</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261120-pm.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261120-pm.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261120-pm.mp3" length="957456" type="audio/mpeg"/>
-      <pubDate>Thu, 19 Nov 2026 17:35:08 +0000</pubDate>
-    </item>
     <item>
       <title>晨报 · 科技研发早报</title>
       <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
@@ -919,6 +890,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261204-pm.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261204-pm.mp3" length="1708416" type="audio/mpeg"/>
       <pubDate>Fri, 04 Dec 2026 09:41:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>晚报 · 汽车与机器人工程技术早报：聚焦电动助力转向、电机控制与物理人工智能</title>
+      <description>工程师朋友们早上好，今天是二零二六年十二月五日。欢迎收听今天的汽车与机器人工程技术早报。今天我们精选了七条紧贴汽车智能化、机器人执行器以及AI前沿的技术资讯，结合我们从事电动助力转向和电机控制的研发背景，看看这些前沿进展对我们的系统架构、电机控制策略以及软硬件开发有着怎样的实际参考价值。接下来让我们进入今天的详细内容。
+
+1. Onsemi Discuss EliteSiC M4, the Company's First Trench-Based SiC Platform（来源：Power Electronics News）
+   应用分析：在12V转向系统向更高电压架构或大功率R-EPS演进时，可以评估此类沟槽栅碳化硅器件在功率级设计中的应用，提升开关频率、减小转矩纹波并优化系统热管理。
+   https://www.powerelectronicsnews.com/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronica-2026/electronical-2026-onsemi-takes-on-trench-for-sic
+
+2. TDK Expands i1C DC-DC Converter Series for Physical AI Systems（来源：Power Electronics News）
+   应用分析：在设计冗余架构的EPS控制器或人形机器人关节驱动电源时，可参考其高效率与小体积方案，解决紧凑空间内的电能转换与热耗散问题。
+   https://www.powerelectronicsnews.com/tdk-expands-i1c-dc-dc-converter-series-for-physical-ai-systems/
+
+3. Let’s Get Physical (AI) with Humanoid Robotics（来源：EE Times）
+   应用分析：可以直接将人形机器人关节执行器的控制策略、低惯量PMSM电机设计及抗扰动算法，借鉴并迁移至高性能转向系统的研发中。
+   https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/
+
+4. U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections（来源：The Robot Report）
+   应用分析：关注其执行器在面对外部冲击和不确定负载时的动态响应，这与EPS在颠簸路面下的转矩脉动抑制与手感还原逻辑相通。
+   https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/
+
+5. Tesla updates driver assistance options on China website, signaling imminent FSD roll-out（来源：CnEVPost）
+   应用分析：线控转向是高阶自动驾驶的底层硬件支撑，FSD的推进意味着对转向系统的全冗余、高功能安全及精确路感还原提出了更迫切的需求。
+   https://cnevpost.com/2026/12/04/tesla-updates-driver-assistance-options-china-imminent-fsd-roll-out/
+
+6. Building Smarter, More Efficient AMRs with Integrated AI Compute and Software（来源：EE Times）
+   应用分析：可评估在EPS或机器人MCU/SoC上引入轻量化边缘AI算力，用于在线参数辨识、摩擦补偿和故障预测性维护。
+   https://www.eetimes.com/building-smarter-more-efficient-amrs-with-integrated-ai-compute-and-software/
+
+7. Elon Musk says Tesla FSD could win China and EU-wide approval this month（来源：CnEVPost）
+   应用分析：在进行下一代P-EPS、R-EPS以及线控转向系统设计时，必须前置对标国际国内最新的功能安全和法规要求。
+   https://cnevpost.com/2026/12/04/musk-tesla-fsd-could-win-china-eu-approval-dec/</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261205-pm.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261205-pm.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261205-pm.mp3" length="1267776" type="audio/mpeg"/>
+      <pubDate>Fri, 04 Dec 2026 17:20:02 +0000</pubDate>
     </item>
   </channel>
 </rss>
