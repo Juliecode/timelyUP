@@ -13,40 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 04 Dec 2026 17:20:02 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 22:41:31 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晨报 · 科技研发早报</title>
-      <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
-
-1. NEBench R1: a Reasoning Benchmark for Evaluating Nuclear Domain Competence in Large Language Models（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.21682
-
-2. Chain-of-Thought Controllability Can Reduce Chain-of-Thought Monitorability（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.21799
-
-3. How Much of SAR Vehicle Recognition Is the Vehicle? Background Shortcuts, Angle Gaps and Partial Libraries on MSTAR and ATRNet-STAR（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.21827
-
-4. Auditors Struggle to Catch Sabotage In End-to-End Transcripts of AI Safety Research（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.21832
-
-5. Language Models Can Rewrite Their Own Weights（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.21885
-
-6. DNeo: Your Parallel Draft Model Needs Better Target Feature Encoding（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.21925
-
-7. SLED: Sensor SLicing from Edge to Datacenter（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.21937</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261120-am.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261120-am.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261120-am.mp3" length="957456" type="audio/mpeg"/>
-      <pubDate>Thu, 19 Nov 2026 22:40:51 +0000</pubDate>
-    </item>
     <item>
       <title>晚报 · 科技研发早报</title>
       <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
@@ -926,6 +897,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261205-pm.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261205-pm.mp3" length="1267776" type="audio/mpeg"/>
       <pubDate>Fri, 04 Dec 2026 17:20:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>晨报 · 研发工程师科技早报：聚焦汽车智能化、电机控制与物理AI前沿</title>
+      <description>各位工程师朋友们大家好，欢迎收听今天的科技早报。今天我们重点关注汽车智能化、电机控制及人形机器人领域的最新技术动态。以下是为您精选的七条重要资讯。
+
+1. Onsemi and Toyota team up on electric compressors for electrified vehicles（来源：Charged EVs）
+   应用分析：在我们的EPS和电驱动软硬件开发中，功率半导体的选型和开关损耗、纹波抑制至关重要。我们可以借鉴其在功率器件和高效电机驱动集成设计上的思路，特别是在高压系统下的热管理与逆变器效率优化方案，提升系统功率密度。
+   https://chargedevs.com/newswire/onsemi-and-toyota-team-up-on-electric-compressors-for-electrified-vehicles/
+
+2. Electronica 2026: Onsemi Takes on Trench For SiC（来源：Power Electronics News）
+   应用分析：在线控转向（Steer-by-Wire）及大功率R-EPS的控制器设计中，功率级器件的开关速度和导通损耗直接决定了FOC控制的PWM频率和转矩脉动控制效果。我们需要关注这类新型沟槽碳化硅器件在车规级MCU驱动下的开关噪声与电磁兼容（EMC）表现，评估其在提升电机控制带宽上的潜力。
+   https://www.powerelectronicsnews.com/electronica-2026/onsemi-takes-on-trench-for-sic/
+
+3. TDK Expands i1C DC-DC Converter Series for Physical AI Systems（来源：Power Electronics News）
+   应用分析：在人形机器人关节执行器和汽车分布式智能执行机构的设计中，电源隔离与高效降压是核心痛点。该高效率降压转换器可直接参考用于我们的电机控制器局部低压供电（如MCU、采样电路和栅极驱动电源），有助于减小控制器体积并提升系统整体热性能。
+   https://www.powerelectronicsnews.com/tdk-expands-i1c-dc-dc-converter-series-for-physical-ai-systems/
+
+4. Inbolt 3D vision runs on Universal Robots’ Gen 7 controller（来源：The Robot Report）
+   应用分析：虽然我们主要做底层的EPS助力策略和手感调校，但在产线测试、HIL台架自动化测试以及末端执行器的标定环节，视觉与伺服控制的结合能大幅提升自动化标定效率。我们可以关注其实时反馈闭环在减小轨迹/位置误差上的控制算法实现方式。
+   https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7 controller/
+
+5. U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections（来源：The Robot Report）
+   应用分析：人形机器人的手臂和腿部关节高度依赖高性能的PMSM永磁同步电机及FOC力矩闭环控制。我们可以从其高动态响应、转矩脉动抑制以及轻量化关节设计中汲取灵感，反哺我们对高性能P-EPS或R-EPS电机的转矩密度和控制鲁棒性优化。
+   https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/
+
+6. Tesla updates driver assistance options on China website, signaling imminent FSD roll-out（来源：CnEVPost）
+   应用分析：FSD的普及将加速汽车从传统辅助驾驶向完全自动驾驶演进，这直接倒逼线控转向系统成为标配。作为EPS研发工程师，我们需要加快推进线控转向的冗余架构设计、功能安全ISO 26262合规性验证，以及高带宽无传感器控制策略的工程落地，以满足高级自动驾驶对转向执行机构的严苛要求。
+   https://cnevpost.com/2026/12/04/tesla-updates-driver-assistance-options-china-imminent-fsd-roll-out/
+
+7. Robot dogs and drones win DARPA's disaster triage challenge（来源：Ars Technica）
+   应用分析：极端环境下的机器人控制对系统的故障诊断、降级运行以及电机驱动的鲁棒性提出了极致考验。我们可以借鉴其在多传感器融合和底层异常检测、故障容错（Fault Tolerance）方面的设计思想，提升我们车规级EPS控制器在恶劣工况下的功能安全与降级保护能力。
+   https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261205-am.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261205-am.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261205-am.mp3" length="1530576" type="audio/mpeg"/>
+      <pubDate>Fri, 04 Dec 2026 22:41:31 +0000</pubDate>
     </item>
   </channel>
 </rss>
