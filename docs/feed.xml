@@ -13,40 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 04 Dec 2026 22:41:31 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 17:26:53 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晚报 · 科技研发早报</title>
-      <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
-
-1. Human-AI Mutualism Is Unstable under Capability Asymmetry（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.23322
-
-2. Training Language Models for Introspective Oversight（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.23365
-
-3. Where the Tokens Go: Heat, Entropy and Error in Agentic Coding（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.23375
-
-4. HardwareDx: A Foundational Graph Model System for Datacenter Machine Repairs（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.23398
-
-5. RFBench: A Simulator-Grounded Multimodal Benchmark for Passive RF Layout Design and Understanding（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.23410
-
-6. Why Sub-4-Bit Vision CNNs Collapse and Where Mixed-Precision Recovery Stops（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.23445
-
-7. LusoClin: A Synthetic Clinical Note Dataset for Medical Information Retrieval in European Portuguese（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.23454</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261121-pm.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261121-pm.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261121-pm.mp3" length="932976" type="audio/mpeg"/>
-      <pubDate>Fri, 20 Nov 2026 17:10:47 +0000</pubDate>
-    </item>
     <item>
       <title>晨报 · 科技研发早报</title>
       <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
@@ -933,6 +904,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261205-am.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261205-am.mp3" length="1530576" type="audio/mpeg"/>
       <pubDate>Fri, 04 Dec 2026 22:41:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>晚报 · 研发工程师科技早报：聚焦电机控制、机器人执行器与AI前沿</title>
+      <description>各位研发工程师朋友们大家好，欢迎收听今天的科技早报。我是你们的技术分析师。今天我们从全球各大科技和工程源头，精选了七条与我们息息相关的重要资讯，涵盖人工智能前沿、汽车智能化与底盘电动化，以及机器人技术。接下来，让我们直奔主题。
+
+1. Smart Coils Balance Voltage Stress in SiC-Driven Motors, PCIM India 2026, Rotor Accuracy Drives Motor Performance（来源：Power Electronics News）
+   应用分析：在我们的P-EPS或R-EPS控制器软硬件设计中，如果引入SiC功率器件，必须重点评估dv/dt带来的电压应力与绝缘风险。文章提到的智能线圈思路可用于优化电机绕组或滤波设计，同时转子位置采样精度的提升对我们改善FOC无传感器控制或低速转矩脉动非常有参考价值。
+   https://www.powerelectronicsnews.com/smart-coils-balance-voltage-stress-in-sic-driven-motors-pcim-india-2026-rotor-accuracy-drives-motor-performance/
+
+2. Onsemi Takes on Trench For SiC（来源：Power Electronics News）
+   应用分析：在进行高性能EPS控制器硬件选型时，可以关注安森美这类沟槽型碳化硅器件的导通电阻和开关损耗表现。如果要在紧凑的转向器空间内实现更高转矩输出，评估其在功率级驱动电路中的热设计和EMC抑制方案非常必要。
+   https://www.powerelectronicsnews.com/electronica-2026-onsemi-takes-on-trench-for-sic/
+
+3. onsemi and Toyota team up on electric compressors for electrified vehicles（来源：Charged EVs）
+   应用分析：可以借鉴车企与半导体巨头在车载电机驱动上的联合开发模式。我们在进行高压平台（如800V）EPS或线控转向系统开发时，底层电机的功率级拓扑和热管理设计可以直接对标这类工业界标杆。
+   https://chargedevs.com/newswire/onsemi-and-toyota-team-up-on-electric-compressors-for-electrified-vehicles/
+
+4. Inbolt 3D vision runs on Universal Robots’ Gen 7 controller（来源：The Robot Report）
+   应用分析：在我们的EPS台架测试或智能制造产线上，可以引入这类集成了先进控制器和3D视觉的柔性自动化方案，用来提升转向器总成装配和末端标定的自动化率。
+   https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7controller/
+
+5. How to train your robot, with Odyssey CEO Oliver Cameron（来源：The Verge）
+   应用分析：对于我们希望利用AI和数据驱动方法改进EPS助力曲线标定、手感调校以及故障预测性维护的需求，世界模型的思路提供了很好的高层架构参考，可以用仿真数据预训练控制策略再进行实车标定。
+   https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation
+
+6. Mistral Vibe: The coding agent for chonky codebases（来源：Hacker News）
+   应用分析：可以在日常的EPS底层嵌入式软件开发、功能安全代码审查以及MATLAB/Simulink代码生成后的手动重构环节中尝试使用，用来辅助定位代码中的潜在Bug或优化逻辑。
+   https://mistral.ai/products/vibe/
+
+7. OpenAI mcpfs: MCP Filesystem Tools（来源：Hacker News）
+   应用分析：可以将其集成到本地的研发辅助工具链中，让AI大模型更安全、高效地访问和检索我们的本地代码库、控制算法文档和标定测试数据。
+   https://github.com/openai/mcpfs</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261206-pm.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261206-pm.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261206-pm.mp3" length="1157328" type="audio/mpeg"/>
+      <pubDate>Sat, 05 Dec 2026 17:26:53 +0000</pubDate>
     </item>
   </channel>
 </rss>
