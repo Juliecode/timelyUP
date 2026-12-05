@@ -13,40 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 05 Dec 2026 17:26:53 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 22:41:21 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晨报 · 科技研发早报</title>
-      <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
-
-1. Human-AI Mutualism Is Unstable under Capability Asymmetry（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.23322
-
-2. Training Language Models for Introspective Oversight（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.23365
-
-3. Where the Tokens Go: Heat, Entropy and Error in Agentic Coding（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.23375
-
-4. HardwareDx: A Foundational Graph Model System for Datacenter Machine Repairs（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.23398
-
-5. RFBench: A Simulator-Grounded Multimodal Benchmark for Passive RF Layout Design and Understanding（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.23410
-
-6. Why Sub-4-Bit Vision CNNs Collapse and Where Mixed-Precision Recovery Stops（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.23445
-
-7. LusoClin: A Synthetic Clinical Note Dataset for Medical Information Retrieval in European Portuguese（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.23454</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261121-am.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261121-am.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261121-am.mp3" length="932976" type="audio/mpeg"/>
-      <pubDate>Fri, 20 Nov 2026 22:40:51 +0000</pubDate>
-    </item>
     <item>
       <title>晚报 · 科技研发早报</title>
       <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
@@ -940,6 +911,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261206-pm.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261206-pm.mp3" length="1157328" type="audio/mpeg"/>
       <pubDate>Sat, 05 Dec 2026 17:26:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>晨报 · 科技早报：聚焦汽车智能化、机器人与前沿AI动态</title>
+      <description>各位工程师朋友大家好，今天是二零二六年十二月六日，欢迎收听今天的科技早报。今天我们精选了七条覆盖AI前沿、汽车智能化与机器人的硬核资讯，带你直击底层技术与工程落地。接下来让我们逐一解析。
+
+1. OpenAI和Anthropic联合声明：发现互联网密码学底层弱点（来源：The Verge）
+   应用分析：对于从事汽车电子软硬件开发的工程师来说，虽然这是基础密码学层面的数学漏洞，目前尚未对具体车载底层代码造成直接冲击，但它敲响了功能安全与网络安全协同设计的警钟。在进行控制器（如MCU）及网关架构设计时，应密切关注上游安全协议的更新，并在硬件安全模块（HSM）的设计中预留足够的冗余和升级能力，防范未来密码学演进带来的安全合规风险。
+   https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography
+
+2. Mistral Vibe: The coding agent for chonky codebases（来源：Hacker News）
+   应用分析：在日常进行嵌入式C代码编写或模型化开发时，可以尝试引入这类针对大型代码库的编码智能体来辅助代码重构、静态检查以及多文件耦合分析。不过在涉及关键控制算法（如转矩脉动抑制、FOC核心循环）时，生成代码必须经过严格的MIL/SIL验证，不能直接盲目合入主干。
+   https://mistral.ai/products/vibe/
+
+3. OpenAI CEO Oliver Cameron discusses world models for robots and autonomous systems（来源：The Verge）
+   应用分析：对于想要把AI引入控制系统的工程师来说，世界模型的思路可以用来构建车辆动力学或转向系统的虚拟环境。在台架测试或整车标定效率提升上，可以尝试用数据驱动的模型来替代部分复杂的物理白盒模型，进行控制参数的离线优化与虚拟标定，从而缩短开发周期。
+   https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation
+
+4. Robot dogs and drones win DARPA's disaster triage challenge（来源：Ars Technica）
+   应用分析：机器人关节执行器对高转矩密度、快速响应和可靠性的要求，与我们对高端EPS电机的追求一致。我们可以借鉴其在恶劣环境下的电机控制、高精度位置采样及故障降级策略，为人形机器人关节或高级汽车底盘执行器的研发提供参考。
+   https://arstechnica.com/science/2026/12/17/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/
+
+5. onsemi and Toyota team up on electric compressors for electrified vehicles（来源：Charged EVs）
+   应用分析：在进行EPS控制器硬件设计和功率级电路选型时，应密切关注安森美等头部供应商在车载功率半导体和驱动芯片上的最新动向。高效率、低热阻的功率器件有助于提高逆变器效率，减小控制器体积，这对于空间受限的C-EPS或P-EPS电机控制器而言非常有价值。
+   https://chargedevs.com/newswire/onsemi-and-toyota-team-up-on-electric-compressors-for-electrified-vehicles/
+
+6. Rice and IMDEA test carbon nanotube fabric in place of copper anode current collectors（来源：Charged EVs）
+   应用分析：作为底盘及转向系统研发人员，材料科学的创新最终会传导到整车重量和电气架构上。虽然目前无法直接用于EPS电机内部，但了解新型导电材料和轻量化趋势，有助于我们在未来整车平台进行功耗评估和线束轻量化设计时保持前瞻性视野。
+   https://chargedevs.com/newswire/rice-and-imdea-test-carbon-nanotube-fabric-in-place-of-copper-anode-current-collectors/
+
+7. Inbolt 3D vision runs on Universal Robots’ Gen 7 controller（来源：The Robot Report）
+   应用分析：在搭建EPS台架测试环境或进行产线自动化升级时，可以关注这种将高精度3D视觉直接跑在机器人控制器上的方案。它能提供更快的响应和更紧密的闭环控制，对于提升台架测试的自动化程度和故障注入验证效率有很强的借鉴意义。
+   https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261206-am.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261206-am.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261206-am.mp3" length="1779408" type="audio/mpeg"/>
+      <pubDate>Sat, 05 Dec 2026 22:41:21 +0000</pubDate>
     </item>
   </channel>
 </rss>
