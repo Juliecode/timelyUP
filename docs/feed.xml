@@ -13,40 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 06 Dec 2026 17:25:26 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 22:41:19 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晨报 · 科技研发早报</title>
-      <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
-
-1. Tasklet (YC P26) Is Hiring Product and Agent Infra Engineers（来源：Hacker News）
-   https://tasklet.ai/careers
-
-2. Upload2Shell (CVE-2026-125396)（来源：Hacker News）
-   https://pwn.ai/upload2shell
-
-3. RCE in Gnupg（来源：Hacker News）
-   https://lists.gnupg.org/pipermail/gnupg-announce/2026q4/000517.html
-
-4. Ask HN: I have been unemployed for 2y. 15 years of experience, US. What to do?（来源：Hacker News）
-   https://news.ycombinator.com/item?id=50583761
-
-5. Pill to treat pancreatic cancer hailed as 'biggest breakthrough in decades'（来源：Hacker News）
-   https://www.theguardian.com/society/2026/nov/20/pill-pancreatic-cancer-breakthrough-daraxonrasib
-
-6. Inkling 2 Mini（来源：Hacker News）
-   https://thinkingmachines.ai/news/inkling-2-mini/
-
-7. Hurried Announcement: Alessandro Masullo GRH（来源：Hacker News）
-   https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261122-am.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261122-am.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261122-am.mp3" length="1160784" type="audio/mpeg"/>
-      <pubDate>Sat, 21 Nov 2026 22:41:03 +0000</pubDate>
-    </item>
     <item>
       <title>晚报 · 科技研发早报</title>
       <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
@@ -954,6 +925,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261207-pm.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261207-pm.mp3" length="1681200" type="audio/mpeg"/>
       <pubDate>Sun, 06 Dec 2026 17:25:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>晨报 · 科技早报：聚焦AI、汽车智能化与底层控制前沿</title>
+      <description>各位工程师朋友们早上好，今天是二零二六年十二月七日，欢迎收听今天的科技早报。今天我们重点关注AI前沿、汽车智能化以及底层控制领域的最新动态。一起来看看有哪些值得我们研发人员关注的技术干货。
+
+1. OpenAI and Anthropic found weaknesses in internet cryptography（来源：The Verge）
+   应用分析：在汽车电子和功能安全设计中，尤其是涉及整车OTA、底盘域控与云端交互时，我们要重新审视密码学的鲁棒性。建议在车载通信协议和网关设计中，关注后量子密码学的发展，提前评估软硬件升级的安全边界。
+   https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography
+
+2. Making open-source models reliable research assistants for mathematicians（来源：Hacker News）
+   应用分析：对于我们日常进行控制算法设计，比如建立电机的数学模型、推导观测器公式、或者做模型预测控制MPC的矩阵推导时，可以利用这类高可靠性的推理大模型来辅助进行公式推导和代码自检，减少手算失误，提升研发效率。
+   https://hy.tencent.ai/research/hymath?langVersion=en
+
+3. Mid-conversation system instructions in the Gemini API（来源：Hacker News）
+   应用分析：这与我们在汽车底盘控制中的动态工况切换（如从舒适模式无缝切换到运动模式，实时调整转向助力曲线和阻尼补偿参数）有相似的逻辑。我们可以借鉴这种动态热切换的设计思想，优化车载嵌入式软件中状态机的在线配置逻辑。
+   https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/
+
+4. Apple could build an App Store for AI agents（来源：The Verge）
+   应用分析：在汽车智能化和智能座舱演进的背景下，底层的线控转向与底盘控制系统未来也将更多地与高阶智驾AI Agent进行交互。我们需要提前关注这种分布式、模块化智能体接口的设计规范，确保底盘执行器能够安全、低延迟地响应上层AI指令。
+   https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store
+
+5. BYD opens China's northernmost flash charging station, extreme-cold charging takes only 3 minutes longer（来源：CnEVPost）
+   应用分析：极寒环境对整车及各个子系统的性能都是严峻考验。作为转向系统工程师，极端低温下润滑脂的粘度变化、机械部件的收缩以及电机控制器的温漂和低温启动性能，同样是我们进行低温标定和NVH测试时必须重点攻克的痛点。
+   https://cnevpost.com/2026/12/06/byd-opens-china-northernmost-flash-charging-station-mohe/
+
+6. CATL, BYD lead ex-China EV battery market as Chinese suppliers' share jumps to 57.1% in January-October（来源：CnEVPost）
+   应用分析：供应链的全球化意味着我们在设计EPS等底盘核心零部件时，必须从一开始就对标国际顶级的质量标准与功能安全规范（如ISO 26262），在电机选型、MCU芯片国产化与海外合规性上做好前瞻性布局，提升产品的全球竞争力。
+   https://cnevpost.com/2026/12/06/ev-battery-market-share-ex-china-jan-oct-2026/
+
+7. Intel confirms Hyper-Threading flaw in several CPUs（来源：Hacker News）
+   应用分析：对于我们开发车规级MCU和控制器硬件而言，这给我们敲响了警钟：硬件层面的设计缺陷往往代价高昂且无法通过OTA弥补。我们在进行汽车转向控制器硬件选型和底层驱动设计时，必须严格进行失效模式与影响分析FMEA，确保硬件架构的冗余与高可靠性。
+   https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261207-am.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261207-am.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261207-am.mp3" length="972000" type="audio/mpeg"/>
+      <pubDate>Sun, 06 Dec 2026 22:41:19 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,18 @@
 [
   {
+    "id": "2026-12-07-am",
+    "date": "2026-12-07",
+    "slot": "am",
+    "title": "晨报 · 科技早报：聚焦AI、汽车智能化与底层控制前沿",
+    "notes": "各位工程师朋友们早上好，今天是二零二六年十二月七日，欢迎收听今天的科技早报。今天我们重点关注AI前沿、汽车智能化以及底层控制领域的最新动态。一起来看看有哪些值得我们研发人员关注的技术干货。\n\n1. OpenAI and Anthropic found weaknesses in internet cryptography（来源：The Verge）\n   应用分析：在汽车电子和功能安全设计中，尤其是涉及整车OTA、底盘域控与云端交互时，我们要重新审视密码学的鲁棒性。建议在车载通信协议和网关设计中，关注后量子密码学的发展，提前评估软硬件升级的安全边界。\n   https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography\n\n2. Making open-source models reliable research assistants for mathematicians（来源：Hacker News）\n   应用分析：对于我们日常进行控制算法设计，比如建立电机的数学模型、推导观测器公式、或者做模型预测控制MPC的矩阵推导时，可以利用这类高可靠性的推理大模型来辅助进行公式推导和代码自检，减少手算失误，提升研发效率。\n   https://hy.tencent.ai/research/hymath?langVersion=en\n\n3. Mid-conversation system instructions in the Gemini API（来源：Hacker News）\n   应用分析：这与我们在汽车底盘控制中的动态工况切换（如从舒适模式无缝切换到运动模式，实时调整转向助力曲线和阻尼补偿参数）有相似的逻辑。我们可以借鉴这种动态热切换的设计思想，优化车载嵌入式软件中状态机的在线配置逻辑。\n   https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/\n\n4. Apple could build an App Store for AI agents（来源：The Verge）\n   应用分析：在汽车智能化和智能座舱演进的背景下，底层的线控转向与底盘控制系统未来也将更多地与高阶智驾AI Agent进行交互。我们需要提前关注这种分布式、模块化智能体接口的设计规范，确保底盘执行器能够安全、低延迟地响应上层AI指令。\n   https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store\n\n5. BYD opens China's northernmost flash charging station, extreme-cold charging takes only 3 minutes longer（来源：CnEVPost）\n   应用分析：极寒环境对整车及各个子系统的性能都是严峻考验。作为转向系统工程师，极端低温下润滑脂的粘度变化、机械部件的收缩以及电机控制器的温漂和低温启动性能，同样是我们进行低温标定和NVH测试时必须重点攻克的痛点。\n   https://cnevpost.com/2026/12/06/byd-opens-china-northernmost-flash-charging-station-mohe/\n\n6. CATL, BYD lead ex-China EV battery market as Chinese suppliers' share jumps to 57.1% in January-October（来源：CnEVPost）\n   应用分析：供应链的全球化意味着我们在设计EPS等底盘核心零部件时，必须从一开始就对标国际顶级的质量标准与功能安全规范（如ISO 26262），在电机选型、MCU芯片国产化与海外合规性上做好前瞻性布局，提升产品的全球竞争力。\n   https://cnevpost.com/2026/12/06/ev-battery-market-share-ex-china-jan-oct-2026/\n\n7. Intel confirms Hyper-Threading flaw in several CPUs（来源：Hacker News）\n   应用分析：对于我们开发车规级MCU和控制器硬件而言，这给我们敲响了警钟：硬件层面的设计缺陷往往代价高昂且无法通过OTA弥补。我们在进行汽车转向控制器硬件选型和底层驱动设计时，必须严格进行失效模式与影响分析FMEA，确保硬件架构的冗余与高可靠性。\n   https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+    "script": "各位工程师朋友们早上好，欢迎收听今天的科技早报。今天我们精选了七条涵盖AI前沿、汽车智能化和底层系统的重要资讯，话不多说，我们直接进入正题。首先关注AI与底层安全方面。OpenAI与Anthropic联合发布声明，指出当前互联网安全底层的密码学存在数学层面的固有缺陷。这对我们做汽车电子和功能安全开发的工程师来说，提醒我们在设计整车OTA、底盘域控与云端交互时，必须高度重视加密通信的鲁棒性，提前评估后量子密码学的应用。接下来看AI辅助研发的进展。腾讯等机构在开源大模型上取得突破，能让大模型成为数学研究和复杂逻辑推理的可靠助手。这对于我们平时推导电机控制公式、建立数学模型，或者进行模型预测控制的矩阵推演时，是一个很好的辅助工具，能有效减少手算失误。在API动态交互方面，谷歌的Gemini API推出了对话中途更新系统指令的功能，允许动态调整提示词。这种动态热切换的思想，与我们在底盘控制中根据不同工况实时调整转向助力曲线和阻尼补偿的状态机切换逻辑有异曲同工之妙，值得借鉴。在AI生态演进上，苹果正筹备针对AI Agent的专属应用商店。未来当智能座舱与高阶智驾AI深度融合时，我们的线控转向与底盘执行器必须具备低延迟、高安全的响应能力，确保能完美对接上层的AI指令。再来看汽车智能化与电池领域。比亚迪在漠河开启了中国最北端的超充站，第二代刀片电池在极寒环境下完成充电测试，极寒下充电仅比常温多花三分钟。极端环境下的性能表现对整车开发极具参考价值，这也让我们联想到转向系统在极寒下的润滑、温漂和低温标定挑战。同时，最新数据显示今年前十个月中国电池供应商海外市场份额跃升至57.1%。这提醒我们在进行EPS产品研发和海外项目开发时，必须全面对标国际功能安全标准，做好软硬件的合规与冗余设计。最后关注硬件底层安全。英特尔确认多款处理器存在无法修复的超线程硬件漏洞。这给我们开发车规级MCU和控制器硬件敲响了警钟，硬件架构设计的缺陷往往无法通过OTA弥补，我们在进行硬件选型和FMEA分析时必须格外严谨。好的，以上就是今天的全部内容，祝大家新的一周工作顺利，我们明天见。",
+    "file": "episode-20261207-am.mp3",
+    "transcript": "episode-20261207-am.txt",
+    "vtt": "episode-20261207-am.vtt",
+    "bytes": 972000,
+    "pub": "2026-12-06T22:41:19.307635+00:00"
+  },
+  {
     "id": "2026-12-07-pm",
     "date": "2026-12-07",
     "slot": "pm",
@@ -375,18 +388,5 @@
     "vtt": "episode-20261123-pm.vtt",
     "bytes": 1136304,
     "pub": "2026-11-22T16:35:10.244806+00:00"
-  },
-  {
-    "id": "2026-11-22-am",
-    "date": "2026-11-22",
-    "slot": "am",
-    "title": "晨报 · 科技研发早报",
-    "notes": "欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。\n\n1. Tasklet (YC P26) Is Hiring Product and Agent Infra Engineers（来源：Hacker News）\n   https://tasklet.ai/careers\n\n2. Upload2Shell (CVE-2026-125396)（来源：Hacker News）\n   https://pwn.ai/upload2shell\n\n3. RCE in Gnupg（来源：Hacker News）\n   https://lists.gnupg.org/pipermail/gnupg-announce/2026q4/000517.html\n\n4. Ask HN: I have been unemployed for 2y. 15 years of experience, US. What to do?（来源：Hacker News）\n   https://news.ycombinator.com/item?id=50583761\n\n5. Pill to treat pancreatic cancer hailed as 'biggest breakthrough in decades'（来源：Hacker News）\n   https://www.theguardian.com/society/2026/nov/20/pill-pancreatic-cancer-breakthrough-daraxonrasib\n\n6. Inkling 2 Mini（来源：Hacker News）\n   https://thinkingmachines.ai/news/inkling-2-mini/\n\n7. Hurried Announcement: Alessandro Masullo GRH（来源：Hacker News）\n   https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/",
-    "script": "欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。\n第1条，来自Hacker News。Tasklet (YC P26) Is Hiring Product and Agent Infra Engineers。\nArticle URL: https://tasklet.ai/careers Comments URL: https://news.ycombinator.com/item?id=50593679 Points: 0 # Comments: 0。\n第2条，来自Hacker News。Upload2Shell (CVE-2026-125396)。\nArticle URL: https://pwn.ai/upload2shell Comments URL: https://news.ycombinator.com/item?id=50592097 Points: 56 # Comments: 14。\n第3条，来自Hacker News。RCE in Gnupg。\nArticle URL: https://lists.gnupg.org/pipermail/gnupg-announce/2026q4/000517.html Comments URL: https://news.ycombinator.com/item?id=50587208 Points: 210 # Comments: 86。\n第4条，来自Hacker News。Ask HN: I have been unemployed for 2y. 15 years of experience, US. What to do?。\nI'm Senior software engineer in the US (DMV area), with 15y of experience. Worked for Fortune 50+ company and bunch of mid-size companies. Been unemployed for 2y and can't find a job, within those 2 y。\n第5条，来自Hacker News。Pill to treat pancreatic cancer hailed as 'biggest breakthrough in decades'。\nArticle URL: https://www.theguardian.com/society/2026/nov/20/pill-pancreatic-cancer-breakthrough-daraxonrasib Comments URL: https://news.ycombinator.com/item?id=50582069 Points: 324 # Comments: 102。\n第6条，来自Hacker News。Inkling 2 Mini。\nArticle URL: https://thinkingmachines.ai/news/inkling-2-mini/ Comments URL: https://news.ycombinator.com/item?id=50581260 Points: 1342 # Comments: 276。\n第7条，来自Hacker News。Hurried Announcement: Alessandro Masullo GRH。\nRelated: Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf] - https://news.ycombinator.com/item?id=50574968 Comments URL: https://news.ycombinator.com/item?id=50579568 Points: 2371。\n以上就是今天的内容，我们明天见。",
-    "file": "episode-20261122-am.mp3",
-    "transcript": "episode-20261122-am.txt",
-    "vtt": "episode-20261122-am.vtt",
-    "bytes": 1160784,
-    "pub": "2026-11-21T22:41:03.397833+00:00"
   }
 ]
