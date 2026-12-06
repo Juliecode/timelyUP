@@ -1,5 +1,18 @@
 [
   {
+    "id": "2026-12-07-pm",
+    "date": "2026-12-07",
+    "slot": "pm",
+    "title": "晚报 · 科技早报：腾讯开源模型攻克数学难题，BYD极寒超充站落地，机器人感知与世界模型前沿",
+    "notes": "工程师朋友们早上好，今天是二零二六年十二月六日，星期日。欢迎收听今天的科技早报，今天我们重点关注AI前沿、汽车智能化与机器人领域的最新进展。\n\n1. Tencent solves 65 unsolved math problems with open-weight models and traces（来源：Hacker News）\n   应用分析：对于正在研究EPS电机控制策略和基于AI优化控制的我们来说，这种具备强逻辑推理和代码/数学求解能力的开源模型，未来可以用来辅助我们推导复杂的电机控制公式、设计无传感器观测器或进行模型预测控制的离线优化，值得作为研发辅助工具投入精力去测试。\n   https://hy.tencent.ai/research/hymath?langVersion=en\n\n2. How to train your robot, with Odyssey CEO Oliver Cameron（来源：The Verge）\n   应用分析：世界模型在自动驾驶和机器人中的应用日渐成熟。在汽车线控转向（Steer-by-Wire）和高端EPS的复杂工况模拟中，我们可以借鉴这种通过世界模型生成虚拟测试场景、验证控制算法鲁棒性的思路，帮助我们在MIL和HIL测试阶段更高效地模拟极端路面反馈。\n   https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation\n\n3. The Ups and Downs of Robot Sounds（来源：IEEE Spectrum）\n   应用分析：结合我们日常最头疼的EPS电机NVH（噪声、振动与声振粗糙度）问题，机器人的声学设计提醒我们，除了被动通过FOC控制策略优化转矩脉动、抑制纹波和高频啸叫外，如何从系统级对机械谐振和电磁噪声进行主动或被动管理，是提升整车高级感的关键。\n   https://spectrum.ieee.org/robot-sounds\n\n4. How to choose the right perception for mobile robots（来源：The Robot Report）\n   应用分析：对于关注冗余传感器方案和功能安全（ISO 26262）的EPS及线控转向系统而言，多传感器融合与传感器失效降级的工程权衡逻辑是相通的。机器人在感知层面的高性价比冗余设计，对我们设计高安全等级的转向电机位置/转矩双重采样架构有极高的参考价值。\n   https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots\n\n5. BYD opens China's northernmost flash charging station, extreme-cold charging takes only 3 minutes longer（来源：CnEVPost）\n   应用分析：极寒环境对整车及底盘零部件（如EPS电机的低温摩擦力、润滑、传感器温漂）是严峻考验。电池快充技术和热管理的发展直接拉动了整车高压架构演进，这也要求我们的EPS控制器功率级和电机控制算法必须具备更强的宽温域鲁棒性和低温补偿能力。\n   https://cnevpost.com/2026/12/06/byd-opens-china-northernmost-flash-charging-station-mohe/\n\n6. CATL, BYD lead ex-China EV battery market as Chinese suppliers' share jumps to 57.1% in January-October（来源：CnEVPost）\n   应用分析：中国新能源汽车供应链的全球化高歌猛进，直接带动了本土汽车核心零部件（包括转向系统、EPS、电机电控）出海的机遇与合规挑战，意味着我们的软硬件设计必须全面对标国际最严苛的功能安全和质量标准。\n   https://cnevpost.com/2026/12/06/ev-battery-market-share-ex-china-jan-oct-2026/\n\n7. OpenAI and Anthropic found ‘weaknesses’ in internet cryptography（来源：The Verge）\n   应用分析：虽然属于互联网与信息安全范畴，但随着汽车电子电气架构向集中式和域控演进，车联网安全、OTA刷写以及车载通信加密日益关键。保障MCU固件安全与通信链路的安全防护，是我们在做控制器软件时不可忽视的一环。\n   https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "script": "工程师朋友们早上好，今天是二零二六年十二月六日，星期日。欢迎收听今天的科技早报，我是你们的技术分析师。今天我们精选了七条涵盖AI前沿、汽车智能化与机器人交叉领域的硬核资讯，废话不多说，我们直接来看第一条。第一条来自Hacker News，腾讯开源模型攻克六十五项未解数学难题。腾讯发布了基于开源权重模型和推理轨迹成功解决六十五个未解数学难题的成果。大模型在复杂逻辑推理和数学建模上的突破，正逐渐向工程优化和控制算法设计领域渗透。对于我们正在研究的EPS电机控制策略和基于AI优化控制的工作来说，这种具备强逻辑推理和数学/代码求解能力的开源模型，未来完全可以用来辅助我们推导复杂的电机控制公式、设计无传感器观测器或进行模型预测控制的离线优化，非常值得我们花时间去测试作为研发辅助工具。第二条来自The Verge，奥德赛公司首席执行官奥利弗·卡梅伦谈机器人训练与世界模型。他在访谈中探讨了如何利用世界模型在现实世界中控制机器人和其他机械设备，这与自动驾驶和机器人执行器控制高度相关。世界模型在自动驾驶和机器人中的应用日渐成熟。在汽车线控转向和高端EPS的复杂工况模拟中，我们可以借鉴这种通过世界模型生成虚拟测试场景、验证控制算法鲁棒性的思路，帮助我们在MIL和HIL测试阶段更高效地模拟极端路面反馈。第三条来自IEEE Spectrum，探讨了机器人声音的起伏与实际应用。文章分析了机器人的功能性声音、音调及其实际应用与心理反馈。虽然偏向人机交互，但其中的声音设计理念对硬件NVH控制有启发。结合我们日常最头疼的EPS电机NVH问题，机器人的声学设计提醒我们，除了被动通过FOC控制策略优化转矩脉动、抑制纹波和高频啸叫外，如何从系统级对机械谐振和电磁噪声进行主动或被动管理，是提升整车高级感的关键。第四条来自The Robot Report，移动机器人如何选择合适的感知方案。奥比中光工程副总裁分享了移动机器人如何选择三维激光雷达、深度相机或组合方案来获得最大实用价值。对于关注冗余传感器方案和功能安全ISO二六二六二系统的EPS及线控转向系统而言，多传感器融合与传感器失效降级的工程权衡逻辑是相通的。机器人在感知层面的高性价比冗余设计，对我们设计高安全等级的转向电机位置与转矩双重采样架构有极高的参考价值。第五条来自CnEVPost，比亚迪在漠河开通中国最北端闪充站。搭载第二代刀片电池的车型在极寒测试中表现亮眼，在黑龙江漠河完成极寒测试，二十%到九十七%充电仅需约十二分钟，极寒下充电仅多耗时三分钟。极寒环境对整车及底盘零部件如EPS电机的低温摩擦力、润滑、传感器温漂是严峻考验。电池快充技术和热管理的发展直接拉动了整车高压架构演进，这也要求我们的EPS控制器功率级和电机控制算法必须具备更强的宽温域鲁棒性和低温补偿能力。第六条来自CnEVPost，中国电池供应商海外市场份额持续领先。今年一月到十月，中国供应商的全球动力电池市场份额跃升至五十七点一%，宁德时代和比亚迪持续领跑海外市场。中国新能源汽车供应链的全球化高歌猛进，直接带动了本土汽车核心零部件包括转向系统、EPS、电机电控出海的机遇与合规挑战，意味着我们的软硬件设计必须全面对标国际最严苛的功能安全和质量标准。第七条来自The Verge，OpenAI和Anthropic发现互联网密码学漏洞。两家公司联合发布声明，指出当前互联网安全底层密码学中存在数学层面的薄弱点，并已向美国政府披露。虽然属于互联网安全范畴，但随着汽车电子电气架构向集中式和域控演进，车联网安全、OTA刷写以及车载通信加密日益关键。保障单片机固件安全与通信链路的安全防护，是我们在做控制器软件时不可忽视的一环。好了，以上就是今天科技早报的全部内容，祝大家技术精进，我们明天见。",
+    "file": "episode-20261207-pm.mp3",
+    "transcript": "episode-20261207-pm.txt",
+    "vtt": "episode-20261207-pm.vtt",
+    "bytes": 1681200,
+    "pub": "2026-12-06T17:25:26.173073+00:00"
+  },
+  {
     "id": "2026-12-06-am",
     "date": "2026-12-06",
     "slot": "am",
@@ -375,18 +388,5 @@
     "vtt": "episode-20261122-am.vtt",
     "bytes": 1160784,
     "pub": "2026-11-21T22:41:03.397833+00:00"
-  },
-  {
-    "id": "2026-11-22-pm",
-    "date": "2026-11-22",
-    "slot": "pm",
-    "title": "晚报 · 科技研发早报",
-    "notes": "欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。\n\n1. RCE in Gnupg（来源：Hacker News）\n   https://lists.gnupg.org/pipermail/gnupg-announce/2026q4/000517.html\n\n2. Surprisingly Adorable Insect Portraits（来源：Hacker News）\n   https://amateurphotographer.com/latest/these-astonishing-insect-portraits-reveal-a-hidden-world-you-never-knew-existed/\n\n3. ClawDOS – An AI coding agent for DOS（来源：Hacker News）\n   http://ricapar.net/ClawDOS/\n\n4. Clojure will affect the way you think about programming (2017)（来源：Hacker News）\n   https://eli.thegreenplace.net/2017/clojure-the-perfect-language-to-expand-your-brain/\n\n5. Ask HN: I have been unemployed for 2y. 15 years of experience, US. What to do?（来源：Hacker News）\n   https://news.ycombinator.com/item?id=50583761\n\n6. NINLIVE: The Nine Inch Nails live archive（来源：Hacker News）\n   https://ninlive.com/\n\n7. Inkling 2 Mini（来源：Hacker News）\n   https://thinkingmachines.ai/news/inkling-2-mini/",
-    "script": "欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。\n第1条，来自Hacker News。RCE in Gnupg。\nArticle URL: https://lists.gnupg.org/pipermail/gnupg-announce/2026q4/000517.html Comments URL: https://news.ycombinator.com/item?id=50587208 Points: 137 # Comments: 47。\n第2条，来自Hacker News。Surprisingly Adorable Insect Portraits。\nArticle URL: https://amateurphotographer.com/latest/these-astonishing-insect-portraits-reveal-a-hidden-world-you-never-knew-existed/ Comments URL: https://news.ycombinator.com/item?id=50586648 Points:。\n第3条，来自Hacker News。ClawDOS – An AI coding agent for DOS。\nArticle URL: http://ricapar.net/ClawDOS/ Comments URL: https://news.ycombinator.com/item?id=50586292 Points: 125 # Comments: 39。\n第4条，来自Hacker News。Clojure will affect the way you think about programming (2017)。\nArticle URL: https://eli.thegreenplace.net/2017/clojure-the-perfect-language-to-expand-your-brain/ Comments URL: https://news.ycombinator.com/item?id=50585376 Points: 152 # Comments: 64。\n第5条，来自Hacker News。Ask HN: I have been unemployed for 2y. 15 years of experience, US. What to do?。\nI'm Senior software engineer in the US (DMV area), with 15y of experience. Worked for Fortune 50+ company and bunch of mid-size companies. Been unemployed for 2y and can't find a job, within those 2 y。\n第6条，来自Hacker News。NINLIVE: The Nine Inch Nails live archive。\nArticle URL: https://ninlive.com/ Comments URL: https://news.ycombinator.com/item?id=50583274 Points: 312 # Comments: 81。\n第7条，来自Hacker News。Inkling 2 Mini。\nArticle URL: https://thinkingmachines.ai/news/inkling-2-mini/ Comments URL: https://news.ycombinator.com/item?id=50581260 Points: 1177 # Comments: 226。\n以上就是今天的内容，我们明天见。",
-    "file": "episode-20261122-pm.mp3",
-    "transcript": "episode-20261122-pm.txt",
-    "vtt": "episode-20261122-pm.vtt",
-    "bytes": 1131984,
-    "pub": "2026-11-21T16:20:45.055875+00:00"
   }
 ]
