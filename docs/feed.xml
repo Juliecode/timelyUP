@@ -13,40 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 07 Dec 2026 22:04:56 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 22:42:13 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晨报 · 科技研发早报</title>
-      <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
-
-1. A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth（来源：Hacker News）
-   https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth
-
-2. Harvard CS 2881R AI Safety（来源：Hacker News）
-   https://boazbk.github.io/mltheoryseminar/
-
-3. Perplexity and Intelligence（来源：Hacker News）
-   https://openai.com/index/perplexity-and-intelligence/
-
-4. C++26 is done (again): November 2026 ISO C++ meeting trip report（来源：Hacker News）
-   https://herbsutter.com/2026/11/21/c26-is-done-again-trip-report-november-2026-iso-c-standards-meeting-buzios-brazil/
-
-5. Show HN: I built a game where you are an LLM's subagent（来源：Hacker News）
-   https://github.com/gulivan/worker755
-
-6. 87% of the Anthropic power will come from gas and 11% from coal in 2028（来源：Hacker News）
-   https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/
-
-7. ‘You Can See Everything’ has made more than $100M worldwide（来源：TechCrunch）
-   https://techcrunch.com/2026/11/22/you-can-see-everything-has-made-more-than-100m-worldwide/</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261123-am.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261123-am.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261123-am.mp3" length="1191024" type="audio/mpeg"/>
-      <pubDate>Sun, 22 Nov 2026 22:41:08 +0000</pubDate>
-    </item>
     <item>
       <title>晚报 · 科技研发早报</title>
       <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
@@ -968,6 +939,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261208-pm.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261208-pm.mp3" length="1745280" type="audio/mpeg"/>
       <pubDate>Mon, 07 Dec 2026 22:04:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>晨报 · 科技早报：聚焦AI前沿、汽车智能化与机器人关键技术演进</title>
+      <description>各位研发工程师朋友们大家好，欢迎收听今天的科技早报。我是你们的技术分析师。今天我们从全球最新资讯中，为您精选了七条覆盖人工智能前沿、汽车智能化以及机器人与控制系统的硬核技术动态。让我们立刻来看看今天有哪些值得关注的行业进展。
+
+1. Nvidia, Microsoft, and OpenAI team up to connect AI agents（来源：The Verge）
+   应用分析：在EPS控制算法开发和MATLAB/Simulink模型化设计中，我们可以利用这一趋势，将负责代码生成、仿真验证和标定的不同AI代理通过统一标准串联起来，构建自动化、跨平台的工程辅助工作流，大幅提升研发协同效率。
+   https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect
+
+2. Onsemi EliteSiC M4 Moves to Trench SiC MOSFET Architecture（来源：Power Electronics News）
+   应用分析：作为从事电动助力转向和线控转向系统硬件与功率级设计的工程师，我们需要密切关注安森美从平面型向沟槽型碳化硅MOSFET架构的转变。这直接影响我们对高压电机控制器中功率器件的选型评估、开关损耗权衡以及栅极驱动电路的设计。
+   https://www.powerelectronicsnews.com/onsemi-elitesic-m4-moves-to-trench-sic-mosfet-architecture/
+
+3. AMD acquires robotics simulation developer Robotec.ai（来源：The Robot Report）
+   应用分析：机器人关节执行器和汽车线控转向（Steer-by-Wire）系统在开发过程中都需要极高精度的物理仿真环境。我们可以借鉴其在复杂动力学仿真和硬件在环测试（HIL）中的思路，利用先进仿真工具来验证FOC控制策略及故障诊断算法。
+   https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/
+
+4. AUDI E7X secures L3 road test license in Shanghai, becoming Audi brand's first L3 test vehicle（来源：CnEVPost）
+   应用分析：对于正在推进线控转向和冗余EPS系统架构设计的我们来说，L3车型的路测放行意味着行业对转向系统ISO 26262功能安全等级和失效降级（Degraded Mode）的实车验证标准正在全面升级，必须在架构设计之初就确保失效时的转矩平滑过渡。
+   https://cnevpost.com/2026/12/07/audi-e7x-secures-l3-road-test-license-shanghai/
+
+5. Inside Motional’s road to driverless robotaxis with Uber（来源：The Robot Report）
+   应用分析：这提醒我们在将控制算法和自动驾驶横向集成时，必须通过大量的台架测试和极端工况验证来确保底层执行机构（如EPS助力与手感调校）在复杂环境下的稳定表现，避免因算法鲁棒性不足导致整车体验劣化。
+   https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/
+
+6. Kernel-based data-driven moving horizon estimation with batch state predictors（来源：arXiv eess.SY 控制系统）
+   应用分析：在进行无传感器控制、转矩脉动抑制或永磁同步电机参数辨识时，我们可以评估这种基于核方法的移动视界估计策略。它能够帮助我们在嵌入式控制器上更准确地估计转子状态和未知扰动，提升控制系统的鲁棒性。
+   https://arxiv.org/abs/2612.06752
+
+7. Factorial signs development agreement with global automaker to advance its solid-state battery technology（来源：Charged EVs）
+   应用分析：电池能量密度和整车质量分布的变化，会直接影响车辆的前轴载荷、转向阻力矩以及EPS系统的标定需求。我们需要关注固态电池上车后的底盘架构演进，以便提前调整助力曲线和手感调校策略。
+   https://chargedevs.com/newswire/factorial-signs-development-agreement-with-global-automaker-to-advance-its-solid-state-battery-technology/</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261208-am.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261208-am.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261208-am.mp3" length="1539792" type="audio/mpeg"/>
+      <pubDate>Mon, 07 Dec 2026 22:42:13 +0000</pubDate>
     </item>
   </channel>
 </rss>
