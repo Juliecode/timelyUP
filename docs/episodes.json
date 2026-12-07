@@ -1,5 +1,18 @@
 [
   {
+    "id": "2026-12-08-pm",
+    "date": "2026-12-08",
+    "slot": "pm",
+    "title": "晚报 · 研发工程师科技早报：聚焦AI代理、碳化硅功率器件演进与智驾底盘新技术",
+    "notes": "各位研发工程师朋友们大家好，欢迎收听今天的科技早报。我是你们的技术分析师。今天我们为您精选了七条覆盖人工智能前沿、汽车智能化与底盘电子、以及电力电子与执行器方向的核心资讯。让我们来看看今天有哪些值得底层开发与系统架构设计工程师重点关注的技术突破。\n\n1. Onsemi EliteSiC M4 Moves to Trench SiC MOSFET Architecture（来源：Power Electronics News）\n   应用分析：在我们的EPS控制器功率级硬件设计（尤其是大功率R-EPS或线控转向系统）中，若选用新型沟槽型碳化硅器件，需要重点评估其短路耐受时间、dv/dt下的开关损耗以及栅极驱动电路的抗干扰能力，防范因通道密度提升带来的栅氧可靠性风险。\n   https://www.powerelectronicsnews.com/onsemi-elitesic-m4-moves-to-trench-sic-mosfet-architecture/\n\n2. AUDI E7X secures L3 road test license in Shanghai, becoming Audi brand's first L3 test vehicle（来源：CnEVPost）\n   应用分析：我们在规划下一代线控转向和冗余C-EPS系统时，必须参考L3车型的整车架构需求，落实双通道ECU、双电机或双传感器信号采集的ISO 26262功能安全设计，确保在单点故障下转向助力不会突然丢失。\n   https://cnevpost.com/2026/12/07/audi-e7x-secures-l3-road-test-license-shanghai/\n\n3. Inside Motional’s road to driverless robotaxis with Uber（来源：The Robot Report）\n   应用分析：我们可以借鉴Robotaxi在极端工况下的软件架构与异常处理逻辑，将其融入到我们基于模型的标定和助力策略中，提升EPS在复杂路况下的路感还原和转矩脉动抑制能力。\n   https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/\n\n4. Kernel-based data-driven moving horizon estimation with batch state predictors（来源：arXiv eess.SY 控制系统）\n   应用分析：在PMSM永磁同步电机的无传感器控制和参数辨识中，转子位置和速度观测器常常受温度引起的电阻磁链温漂困扰。我们可以尝试引入这种数据驱动的MHE方法，改善无传感器算法在电机参数变化时的鲁棒性。\n   https://arxiv.org/abs/2612.06752\n\n5. An Adaptive Learning Control Strategy based on Observed DoS Attack Data（来源：arXiv eess.SY 控制系统）\n   应用分析：在设计线控转向或智能底盘的通信与控制融合算法时，若遇到总线通信延迟或恶意干扰，可以借鉴这种基于攻击观测数据的自适应学习控制策略，在保障系统稳定性的同时避免过大的控制消耗。\n   https://arxiv.org/abs/2612.07209\n\n6. A reduced-order physical digital twin of an HTST pasteurization pilot plant for industrial maintenance and control training: experimental identification and fault detection with automatic shutdown（来源：arXiv eess.SY 控制系统）\n   应用分析：这可以直接迁移到我们的EPS台架测试和HIL硬件在环测试中。通过建立电机的降阶物理数字孪生模型，在测试过程中实时比对观测值与模型期望值，能够高效实现转矩输出异常、逆变器故障的自动化诊断与保护触发。\n   https://arxiv.org/abs/2612.07605\n\n7. How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram（来源：arXiv cs.AI）\n   应用分析：我们在利用AI工具辅助编写MATLAB/Simulink控制算法脚本、生成FOC控制逻辑的测试用例或编写嵌入式C代码时，应当采用代码生成而非大模型直接心算推理的模式，确保工程实现的严谨性和可靠性。\n   https://arxiv.org/abs/2612.06323",
+    "script": "各位研发工程师朋友们大家好，欢迎收听今天的科技早报。我是你们的技术分析师。今天我们为您精选了七条覆盖人工智能前沿、汽车智能化与底盘电子、以及电力电子与执行器方向的核心资讯。让我们来看看今天有哪些值得底层开发与系统架构设计工程师重点关注的技术突破。首先我们关注功率器件的最新进展。来自功率电子新闻的报道指出，安森美发布了EliteSiC M4，标志着其碳化硅MOSFET架构从平面型向沟槽型转变。这项技术在通道密度、开关电容和栅极氧化层可靠性之间带来了新的设计权衡。对于从事新能源汽车电驱动控制器、车载充电机以及EPS助力逆变器功率级硬件设计的工程师来说，主驱和转向电控的功率器件选型直接决定了逆变器的效率、体积和热管理设计。我们在规划下一代大功率R-EPS或线控转向系统时，如果选用这种新型沟槽型碳化硅器件，需要重点评估其短路耐受时间、dv/dt下的开关损耗以及栅极驱动电路的抗干扰能力，防范因通道密度提升带来的栅氧可靠性风险。接着来看汽车智能化的进展。根据CnEVPost报道，上汽奥迪的奥迪E7X车型在上海获得了三级自动驾驶公开道路测试牌照，成为奥迪品牌首款三级自动驾驶测试车辆。L3级自动驾驶的落地对底盘执行器的功能安全和系统冗余提出了硬性要求。作为转向系统工程师，L3自动驾驶意味着在驾驶员脱手期间，转向系统必须具备完善的失效安全或失效可运行冗余架构。我们在规划下一代线控转向和冗余C-EPS系统时，必须参考L3车型的整车架构需求，落实双通道ECU、双电机或双传感器信号采集的ISO 26262功能安全设计，确保在单点故障下转向助力不会突然丢失。在Robotaxi领域，机器人与自动驾驶网报道了Motional公司首席执行官Laura Major介绍的进展，该公司暂停商业部署、重新编写自动驾驶软件并在没有安全员的情况下重返拉斯维加斯大道。Robotaxi的无安全员常态化运营对底层自动驾驶软件的鲁棒性和车辆底盘的执行精度提出了极致考验。我们可以借鉴其在极端工况下的软件架构与异常处理逻辑，将其融入到我们基于模型的标定和助力策略中，提升EPS在复杂路况下的路感还原和转矩脉动抑制能力。在控制系统与算法理论方面，arXiv控制系统栏目发表了一篇关于基于核方法的强数据驱动移动时域估计的研究。该方法通过离线辨识避免了在线计算显式动力学模型，并能给出确定性的估计误差界。在PMSM永磁同步电机的无传感器控制和参数辨识中，转子位置和速度观测器常常受温度引起的电阻磁链温漂困扰。我们可以尝试引入这种数据驱动的MHE方法，改善无传感器算法在电机参数变化时的鲁棒性。同样来自控制系统栏目的另一篇论文研究了基于攻击观测数据的自适应学习控制策略。随着汽车电子电气架构向集中式和域控制演进，车载以太网和CAN/FD总线面临拒绝服务攻击的风险。在设计线控转向或智能底盘的通信与控制融合算法时，若遇到总线通信延迟或恶意干扰，可以借鉴这种策略，在保障系统稳定性的同时避免过大的控制消耗。另一篇控制系统的论文介绍了一种基于降阶物理模型的实时数字孪生与故障检测自动关机方案。该研究利用基础传感器数据即可进行实时状态比对与异常诊断。这可以直接迁移到我们的EPS台架测试和HIL硬件在环测试中。通过建立电机的降阶物理数字孪生模型，在测试过程中实时比对观测值与模型期望值，能够高效实现转矩输出异常、逆变器故障的自动化诊断与保护触发。最后，在人工智能前沿，arXiv的一项研究测试了大模型在自主决策分析中的边界。研究表明，让大模型直接进行多步复杂数值推理容易出错，但让其编写代码由编译器执行则能大幅提升准确率。我们在利用AI工具辅助编写MATLAB或Simulink控制算法脚本、生成FOC控制逻辑的测试用例或编写嵌入式C代码时，应当采用代码生成而非大模型直接心算推理的模式，确保工程实现的严谨性和可靠性。以上就是今天早报的全部内容，感谢您的收听，我们明天再见。",
+    "file": "episode-20261208-pm.mp3",
+    "transcript": "episode-20261208-pm.txt",
+    "vtt": "episode-20261208-pm.vtt",
+    "bytes": 1745280,
+    "pub": "2026-12-07T22:04:56.368293+00:00"
+  },
+  {
     "id": "2026-12-07-am",
     "date": "2026-12-07",
     "slot": "am",
@@ -375,18 +388,5 @@
     "vtt": "episode-20261123-am.vtt",
     "bytes": 1191024,
     "pub": "2026-11-22T22:41:08.452675+00:00"
-  },
-  {
-    "id": "2026-11-23-pm",
-    "date": "2026-11-23",
-    "slot": "pm",
-    "title": "晚报 · 科技研发早报",
-    "notes": "欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。\n\n1. Show HN: I built a game where you are an LLM's subagent（来源：Hacker News）\n   https://github.com/gulivan/worker755\n\n2. Muru – AI-assisted Rust server for Python apps by mod_WSGI's creator（来源：Hacker News）\n   https://simonwillison.net/2026/Nov/21/muru/\n\n3. 87% of the Anthropic power will come from gas and 11% from coal in 2028（来源：Hacker News）\n   https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/\n\n4. Data Processing Incidents on Inference Providers（来源：Hacker News）\n   https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/\n\n5. The Mythology of Conscious AI（来源：Hacker News）\n   https://www.noemamag.com/the-mythology-of-conscious-ai/\n\n6. Pandex – Official European Law for AI Agents, over MCP（来源：Hacker News）\n   https://www.pandex.io\n\n7. Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance（来源：TechCrunch）\n   https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-    "script": "欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。\n第1条，来自Hacker News。Show HN: I built a game where you are an LLM's subagent。\nArticle URL: https://github.com/gulivan/worker755 Comments URL: https://news.ycombinator.com/item?id=50599762 Points: 88 # Comments: 19。\n第2条，来自Hacker News。Muru – AI-assisted Rust server for Python apps by mod_WSGI's creator。\nArticle URL: https://simonwillison.net/2026/Nov/21/muru/ Comments URL: https://news.ycombinator.com/item?id=50597959 Points: 43 # Comments: 8。\n第3条，来自Hacker News。87% of the Anthropic power will come from gas and 11% from coal in 2028。\nArticle URL: https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/ Comments URL: https://news.ycombinator.com/item?id=50597612 Points: 437 # Comments: 52。\n第4条，来自Hacker News。Data Processing Incidents on Inference Providers。\nArticle URL: https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/ Comments URL: https://news.ycombinator.com/item?id=50595554 Points: 239 # Comments: 84。\n第5条，来自Hacker News。The Mythology of Conscious AI。\nArticle URL: https://www.noemamag.com/the-mythology-of-conscious-ai/ Comments URL: https://news.ycombinator.com/item?id=50595537 Points: 122 # Comments: 318。\n第6条，来自Hacker News。Pandex – Official European Law for AI Agents, over MCP。\nArticle URL: https://www.pandex.io Comments URL: https://news.ycombinator.com/item?id=50593481 Points: 124 # Comments: 29。\n第7条，来自TechCrunch。Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance。\nSignal is limiting users' ability to take screenshots in both its Android and iOS apps.。\n以上就是今天的内容，我们明天见。",
-    "file": "episode-20261123-pm.mp3",
-    "transcript": "episode-20261123-pm.txt",
-    "vtt": "episode-20261123-pm.vtt",
-    "bytes": 1136304,
-    "pub": "2026-11-22T16:35:10.244806+00:00"
   }
 ]
