@@ -13,40 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 08 Dec 2026 20:47:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 22:41:06 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晨报 · 科技研发早报</title>
-      <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
-
-1. Adding One More Agent: How AI Team Size and Formation Shape Productivity and Diversity in Human-AI Brainstorming Teams（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.26663
-
-2. Coherence by Construction: Synthesizing CTI Knowledge Graphs and the Formal Limits of Coherence Validation（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.26717
-
-3. TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset and Its Source-Agnostic Generator（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.26722
-
-4. ChatAtom: A Multi-Agent LLM System for Molecular Dynamics Simulation and Visualization（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.26782
-
-5. Beyond Final Answers: Interpretable Tumor Immune Microenvironment Reasoning from H&amp;E and mIF（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.26794
-
-6. Memorization and Generalization in Generative Models: A Perspective From Energy-based Modeling and Associative Memory（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.26797
-
-7. Beyond Demographic Discrimination: Benchmarking Normative-Descriptive Calibration in LLMs（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.26870</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261124-am.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261124-am.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261124-am.mp3" length="1006416" type="audio/mpeg"/>
-      <pubDate>Mon, 23 Nov 2026 22:41:18 +0000</pubDate>
-    </item>
     <item>
       <title>晚报 · 科技研发早报</title>
       <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
@@ -981,6 +952,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261209-pm.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261209-pm.mp3" length="1175184" type="audio/mpeg"/>
       <pubDate>Tue, 08 Dec 2026 20:47:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>晨报 · 聚焦底层控制与智能出行：AI、汽车智能化与机器人前沿精选</title>
+      <description>各位工程师朋友大家好，欢迎收听今天的科技早报与技术分析。我是你们的主播。今天我们从全球最新资讯中，精选了 7 条兼具前沿探索与工程价值的硬核内容，重点覆盖 AI 前沿、汽车智能化与机器人三大方向。无论你是搞电机控制、底盘架构，还是智能驾驶与嵌入式研发，今天的干货绝对不容错过。我们马上开始。
+
+1. Improved Short-Circuit Performance for GaN GIT HEMTs in Motor Drive Applications（来源：Power Electronics News）
+   应用分析：在我们的 EPS 控制器设计和永磁同步电机驱动开发中，如果未来尝试评估更先进的功率级以提高功率密度、减小逆变器体积，这项关于 GaN 栅极驱动与短路保护的优化方案非常值得参考。我们需要密切关注其在实际硬件台架和故障诊断中的动态响应与可靠性表现。
+   https://www.powerelectronicsnews.com/improved-short-circuit-performance-for-gan-git-hemts-in-motor-drive_applications/
+
+2. TSMC, Samsung reportedly halt some Chinese automotive chip projects as US tightens export controls（来源：CnEVPost）
+   应用分析：在进行 EPS 控制器和底盘域控的芯片选型时，必须把地缘政治与供应链安全作为首要考量。我们应当加快推进国产车规级 MCU 和功率芯片的替代评估与兼容性验证，确保关键项目不会因为代工厂策略调整而被迫中断。
+   https://cnevpost.com/2026/12/08/tsmc-samsung-halt-some-chinese-automotive-chip-projects-report/
+
+3. CATL powers AutoFlight's V5000 Matrix 1+9-seat passenger eVTOL with up to 1,500 km range（来源：CnEVPost）
+   应用分析：虽然我们聚焦地面车辆，但 eVTOL 领域在电机高功率密度、高可靠性永磁同步电机控制以及轻量化热管理上的技术突破，非常值得我们用来对标学习。特别是在思考下一代线控转向和高负载机器人关节时，可以借鉴其极致的系统集成思路。
+   https://cnevpost.com/2026/12/08/catl-powers-autoflight-v5000-matrix-passenger-evtol/
+
+4. Learning Virtual Passive Dynamic Walking Using the Kneed Walker Model for Guiding Policies（来源：arXiv cs.RO）
+   应用分析：我们在研究 EPS 的回正、阻尼和摩擦补偿，或者在探索机器人关节的平滑轨迹跟踪和阻抗控制时，可以借鉴这种“简化解析模型引导强化学习/高级控制”的分层思想。用解析模型保证基础稳定性，用数据驱动或学习方法补偿非线性误差，是提升控制鲁棒性的有效途径。
+   https://arxiv.org/abs/2612.08048
+
+5. Geometric Suppression of Passive S-shaped Deformation for Stiffness Enhancement in Rod-Driven Continuum Robots（来源：arXiv cs.RO）
+   应用分析：在设计线控转向系统的机械传动结构或机器人柔性关节时，我们常常面临“柔顺以吸收冲击”和“刚性以保证响应带宽”的矛盾。这种通过中间约束盘重新分配变形、提升局部刚度的几何设计思路，可以直接迁移到我们对传动轴系、转向柱刚度或柔性执行器的结构优化中。
+   https://arxiv.org/abs/2612.08041
+
+6. Beyond Success Rate: Phase-Conditioned Diagnosis of Behavior Cloning Policies for Robotic Manipulation（来源：arXiv cs.RO）
+   应用分析：当我们尝试用 AI 和数据驱动方法来优化 EPS 的自动标定、手感调校或故障诊断时，也可以引入这种“分阶段诊断（Phase-Conditioned Diagnosis）”的理念。在进行 MIL 或 HIL 测试时，不能只看最终指标是否合格，而要细分到控制周期的不同阶段去排查观测器误差或动态响应缺陷。
+   https://arxiv.org/abs/2612.08042
+
+7. AMD acquires robotics simulation developer Robotec.ai（来源：The Robot Report）
+   应用分析：我们在日常的 MATLAB/Simulink 模型化设计和硬件在环测试中，越来越依赖高质量的仿真环境。AMD 收购仿真开发商意味着未来面向异构计算的高效物理仿真工具会更丰富，我们可以关注其对实时多体动力学和复杂电机控制仿真性能的提升，看是否能引入到我们的台架虚拟验证流程中。
+   https://www.therobotreport.com/robotec-ai-acquisition-amd</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261209-am.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261209-am.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261209-am.mp3" length="1291392" type="audio/mpeg"/>
+      <pubDate>Tue, 08 Dec 2026 22:41:06 +0000</pubDate>
     </item>
   </channel>
 </rss>
