@@ -13,40 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 08 Dec 2026 22:41:06 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 22:42:07 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晚报 · 科技研发早报</title>
-      <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
-
-1. Compiling Web Applications into Verified Operations for AI Agents（来源：Hacker News）
-   https://protocolis.co/paper/
-
-2. OpenAI reveals they solved VP ≠ VNP before Anthropic（来源：Hacker News）
-   https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026
-
-3. Weave (YC W25) is hiring ML, AI, product, &amp; design engineers（来源：Hacker News）
-   https://jobs.ashbyhq.com/weave-os
-
-4. Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?（来源：Hacker News）
-   https://news.ycombinator.com/item?id=50630809
-
-5. Active Intrusion Campaign Against Check Point Security Management Servers（来源：Hacker News）
-   https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign
-
-6. Show HN: Mason – a lightweight Postgres read-replica, built on columnar storage（来源：Hacker News）
-   https://masondata.ai/
-
-7. The KL Divergence Is Never Negative, Except in PyTorch（来源：Hacker News）
-   https://arxiv.org/abs/2611.30835</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261125-pm.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261125-pm.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261125-pm.mp3" length="1120896" type="audio/mpeg"/>
-      <pubDate>Tue, 24 Nov 2026 19:40:46 +0000</pubDate>
-    </item>
     <item>
       <title>晨报 · 科技研发早报</title>
       <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
@@ -988,6 +959,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261209-am.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261209-am.mp3" length="1291392" type="audio/mpeg"/>
       <pubDate>Tue, 08 Dec 2026 22:41:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>晨报 · 科技早报：聚焦AI前沿、汽车智能化与机器人关键技术演进</title>
+      <description>工程师朋友们早上好。欢迎收听今天的科技早报。今天我们精选了七条覆盖人工智能前沿、汽车智能化以及机器人与电机控制领域的硬核资讯，结合我们的研发背景为您做深度的技术剖析。让我们直接进入今天的硬核内容。
+
+1. ORNL and BorgWarner develop a wireless excitation system for brushless, magnet-free motors（来源：Charged EVs）
+   应用分析：对于我们做EPS和新能源驱动电机的工程师来说，无磁铁设计（如WRSM绕线转子同步电机）能彻底摆脱稀土永磁材料的价格波动风险。无线励磁带来的转子侧能量传输和控制是核心难点，我们需要密切关注其功率损耗、气隙磁场动态响应以及在转子高转速下的控制稳定性，未来可评估其在重型商用车或大功率R-EPS中的应用潜力。
+   https://chargedevs.com/newswire/ornl-and-borgwarner-develop-a-wireless-excitation-system-for-brushless-magnet-free-motors
+
+2. Scaling Quadruped World Models: A 120-Million-Parameter Predictive Model of the Unitree Go2（来源：arXiv cs.RO）
+   应用分析：我们在做EPS助力策略、手感调校及车辆动力学观测器时，也可以借鉴这种“数据驱动+大参数循环预测”的思路。通过构建车辆或转向系统的轻量化世界模型（如状态观测器神经网络化），能更好地预测非线性摩擦、路面冲击和温漂带来的影响，提升FOC无传感器控制和全地形路感还原的鲁棒性。
+   https://arxiv.org/abs/2612.11790
+
+3. Awomo-0.5 Technical Report（来源：arXiv cs.RO）
+   应用分析：这为我们研究AI在汽车底盘与机器人执行器控制中的联合仿真、自动标定提供了新视角。我们可以将这种将动作块（action chunking）与多模态表征结合的方法，用于解决线控转向（Steer-by-Wire）中复杂驾驶意图与执行器快速响应之间的映射问题，缩短控制算法的开发与标定周期。
+   https://arxiv.org/abs/2612.11741
+
+4. Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking（来源：arXiv cs.AI）
+   应用分析：对于满足ISO 26262功能安全等级的EPS控制器MCU软硬件开发，形式化验证（Model Checking）是确保安全的关键手段。我们可以尝试将此类LLM代理引入到日常的Verilog/VHDL代码审查和形式化属性生成中，帮我们自动定位复杂状态机（FSM）的潜在死锁或时序违例，提升汽车功能安全控制器的研发质量。
+   https://arxiv.org/abs/2612.11771
+
+5. Theta – A foundation model trained on neural network weights directly（来源：Hacker News）
+   应用分析：在我们的日常研发中，经常需要针对不同的电机参数、车型平台或驾驶模式训练和调优FOC控制网络或观测器权重。如果能直接对网络权重进行生成和优化，未来我们或许可以跳过繁琐的Simulink联合仿真与手动的PID/MPC参数整定，直接由AI生成具备最优转矩脉动抑制和鲁棒性的控制模型参数。
+   https://weightspacelabs.ai/theta/
+
+6. Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language Model Agents（来源：arXiv cs.RO）
+   应用分析：这高度契合我们在EPS台架测试和整车标定实验室中面临的痛点。实验室里有很多老旧的、缺乏开放API的测试台架和测量仪器。我们可以借鉴这种通过多模态视觉代理和白名单命令层去“视觉读取界面、闭环控制设备”的思路，实现台架测试的无人化和自动化数据采集，大幅提升电机的耐久、NVH和温漂试验效率。
+   https://arxiv.org/abs/2612.11787
+
+7. Unified SE(3) Whole-Body Trajectory Optimization and Command-Adjustable Agile Motion Imitation for Wheeled-Quadruped Robots（来源：arXiv cs.RO）
+   应用分析：四足机器人的关节伺服电机控制与我们汽车的EPS电机控制在底层数学模型上高度同源。文中采用的李群参数化、动力学残差修正和全身体轨迹优化方法，可以直接迁移到线控转向系统的冗余控制和底盘集成控制中。当线控转向需要处理大转角、高动态响应时，这种严谨的数学优化与数据驱动结合的控制策略非常值得我们投入精力去研究和复现。
+   https://arxiv.org/abs/2612.11864</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261210-am.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261210-am.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261210-am.mp3" length="1651392" type="audio/mpeg"/>
+      <pubDate>Wed, 09 Dec 2026 22:42:07 +0000</pubDate>
     </item>
   </channel>
 </rss>
