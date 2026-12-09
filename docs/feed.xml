@@ -13,40 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 09 Dec 2026 22:42:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 23:40:19 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晨报 · 科技研发早报</title>
-      <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
-
-1. GPT-6 models demonstrate intrinsic protein-design capabilities（来源：Hacker News）
-   https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/
-
-2. Launch HN: Versine (YC F26) – MCP to send and receive money（来源：Hacker News）
-   https://news.ycombinator.com/item?id=50634426
-
-3. Ternary Bonsai 2.5 27B（来源：Hacker News）
-   https://prismml.com/news/bonsai-2-5-27b
-
-4. Weave (YC W25) is hiring ML, AI, product, &amp; design engineers（来源：Hacker News）
-   https://jobs.ashbyhq.com/weave-os
-
-5. Active intrusion campaign against Check Point security management servers（来源：Hacker News）
-   https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign
-
-6. Show HN: Mason – A lightweight Postgres read-replica, built on columnar storage（来源：Hacker News）
-   https://masondata.ai/
-
-7. The KL Divergence Is Never Negative, Except in PyTorch（来源：Hacker News）
-   https://arxiv.org/abs/2611.30835</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261125-am.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261125-am.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261125-am.mp3" length="1120896" type="audio/mpeg"/>
-      <pubDate>Tue, 24 Nov 2026 22:41:57 +0000</pubDate>
-    </item>
     <item>
       <title>晚报 · 科技研发早报</title>
       <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
@@ -995,6 +966,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261210-am.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261210-am.mp3" length="1651392" type="audio/mpeg"/>
       <pubDate>Wed, 09 Dec 2026 22:42:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>晚报 · 科技早报：聚焦AI前沿、汽车智能化与机器人关键技术演进</title>
+      <description>各位研发工程师朋友们大家好，欢迎收听今天的科技早报。今天我们为您精选了七条覆盖AI前沿、汽车智能化与机器人交叉领域的硬核技术资讯。从无磁电机驱动到具身智能世界模型，再到硬件验证与仿真安全，让我们一起看看这些前沿进展如何赋能我们的工程实践。
+
+1. ORNL and BorgWarner develop a wireless excitation system for brushless, magnet-free motors（来源：Charged EVs）
+   应用分析：能不能用：完全可以作为下一代无磁高性能驱动架构的参考方案。怎么用：关注其无线能量传输与转子侧功率变换的拓扑结构，评估在转向电机或人形机器人关节中替代PMSM的可能性。值不值得投入：值得在中长期前瞻研发中投入评估，尤其在应对稀土供应链风险和高温退磁场景下具备极高工程价值。
+   https://chargedevs.com/newswire/hzb-uses-epr-on-a-chip-sensors-to-track-lithium-dendrite-growth-in-anode-free-cells/
+
+2. Scaling Quadruped World Models: A 120-Million-Parameter Predictive Model of the Unitree Go2（来源：arXiv cs.RO）
+   应用分析：能不能用：其多尺度递归状态预测架构可以直接迁移到EPS及线控转向的车辆状态观测与非线性动力学估计中。怎么用：利用类似的世界模型架构来替代传统简化的车辆单自由度或二自由度模型，提升在复杂路面和饱和工况下的非线性状态观测精度。值不值得投入：非常值得，特别是对于想用数据驱动方法提升控制鲁棒性和故障预测的团队。
+   https://arxiv.org/abs/2612.11790
+
+3. Safety-Gated Sim-to-Real: Pre-Deployment Verification of Policies（来源：arXiv cs.LG）
+   应用分析：能不能用：可以直接借鉴其“主动预部署验证与批评家集成不确定性量化”的思路。怎么用：在将Simulink生成的EPS控制代码或强化学习助力策略刷入MCU/HIL台架前，通过集成多个观测器或模型副本来评估未建模动态的风险区间。值不值得投入：强烈推荐，能够大幅缩短标定周期并降低台架测试的撞机或失控风险。
+   https://arxiv.org/abs/2507.06111v2
+
+4. Unified SE(3) Whole-Body Trajectory Optimization and Command-Adjustable Agile Motion Imitation for Wheeled-Quadruped Robots（来源：arXiv cs.RO）
+   应用分析：能不能用：其中的动力学残差修正与全身体轨迹优化框架可用于线控转向（SbW）在极限工况下的前馈补偿。怎么用：在MATLAB/Simulink中构建多体动力学或运动学模型时，引入基于残差修正的思想补偿摩擦力和转矩脉动。值不值得投入：对于做底盘高级控制算法的工程师，非常值得投入时间研究其数学推导与优化求解器配置。
+   https://arxiv.org/abs/2612.11864
+
+5. Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking（来源：arXiv cs.AI）
+   应用分析：能不能用：可以用于辅助编写和验证EPS控制器底层的关键数字逻辑或安全状态机（Safety Mechanism）。怎么用：当形式化验证工具在验证复杂的电机控制状态转换或故障诊断逻辑时遇到瓶颈，可引入LLM分析RTL语义并生成辅助断言。值不值得投入：适合有资源做EDA工具链智能化升级或对功能安全合规有极高要求的团队投入。
+   https://arxiv.org/abs/2612.11771
+
+6. Awomo-0.5 Technical Report（来源：arXiv cs.RO）
+   应用分析：能不能用：暂时无法直接用于车载底层ECU的实时控制（算力和实时性限制），但对上层的自动驾驶规控或驾驶员意图理解有启发。怎么用：可作为研究车内人机共驾、驾驶员手势/视线意图识别与转向助力策略动态自适应的前瞻架构参考。值不值得投入：主要作为AI算法研究员的技术储备，嵌入式底层开发人员可暂缓投入。
+   https://arxiv.org/abs/2612.11741
+
+7. VW leaders split over bringing Xpeng-developed architecture to Europe（来源：CnEVPost）
+   应用分析：能不能用：作为行业趋势参考。怎么用：在设计EPS及线控转向控制器时，必须考虑面向中央计算与区域控制（Centralized/Zonal E/E Architecture）的接口标准化与以太网通信需求。值不值得投入：属于业务战略与架构规划层面的必读资讯，需密切关注车企EE架构迭代对底层软硬件解耦的影响。
+   https://cnevpost.com/2026/12/09/vw-leaders-split-bringing-xpeng-architecture-europe/</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261210-pm.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261210-pm.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261210-pm.mp3" length="1164816" type="audio/mpeg"/>
+      <pubDate>Wed, 09 Dec 2026 23:40:19 +0000</pubDate>
     </item>
   </channel>
 </rss>
