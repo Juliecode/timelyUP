@@ -13,40 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 09 Dec 2026 23:40:19 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:41:23 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晚报 · 科技研发早报</title>
-      <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
-
-1. Britain's ghost stations（来源：Hacker News）
-   https://spectator.com/article/britains-ghost-stations-are-fascinating/
-
-2. Rumors swirling that labs might have cracked Factoring in P（来源：Hacker News）
-   https://www.reddit.com/r/singularity/comments/1y59ef1/rumor_that_openai_or_anthropic_found_a_way_to/
-
-3. Windows Loudness Equalization, reverse-engineered and ported to PipeWire（来源：Hacker News）
-   https://github.com/xoxorwr/pw-loudness-eq
-
-4. Show HN: Old Nvidia and ATI tech demos, running again in the browser（来源：Hacker News）
-   https://gpu-demo-gallery.pages.dev/
-
-5. Taking over US Treasury subdomains for $3 each（来源：Hacker News）
-   https://www.intruder.io/research/taking-over-us-treasury-subdomains-for-3-each
-
-6. Bypassing iOS Safari's 60 FPS Limit to Build Web Applications That Feel Native（来源：Hacker News）
-   https://rida.dev/blog/bypassing-ios-safari-60-fps-limit
-
-7. The matrix multiplication exponent is nine fourths [pdf]（来源：Hacker News）
-   https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261126-pm.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261126-pm.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261126-pm.mp3" length="1273104" type="audio/mpeg"/>
-      <pubDate>Wed, 25 Nov 2026 18:48:49 +0000</pubDate>
-    </item>
     <item>
       <title>晨报 · 科技研发早报</title>
       <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
@@ -1002,6 +973,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261210-pm.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261210-pm.mp3" length="1164816" type="audio/mpeg"/>
       <pubDate>Wed, 09 Dec 2026 23:40:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>晨报 · 研发工程师科技早报：聚焦汽车智能化、电机执行器与前沿AI控制</title>
+      <description>工程师朋友们早安，欢迎收听今天的科技早报。我是你们的技术分析师和主播。今天我们从海量资讯中，为你精选了七条最值得关注的前沿动态，涵盖汽车智能化、机器人关节与控制、以及大模型底层架构。结合我们的EPS产品研发与电机控制背景，让我们一起来看看这些技术能不能用、怎么用，以及值不值得投入。
+
+1. ORNL and BorgWarner develop a wireless excitation system for brushless, magnet-free motors（来源：Charged EVs）
+   应用分析：能不能用：可以作为下一代无稀土、低成本电机架构（如线控转向执行器或大功率驱动电机）的技术储备。怎么用：研究其无线能量传输与转子侧励磁控制的软硬件拓扑，评估在动态响应和空间限制下的可行性。值不值得投入：值得中长期关注，尤其在原材料成本波动风险高时，是极具潜力的降本增效路线。
+   https://chargedevs.com/newswire/ornl-and-borgwarner-develop-a-wireless-excitation-system-for-brushless-magnet-free-motors/
+
+2. DeFormer: Deformation Transformers with Contact-Aware Local Corrections for Full-Vehicle Crash Simulation（来源：arXiv cs.LG）
+   应用分析：能不能用：可以直接用于整车及转向系统刚度、碰撞安全特性的快速仿真评估。怎么用：将其引入到EPS系统及前舱碰撞下的结构变形联合仿真中，替代部分费时的有限元迭代。值不值得投入：值得，特别是当团队需要利用AI进行高效设计空间探索和虚拟标定时，这类能够处理接触和几何变形的模型非常实用。
+   https://arxiv.org/abs/2612.13879
+
+3. PKET: A Transformer with Photonic Kernel Self-Attention for Rotating Machinery Fault Diagnosis（来源：arXiv cs.LG）
+   应用分析：能不能用：其核心思想可用于EPS电机的在线故障诊断、转矩脉动异常检测及预测性维护。怎么用：将光子核注意力或类似的健壮特征提取方法迁移到电机电流、位置采样信号的时序分析中，提升在转速剧烈变化或噪声环境下的鲁棒性。值不值得投入：算法层面的思路值得借鉴，但需评估其在车载MCU或边缘计算硬件上的实时性与算力开销。
+   https://arxiv.org/abs/2612.13788
+
+4. Xpeng establishes Hong Kong R&amp;D center to expand global robotics and physical AI push（来源：CnEVPost）
+   应用分析：能不能用：作为宏观产业动态参考。怎么用：关注其在物理AI和机器人关节驱动、感知控制方面的技术开源或人才流动，寻找底层伺服控制技术在车机与机器人之间的复用点。值不值得投入：对于技术方向对齐很有价值，有助于明确车载执行器技术向机器人领域迁移的边界。
+   https://cnevpost.com/2026/12/10/xpeng-x-hk-rd-center-robotics-physical-ai/
+
+5. Black Forest Labs acquires mimic robotics（来源：The Robot Report）
+   应用分析：能不能用：不可直接应用于工程代码，但极具行业风向标意义。怎么用：关注其在机器人轻量化高响应执行器和灵巧手控制上的软硬件解法。值不值得投入：作为了解机器人领域伺服控制和力反馈技术演进的窗口，值得持续追踪。
+   https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/
+
+6. HZB uses EPR-on-a-Chip sensors to track lithium dendrite growth in anode-free cells（来源：Charged EVs）
+   应用分析：能不能用：虽针对电池枝晶，但其“芯片级内嵌状态观测与实时故障监测”的思路对高性能汽车电子安全设计有启发。怎么用：参考其在狭小空间内集成高灵敏度传感与底层嵌入式诊断的架构设计。值不值得投入：适合关注车载高压及储能系统状态监测的工程师作为前沿方案参考。
+   https://chargedevs.com/newswire/hzb-uses-epr-on-a-chip-sensors-to-track-lithium-dendrite-growth-in-anode-free-cells/
+
+7. Async Attention（来源：arXiv cs.LG）
+   应用分析：能不能用：不适用于车端实时嵌入式控制，但对云端大模型辅助代码生成、MATLAB模型自动生成验证平台及研发辅助工具链有重大提速价值。怎么用：在搭建内部AI辅助研发、模型批量仿真及标定后台时，可利用异步流水线架构优化大吞吐量任务。值不值得投入：负责研发基础设施和AI工具链的团队非常值得引入测试。
+   https://arxiv.org/abs/2612.13771</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261211-am.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261211-am.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261211-am.mp3" length="1223856" type="audio/mpeg"/>
+      <pubDate>Thu, 10 Dec 2026 22:41:23 +0000</pubDate>
     </item>
   </channel>
 </rss>
