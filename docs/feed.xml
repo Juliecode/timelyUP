@@ -13,40 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 10 Dec 2026 22:41:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:53:37 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晨报 · 科技研发早报</title>
-      <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
-
-1. The New York Times tells photographers not to use the latest Photoshop（来源：Hacker News）
-   https://www.dpreview.com/news/new-york-times-adobe-photoshop-2027-restriction-ai/
-
-2. Britain's ghost stations（来源：Hacker News）
-   https://spectator.com/article/britains-ghost-stations-are-fascinating/
-
-3. The polynomial Hirsch conjecture is false [pdf]（来源：Hacker News）
-   https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf
-
-4. Rumors swirling that labs might have cracked Factoring in P（来源：Hacker News）
-   https://www.reddit.com/r/singularity/comments/1y59ef1/rumor_that_openai_or_anthropic_found_a_way_to/
-
-5. Windows Loudness Equalization, reverse-engineered and ported to PipeWire（来源：Hacker News）
-   https://github.com/xoxorwr/pw-loudness-eq
-
-6. Mitsubishi Electric Research Lab CEO on How He Reached the C-Suite（来源：IEEE Spectrum）
-   https://spectrum.ieee.org/mitsubishi-electric-research-lab-ceo
-
-7. FCC approves SpaceX plan to put AI data centers in space（来源：TechCrunch）
-   https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261126-am.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261126-am.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261126-am.mp3" length="1161504" type="audio/mpeg"/>
-      <pubDate>Wed, 25 Nov 2026 22:41:45 +0000</pubDate>
-    </item>
     <item>
       <title>晚报 · 科技研发早报</title>
       <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
@@ -1009,6 +980,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261211-am.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261211-am.mp3" length="1223856" type="audio/mpeg"/>
       <pubDate>Thu, 10 Dec 2026 22:41:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>晚报 · 研发工程师科技早报：聚焦AI前沿、汽车智能化与机器人技术突破</title>
+      <description>工程师朋友们，大家早上好！欢迎收听今天的科技早报。今天我们重点关注 AI 前沿、汽车智能化与机器人三大方向的最新进展，看看有哪些技术突破和工程落地机会值得我们投入精力。让我们马上开始。
+
+1. DeFormer: Deformation Transformers with Contact-Aware Local Corrections for Full-Vehicle Crash Simulation（来源：arXiv cs.LG）
+   应用分析：在 EPS 系统研发中，虽然我们的核心是电机与控制算法，但转向系统与前舱车身、副车架的碰撞安全耦合（如转向柱侵入量评估）至关重要。我们可以借鉴 DeFormer 这种将全局网络与局部接触校正相结合的思想，构建轻量级的转向系统及支架动态变形 AI 代理模型，用于快速评估碰撞载荷下的结构响应与功能安全边界，非常值得在前瞻设计阶段进行技术预研。
+   https://arxiv.org/abs/2612.13879
+
+2. Xpeng establishes Hong Kong R&amp;D center to expand global robotics and physical AI push（来源：CnEVPost）
+   应用分析：作为 EPS 工程师，我们的电机控制策略、FOC 矢量控制、转矩脉动抑制以及功能安全设计，与人形机器人和具身智能的关节伺服执行器技术高度重合。车企加大具身智能投入意味着车规级电控技术和人才将迎来与机器人领域的深度融合，我们可以关注其开源成果或技术演进路径，将机器人高性能执行器控制算法引入到高级线控转向系统的研发中。
+   https://cnevpost.com/2026/12/10/xpeng-estabs-hk-rd-center-robotics-physical-ai/
+
+3. Black Forest Labs acquires mimic robotics（来源：The Robot Report）
+   应用分析：对于从事底层控制与执行器研发的工程师来说，AI 模仿学习正在从软件层面走向物理世界的执行层。虽然我们不直接做上层视觉，但机器人手眼协同和精细操作对关节执行器的带宽、力矩响应、阻尼与路感还原提出了极高要求。这印证了数据驱动与强化学习控制在执行器层面的应用潜力，未来我们的电机控制策略可能需要更好地适配 AI 策略生成的动态轨迹。
+   https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/
+
+4. Teradyne Robotics sues China’s Dobot over cobot patents（来源：The Robot Report）
+   应用分析：对于涉及电机控制算法、硬件架构及功能安全的研发团队而言，专利合规与技术壁垒布局至关重要。我们在进行 FOC 算法优化、无传感器观测器设计或软硬件架构创新时，必须强化知识产权检索，防范侵权风险，同时通过自主核心算法构筑技术护城河。
+   https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot patents
+
+5. CATL begins batch production of sodium-ion energy storage systems, ships first products（来源：CnEVPost）
+   应用分析：虽然现阶段 EPS 系统采用车载 12 伏或 48 伏低压铅酸或锂电供电，但电池技术的迭代会直接影响整车电气架构（如线控底盘的冗余电源供电设计）。钠离子电池在低温性能和成本上的优势，未来可能改变低压辅助供电系统的选型。我们应当关注其充放电特性及电压平台变化对 EPS 控制器电源输入级（如 DCDC 及功率级母线电压波动）带来的影响。
+   https://cnevpost.com/2026/12/10/catl-begins-batch-production-sodium-energy-storage-systems/
+
+6. Vishay Adds Axial and Radial MLCCs for Automotive Electronics（来源：Power Electronics News）
+   应用分析：在设计 EPS 控制器硬件时，功率级附近的去耦电容和采样电路极易因机械振动和热胀冷缩产生微裂纹，进而引发电流采样异常或短路。威世推出的具备 AEC-Q200 认证且抗机械应力的轴向和径向多层陶瓷电容器，可以直接用于我们的 ECU 硬件改版中，提升抗振动与抗热冲击能力，确保满足功能安全标准。
+   https://www.powerelectronicsnews.com/vishay-adds-axial-and-radial-mlccs-for-automotive-electronics/
+
+7. Async Attention（来源：arXiv cs.LG）
+   应用分析：虽然我们不直接做大语言模型推理，但这种“将高计算开销、非实时的复杂观测或预处理从主控制循环中解耦、采用异步流水线处理”的系统架构思想，完美适用于嵌入式实时控制系统。例如，在实现复杂的模型预测控制（MPC）或基于神经网络的在线参数辨识与温漂补偿时，我们可以借鉴异步并发的设计理念，将高开销的 AI 计算放在低优先级后台线程或异构核心上运行，确保底层 FOC 电流环（几十千赫兹）的实时性与确定性不受影响。
+   https://arxiv.org/abs/2612.13771</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261211-pm.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261211-pm.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261211-pm.mp3" length="1623744" type="audio/mpeg"/>
+      <pubDate>Fri, 11 Dec 2026 01:53:37 +0000</pubDate>
     </item>
   </channel>
 </rss>
