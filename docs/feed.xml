@@ -13,40 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 11 Dec 2026 01:53:37 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 22:41:38 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晚报 · 科技研发早报</title>
-      <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
-
-1. Irreducible Governance Structure for Autonomous Agent Systems: Fair Allocation, Strategy-Proofness, and Multi-Scale Composition（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.31284
-
-2. MOZAIC: An Audio-Video Deepfake Benchmark for Telling What Is Fake（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.31301
-
-3. Conservative Overlap Fuzzy Rough Sets for Incomplete Data（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.31329
-
-4. Beyond Static Charts: Benchmarking Interactive Chart-to-Code Generation for MLLMs（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.31345
-
-5. What People Choose Not to Say: A Multimodal Benchmark for Fine-Grained Information Manipulation in Conversations（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.31346
-
-6. Antares-Smaug: Adversarial Names, Tokens and Attack Rewrites: Sanitisers Miss Unseen Generalisations（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.31347
-
-7. ContextLure: Exploiting Benign Conversation History for Indirect Prompt Injection（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.31424</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261127-pm.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261127-pm.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261127-pm.mp3" length="984672" type="audio/mpeg"/>
-      <pubDate>Thu, 26 Nov 2026 18:35:48 +0000</pubDate>
-    </item>
     <item>
       <title>晨报 · 科技研发早报</title>
       <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
@@ -1016,6 +987,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261211-pm.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261211-pm.mp3" length="1623744" type="audio/mpeg"/>
       <pubDate>Fri, 11 Dec 2026 01:53:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>晨报 · 科技早报：聚焦AI前沿、汽车智能化与机器人关键技术演进</title>
+      <description>各位研发工程师朋友们大家好，今天是十二月十二号。欢迎收听今天的科技早报，我是你们的技术分析师。今天我们为您精选了七条覆盖人工智能前沿、汽车智能化以及机器人与高端制造领域的重磅技术资讯。让我们直奔主题，看看今天有哪些值得技术人关注的干货。
+
+1. VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation（来源：arXiv cs.AI）
+   应用分析：在进行汽车电子控制器的自研数字逻辑或IP核开发时，可以借鉴其‘以综合工具作为验证Oracle’的思路，把EDA综合报错作为强化学习或DPO的反馈信号，提升大模型输出可直接烧录到FPGA或流片代码的成功率。
+   https://arxiv.org/abs/2612.15841
+
+2. Primacy Systems Formed by Xtrac, Helix, New Eagle and Zoerkler（来源：Charged EVs）
+   应用分析：在设计高端R-EPS或线控转向系统的机械减速与永磁同步电机一体化方案时，需要密切关注这类头部供应商整合带来的系统级NVH和转矩密度优化方案，为下一代底盘架构选型提供对标参考。
+   https://chargedevs.com/newswire/xtrac-helix-new-eagle-and-zoerkler-combine-to-form-electric-drive-group-primacy-systems/
+
+3. Black Forest Labs Acquires Mimic Robotics（来源：The Robot Report）
+   应用分析：我们可以关注其在机器人关节控制和动作生成上的数据驱动管线，看是否能将其策略网络与底层永磁同步电机的FOC矢量控制相结合，为EPS系统或线控转向的AI助力手感调校寻找新的算法灵感。
+   https://www.robotreport.com/black-forest-labs-acquires-mimic-robotics/
+
+4. BNEF Survey Finds Battery Pack Prices Rose 5% in 2026, to $117/kWh（来源：Charged EVs）
+   应用分析：在做下一代EPS控制器及无传感器冗余方案的架构设计时，要充分意识到整车厂对系统总成本的极致压舱要求。在MCU选型和功率器件成本控制上，必须具备极强的降本设计思维。
+   https://chargedevs.com/newswire/bnef-survey-finds-battery-pack-prices-rose-5-in-2026-to-117-kwh/
+
+5. BYD Deploys Sodium-Ion Batteries on Qingdao Port AGV in Commercialization Push（来源：CnEVPost）
+   应用分析：虽然EPS直接由12V或48V车载电网供电，但车载低压电源体系的演进（如48V域控普及与新型储能特性）会影响转向电机瞬态大电流供电的跌落特性。我们在做助力策略瞬态响应和电源故障诊断时，需要关注这类新型电源动态。
+   https://cnevpost.com/2026/12/11/byd-deploys-sodium-ion-qdao-port-agv/
+
+6. Matic Is Making a Robot with Arms（来源：The Verge）
+   应用分析：服务机器人双臂执行器的技术需求与汽车P-EPS或DP-EPS的电机及减速机构高度重合。其对关节伺服电机转矩脉动抑制和快速动态响应的工程方案，可以直接横向迁移到我们的转向系统研发中。
+   https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser
+
+7. OpenAI Says GPT-6.3 Astra Now Natively Understands Video and Audio（来源：The Verge）
+   应用分析：在汽车智能座舱交互、语音控制车辆设置，以及利用多模态AI对整车NVH（如转向异响、电机电磁噪声录音与频谱视频）进行自动化故障诊断时，可以探索直接接入这类原生多模态模型来提高故障识别效率。
+   https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261212-am.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261212-am.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261212-am.mp3" length="1598976" type="audio/mpeg"/>
+      <pubDate>Fri, 11 Dec 2026 22:41:38 +0000</pubDate>
     </item>
   </channel>
 </rss>
