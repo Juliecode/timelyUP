@@ -13,40 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 12 Dec 2026 01:50:20 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 22:41:20 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晚报 · 科技研发早报</title>
-      <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
-
-1. Context Scaling: A New Frontier of AI Scaling（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.33160
-
-2. Constraint-Aware Test-Time Scoring for LLM and VLM Candidate Selection（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.33161
-
-3. AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.33165
-
-4. General-Purpose Decision Models for AI Configuration Tuning（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.33190
-
-5. What, Who, and When: Structured Harm Assessment for Mental Health Safety via Short Reasoning（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.33263
-
-6. Certify What You Plant: Shortcut-Free Proof Depth in Logical Reasoning Data（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.33303
-
-7. The Platonic Representation Hypothesis in Jacobian-Space: Language and Vision Models Agree Approximately Up to a Rotation（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.33304</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261128-pm.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261128-pm.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261128-pm.mp3" length="946800" type="audio/mpeg"/>
-      <pubDate>Fri, 27 Nov 2026 18:24:03 +0000</pubDate>
-    </item>
     <item>
       <title>晨报 · 科技研发早报</title>
       <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
@@ -1030,6 +1001,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261212-pm.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261212-pm.mp3" length="1157472" type="audio/mpeg"/>
       <pubDate>Sat, 12 Dec 2026 01:50:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>晨报 · 研发工程师科技早报：物理AI数据瓶颈、SiC功率器件演进与车载电驱动集团重组</title>
+      <description>工程师朋友们早上好，欢迎收听今天的科技早报。今天我们重点关注物理人工智能的数据挑战、车载功率半导体与电驱动系统的最新动态，以及前沿控制和自动化领域的工程进展。让我们直奔主题。
+
+1. The hidden data problem holding back physical AI（来源：The Robot Report）
+   应用分析：可以用。在收集EPS台架测试和整车运行的FOC电流、位置、转矩等高频时序数据时，必须提前搭建好结构化的数据管理与清洗基础设施，不能盲目堆砌数据量，而应关注特征提取和数据质量，为后续的AI算法标定和异常检测打好基础。
+   https://www.therobotreport.com/the-hidden-data-problem-holding-back physical-ai/
+
+2. Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21: Power Electronics Week Insights（来源：Power Electronics News）
+   应用分析：值得关注。在进行EPS控制器硬件设计和功率器件选型时，需跟进安森美等厂商在沟槽型碳化硅器件上的热性能与短路耐受时间（Short-Circuit Withstand Time）进展，这对于提升系统在ISO 26262功能安全下的硬件诊断与降级保护能力至关重要。
+   https://www.powerelectronicsnews.com/boosting-short-circuit-robustness-in-gan-git-hemts-onsemi-elitesic-m4-shifts-to-trench-sic-mosfets-qspice-course-episode-21-power-electronics-week-insights/
+
+3. Xtrac, Helix, New Eagle and Zoerkler combine to form electric drive group Primacy Systems（来源：Charged EVs）
+   应用分析：可作为行业架构演进的参考。我们在做EPS系统架构设计，尤其是向线控转向演进时，也需要具备这种从电机、减速机构（如齿轮箱/滚珠丝杠）到ECU软硬件的全栈协同思维，关注产业链上下游的深度整合能力。
+   https://chargedevs.com/newswire/xtrac-helix-new-eagle-and-zoerkler-combine-to-form-electric-drive-group-primacy-systems/
+
+4. BNEF survey finds battery pack prices rose 5% in 2026, to $117/kWh（来源：Charged EVs）
+   应用分析：务实评估：成本压力将直接压到零部件研发端。我们在进行PMSM永磁同步电机选型和控制器BOM成本优化时，必须在转矩密度、性能指标与物料成本之间做更严格的平衡，寻找高性价比的国产芯片与磁材替代方案。
+   https://chargedevs.com/newswire/bnef-survey-finds-battery-pack-prices-rose-5-in-2026-to-117-kwh/
+
+5. Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip（来源：EE Times）
+   应用分析：在评估EPS逆变桥功率器件供应商时，应重点考察其晶圆制造和垂直整合能力，以确保车载环境下功率器件的批产一致性、热稳定性及抗老化能力，降低系统失效风险。
+   https://www.eetimes.com/wolfspeed-ceo-robert-feurle-on-the-power-of-vertical-integration-from-crystal-to-chip/
+
+6. Zoox co-founder’s newest project is a shape-shifting delivery robot（来源：TechCrunch）
+   应用分析：值得关注其底盘执行器和转向架构设计。机器人和特种车辆对紧凑型、高可靠性转向及驱动关节的需求，可以为我们未来探索线控转向的冗余执行器方案提供很好的跨界参考。
+   https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/
+
+7. Researchers derailed AI cyberattacks with video games（来源：The Verge）
+   应用分析：虽然属于安全攻防领域，但其背后的“干扰对抗与状态干扰”思路，对于研究自动驾驶和线控转向系统中，如何防止外部异常信号或总线指令对底层FOC控制环造成恶意干扰，具有一定的启发和警示作用。
+   https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261213-am.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261213-am.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261213-am.mp3" length="1248336" type="audio/mpeg"/>
+      <pubDate>Sat, 12 Dec 2026 22:41:20 +0000</pubDate>
     </item>
   </channel>
 </rss>
