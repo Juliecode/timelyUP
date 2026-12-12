@@ -13,40 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 11 Dec 2026 22:41:38 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:50:20 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晨报 · 科技研发早报</title>
-      <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
-
-1. Irreducible Governance Structure for Autonomous Agent Systems: Fair Allocation, Strategy-Proofness, and Multi-Scale Composition（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.31284
-
-2. MOZAIC: An Audio-Video Deepfake Benchmark for Telling What Is Fake（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.31301
-
-3. Conservative Overlap Fuzzy Rough Sets for Incomplete Data（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.31329
-
-4. Beyond Static Charts: Benchmarking Interactive Chart-to-Code Generation for MLLMs（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.31345
-
-5. What People Choose Not to Say: A Multimodal Benchmark for Fine-Grained Information Manipulation in Conversations（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.31346
-
-6. Antares-Smaug: Adversarial Names, Tokens and Attack Rewrites: Sanitisers Miss Unseen Generalisations（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.31347
-
-7. ContextLure: Exploiting Benign Conversation History for Indirect Prompt Injection（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.31424</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261127-am.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261127-am.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261127-am.mp3" length="984672" type="audio/mpeg"/>
-      <pubDate>Thu, 26 Nov 2026 22:40:52 +0000</pubDate>
-    </item>
     <item>
       <title>晚报 · 科技研发早报</title>
       <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
@@ -1023,6 +994,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261212-am.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261212-am.mp3" length="1598976" type="audio/mpeg"/>
       <pubDate>Fri, 11 Dec 2026 22:41:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>晚报 · 研发工程师科技早报：聚焦AI前沿、汽车智能化与机器人执行器</title>
+      <description>各位研发工程师朋友们大家好，今天是十二月十二号，欢迎收听今天的科技早报。今天我们重点精选了人工智能前沿、汽车智能化与底盘电动化，以及机器人与具身智能领域的七条重磅资讯。特别是多项突破性的控制、仿真与硬件架构进展，与我们日常从事的电机控制、系统架构和功能安全研发息息相关。接下来让我们逐一深入剖析。
+
+1. VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation（来源：arXiv cs.AI）
+   应用分析：在进行汽车电子控制器的底层逻辑设计或FPGA加速单元开发时，可以尝试使用这类基于综合工具闭环反馈的方法来微调本地私有代码大模型，从而提高生成的Verilog或VHDL代码的综合通过率，减少人工排查语法和非可综合语法的重复劳动。
+   https://arxiv.org/abs/2612.15841
+
+2. OpenAI says GPT-6.3 Astra now natively understands video and audio（来源：The Verge）
+   应用分析：在转向系统台架测试或整车NVH异响排查时，未来我们可以把电流、转矩采样波形和麦克风音频直接输入给具备原生多模态能力的模型，让它直接从时序波形中“听”出电机抖动或“看”出电流谐波异常，辅助进行预测性维护和故障诊断。
+   https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra
+
+3. BYD deploys sodium-ion batteries on Qingdao Port AGV in commercialization push（来源：CnEVPost）
+   应用分析：如果我们在做底盘线控转向或辅助电源系统的后备冗余供电设计时，钠离子电池的高低温特性和低成本方案可以作为传统12V/48V铅酸或磷酸铁锂电池的有力补充方案，尤其是在极端温度环境下的EPS系统冗余供电上值得评估。
+   https://cnevpost.com/2026/12/11/byd-deploys-sodium-ion-batteries-qingdao-port-agv/
+
+4. Xtrac, Helix, New Eagle and Zoerkler combine to form electric drive group Primacy Systems（来源：Charged EVs）
+   应用分析：对于从事底盘和转向集成的工程师来说，这类传动与电机集成集团的出现意味着未来底盘域控与电驱电机的协同开发接口将更加标准化，有助于我们在推进P-EPS、R-EPS以及线控转向系统集成时获取更成熟的模块化方案。
+   https://chargedevs.com/newswire/xtrac-helix-new-eagle-and-zoerkler-combine-to-form-electric-drive-group-primacy-systems/
+
+5. A Kresling Origami Locomotor with Adaptive Control for Granular Terrain Mobility（来源：arXiv cs.RO）
+   应用分析：这种通过改变机械结构顺应性（Compliance）和弹性能量存储来优化控制性能的思路，可以直接借鉴到汽车EPS的阻尼、回正和摩擦补偿手感调校中，特别是在非结构化路面和打滑工况下的路感还原策略上。
+   https://arxiv.org/abs/2612.15687
+
+6. OnCue: Reusing a Humanoid Whole-Body Policy for Precision Manipulation（来源：arXiv cs.RO）
+   应用分析：当我们面对线控转向系统中的冗余控制通道、或者是将整车底盘动力学控制与转向助力策略叠加时，OnCue提出的通过因果响应模型在软件层面消除指令耦合、不破坏底层基础控制的方法极具参考价值，可用于解决控制器软硬件降级和多模态控制指令冲突。
+   https://arxiv.org/abs/2612.16075
+
+7. When Does Tracking Error Matter in UMI? An Empirical Study of Pose Noise and Manipulation Performance（来源：arXiv cs.RO）
+   应用分析：在我们在进行EPS电机的无传感器控制算法、转子位置估计观测器验证，或是利用数据驱动/机器学习方法来优化电机控制策略时，必须高度重视采样噪声与速度相关误差对辨识结果的影响，这提醒我们在硬件采样级必须做好滤波与噪声抑制。
+   https://arxiv.org/abs/2612.16040</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261212-pm.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261212-pm.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261212-pm.mp3" length="1157472" type="audio/mpeg"/>
+      <pubDate>Sat, 12 Dec 2026 01:50:20 +0000</pubDate>
     </item>
   </channel>
 </rss>
