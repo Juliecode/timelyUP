@@ -13,40 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 13 Dec 2026 00:28:04 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 22:42:00 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晚报 · 科技研发早报</title>
-      <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
-
-1. Physics Breakthrough Simulator（来源：Hacker News）
-   https://pages.ethanmdavidson.com/ai-physics-breakthrough
-
-2. Google will soon share Android developers' addresses publicly（来源：Hacker News）
-   https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/
-
-3. Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run（来源：Hacker News）
-   https://github.com/RiccardoSottini/AffrescoUI
-
-4. Show HN: Luciole Mono – terminal font designed for legibility（来源：Hacker News）
-   https://scriptor-pro.github.io/luciole-mono/
-
-5. GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims（来源：Hacker News）
-   https://malspark.com/blog/malicious-gguf-models-hugging-face/
-
-6. Unkernel: Real Linux kernel, compiled to WebAssembly（来源：Hacker News）
-   https://unkernel.dev
-
-7. Google's DeepCrossAttention achieves comparable model quality up to 3x faster（来源：Hacker News）
-   https://research.google/blog/supercharging-transformer-residual-connections/</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261129-pm.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261129-pm.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261129-pm.mp3" length="1130544" type="audio/mpeg"/>
-      <pubDate>Sat, 28 Nov 2026 17:07:52 +0000</pubDate>
-    </item>
     <item>
       <title>晨报 · 科技研发早报</title>
       <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
@@ -1044,6 +1015,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261213-pm.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261213-pm.mp3" length="1094544" type="audio/mpeg"/>
       <pubDate>Sun, 13 Dec 2026 00:28:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>晨报 · 研发工程师的科技早报：聚焦AI、汽车智能化与前沿动向</title>
+      <description>工程师朋友们早上好，欢迎收听今天的科技早报。今天我们精选了多条涵盖前沿人工智能、自动驾驶与汽车智能化落地的重磅资讯，让我们一起来看看它们会如何影响我们的技术研发与工程实践。
+
+1. Rivian’s big autonomy bet is starting to pay off（来源：TechCrunch）
+   应用分析：对于正在从事底盘系统与线控转向（Steer-by-Wire）研发的我们来说，整车智驾系统的演进直接拉动了对底层执行器响应速度、功能安全等级以及总线通讯带宽的更高要求。我们在做无传感器控制、冗余架构以及转矩脉动抑制时，需要时刻对标这种整车级的架构升级，确保底盘执行机构能够完美匹配高阶自动驾驶的控制需求。
+   https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/
+
+2. Can Rivian’s adventurous spirit survive the robotaxi era?（来源：TechCrunch）
+   应用分析：Robotaxi 架构重度依赖冗余线控转向。我们可以重点关注这类商业化车型在转向系统设计上的冗余配置方案、故障诊断与降级策略，这与我们当前攻关的线控转向冗余架构、功能安全（ISO 26262）设计方向高度一致，是非常有价值的工程对标案例。
+   https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/
+
+3. Claude users’ biggest request is AI safety（来源：TechCrunch）
+   应用分析：在我们将 AI、数据驱动方法或复杂控制算法引入汽车电子和电机控制系统时，安全性与可解释性是最大的痛点。我们需要借鉴这种对安全边界和形式化验证的极致追求，确保任何引入的智能化控制算法（如神经网络观测器或自适应策略）都有严格的降级和安全保护机制。
+   https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/
+
+4. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers（来源：TechCrunch）
+   应用分析：在当前车企追求快速迭代、智驾功能大跃进的背景下，作为底层研发工程师，我们必须坚持工程底线，严格把控功能安全、台架测试以及整车标定的每一个验证环节，不能因为进度压力而放松对电机控制和转向系统鲁棒性的测试。
+   https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
+
+5. Researchers derailed AI cyberattacks with video games（来源：The Verge）
+   应用分析：虽然这是一则网络安全领域的新闻，但其背后的异常注入和鲁棒性测试思想可以迁移到我们的控制系统验证中。在对电机控制算法进行抗干扰、鲁棒性测试以及故障诊断与异常检测时，我们也可以主动设计一些极端、非线性的扰动模型（类似这种逻辑陷阱），来测试我们的观测器和控制策略在恶劣环境下的自愈和抗干扰能力。
+   https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
+
+6. OpenAI reportedly sees major revenue slowdown（来源：TechCrunch）
+   应用分析：对我们而言，这意味着在车企内部推动 AI 技术（如用 AI 辅助标定、自动生成控制代码、或者数据驱动的故障预测）时，高层会更加看重实际的降本增效和可落地性，而不是概念。我们需要把精力集中在那些能实实在在提升标定效率、解决电机转矩脉动或优化NVH的务实项目上。
+   https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown
+
+7. OpenAI’s new water and power numbers are missing the big picture（来源：TechCrunch）
+   应用分析：当我们在设计车规级域控、电机控制器（MCU 及功率级）时，功耗、散热与能效比同样是核心指标。我们在硬件选型和软件调度上，必须充分考虑热效应和能效限制，这与当前大模型基础设施面临的能耗挑战在底层工程思维上是完全一致的。
+   https://techcrunch.com/2026/12/12/openai-chatgpt-water-electricity-disclosures</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261214-am.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261214-am.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261214-am.mp3" length="1178496" type="audio/mpeg"/>
+      <pubDate>Sun, 13 Dec 2026 22:42:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

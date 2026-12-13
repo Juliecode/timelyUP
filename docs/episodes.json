@@ -1,5 +1,18 @@
 [
   {
+    "id": "2026-12-14-am",
+    "date": "2026-12-14",
+    "slot": "am",
+    "title": "晨报 · 研发工程师的科技早报：聚焦AI、汽车智能化与前沿动向",
+    "notes": "工程师朋友们早上好，欢迎收听今天的科技早报。今天我们精选了多条涵盖前沿人工智能、自动驾驶与汽车智能化落地的重磅资讯，让我们一起来看看它们会如何影响我们的技术研发与工程实践。\n\n1. Rivian’s big autonomy bet is starting to pay off（来源：TechCrunch）\n   应用分析：对于正在从事底盘系统与线控转向（Steer-by-Wire）研发的我们来说，整车智驾系统的演进直接拉动了对底层执行器响应速度、功能安全等级以及总线通讯带宽的更高要求。我们在做无传感器控制、冗余架构以及转矩脉动抑制时，需要时刻对标这种整车级的架构升级，确保底盘执行机构能够完美匹配高阶自动驾驶的控制需求。\n   https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/\n\n2. Can Rivian’s adventurous spirit survive the robotaxi era?（来源：TechCrunch）\n   应用分析：Robotaxi 架构重度依赖冗余线控转向。我们可以重点关注这类商业化车型在转向系统设计上的冗余配置方案、故障诊断与降级策略，这与我们当前攻关的线控转向冗余架构、功能安全（ISO 26262）设计方向高度一致，是非常有价值的工程对标案例。\n   https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/\n\n3. Claude users’ biggest request is AI safety（来源：TechCrunch）\n   应用分析：在我们将 AI、数据驱动方法或复杂控制算法引入汽车电子和电机控制系统时，安全性与可解释性是最大的痛点。我们需要借鉴这种对安全边界和形式化验证的极致追求，确保任何引入的智能化控制算法（如神经网络观测器或自适应策略）都有严格的降级和安全保护机制。\n   https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/\n\n4. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers（来源：TechCrunch）\n   应用分析：在当前车企追求快速迭代、智驾功能大跃进的背景下，作为底层研发工程师，我们必须坚持工程底线，严格把控功能安全、台架测试以及整车标定的每一个验证环节，不能因为进度压力而放松对电机控制和转向系统鲁棒性的测试。\n   https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/\n\n5. Researchers derailed AI cyberattacks with video games（来源：The Verge）\n   应用分析：虽然这是一则网络安全领域的新闻，但其背后的异常注入和鲁棒性测试思想可以迁移到我们的控制系统验证中。在对电机控制算法进行抗干扰、鲁棒性测试以及故障诊断与异常检测时，我们也可以主动设计一些极端、非线性的扰动模型（类似这种逻辑陷阱），来测试我们的观测器和控制策略在恶劣环境下的自愈和抗干扰能力。\n   https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games\n\n6. OpenAI reportedly sees major revenue slowdown（来源：TechCrunch）\n   应用分析：对我们而言，这意味着在车企内部推动 AI 技术（如用 AI 辅助标定、自动生成控制代码、或者数据驱动的故障预测）时，高层会更加看重实际的降本增效和可落地性，而不是概念。我们需要把精力集中在那些能实实在在提升标定效率、解决电机转矩脉动或优化NVH的务实项目上。\n   https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown\n\n7. OpenAI’s new water and power numbers are missing the big picture（来源：TechCrunch）\n   应用分析：当我们在设计车规级域控、电机控制器（MCU 及功率级）时，功耗、散热与能效比同样是核心指标。我们在硬件选型和软件调度上，必须充分考虑热效应和能效限制，这与当前大模型基础设施面临的能耗挑战在底层工程思维上是完全一致的。\n   https://techcrunch.com/2026/12/12/openai-chatgpt-water-electricity-disclosures",
+    "script": "工程师朋友们早上好，欢迎收听今天的科技早报。今天我们将聚焦智能汽车底盘、自动驾驶演进以及人工智能在安全与工程落地上的最新动态。接下来让我们直奔主题。\n\n首先我们关注到，车企里维安在交通出行与智能化领域的布局迎来了新进展。根据 TechCrunch 的报道，里维安在大力押注自动驾驶方向后，其技术成效正开始显现。与此同时，里维安也正在探讨其户外品牌如何在全新的自动驾驶网约车时代演进，并推出了自动驾驶网约车产品 D2。作为深耕汽车电动助力转向和底盘系统的研发工程师，智能驾驶和 Robotaxi 商业化落地，对底层执行器的响应速度、功能安全和高强度运行寿命提出了极高的挑战。我们在做线控转向冗余架构、电机控制策略以及故障降级设计时，必须时刻对标这种整车级的架构升级，确保底盘执行机构能够完美匹配高阶自动驾驶的控制需求。\n\n接下来我们来看两条关于人工智能安全与行业反思的重磅消息。首先是 Anthropic 的最新用户调研显示，在近五十万用户中，对人工智能安全性的诉求高居榜首。与此同时，来自 OpenAI 和 Anthropic 的前安全核心员工开始向立法者寻求帮助，敦促加强监管，并指出激烈的商业竞争压力削弱了原有的安全努力。这对于我们从事汽车电子与功能安全开发的工程师来说非常有共鸣。在车企追求快速迭代的今天，功能安全和可靠性底线绝对不能妥协。我们在引入任何前沿算法或进行软件升级时，都必须把安全验证和鲁棒性放在首位。\n\n在技术防御方面，有一则非常有趣的研究引起了我们的注意。安全研究人员通过在亚马逊云环境中设置类似俄罗斯方块、太空侵略者等电子游戏作为障碍，成功扰乱并阻碍了执行网络攻击的 AI 智能体。这种通过复杂、非预期干扰源打断系统不良行为的思路，其实对我们的控制系统验证很有启发。我们在对电机控制算法、状态观测器进行抗干扰和鲁棒性测试时，也可以主动设计极端、非线性的扰动模型，来检验控制策略在恶劣环境下的表现。\n\n最后，我们关注两则关于人工智能商业化与基础设施现状的报道。首先是据报道，OpenAI 在十一月份未能达成大部分收入目标，面临显著的营收增速放缓。这提醒我们，无论是在互联网大模型还是在汽车智能化领域，行业都在从概念炒作转向追求实际的工程落地和投资回报。我们在用 AI 辅助电机标定、优化控制策略时，也必须拿得出实实在在的降本增效成果。此外，OpenAI 最新技术报告披露了单次查询的能耗与水资源消耗数据，引发了对数据中心环境负荷的讨论。对于汽车电子工程师来说，车载控制器的功耗、散热与热管理同样是不可妥协的硬约束，我们在进行硬件选型和功率级设计时，必须将能效比做到极致。\n\n以上就是今天早报的全部内容。感谢您的收听，祝您今天工作顺利，我们明天见。",
+    "file": "episode-20261214-am.mp3",
+    "transcript": "episode-20261214-am.txt",
+    "vtt": "episode-20261214-am.vtt",
+    "bytes": 1178496,
+    "pub": "2026-12-13T22:42:00.336980+00:00"
+  },
+  {
     "id": "2026-12-13-pm",
     "date": "2026-12-13",
     "slot": "pm",
@@ -375,18 +388,5 @@
     "vtt": "episode-20261129-am.vtt",
     "bytes": 1049904,
     "pub": "2026-11-28T22:41:30.887620+00:00"
-  },
-  {
-    "id": "2026-11-29-pm",
-    "date": "2026-11-29",
-    "slot": "pm",
-    "title": "晚报 · 科技研发早报",
-    "notes": "欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。\n\n1. Physics Breakthrough Simulator（来源：Hacker News）\n   https://pages.ethanmdavidson.com/ai-physics-breakthrough\n\n2. Google will soon share Android developers' addresses publicly（来源：Hacker News）\n   https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/\n\n3. Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run（来源：Hacker News）\n   https://github.com/RiccardoSottini/AffrescoUI\n\n4. Show HN: Luciole Mono – terminal font designed for legibility（来源：Hacker News）\n   https://scriptor-pro.github.io/luciole-mono/\n\n5. GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims（来源：Hacker News）\n   https://malspark.com/blog/malicious-gguf-models-hugging-face/\n\n6. Unkernel: Real Linux kernel, compiled to WebAssembly（来源：Hacker News）\n   https://unkernel.dev\n\n7. Google's DeepCrossAttention achieves comparable model quality up to 3x faster（来源：Hacker News）\n   https://research.google/blog/supercharging-transformer-residual-connections/",
-    "script": "欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。\n第1条，来自Hacker News。Physics Breakthrough Simulator。\nArticle URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough Comments URL: https://news.ycombinator.com/item?id=50678273 Points: 72 # Comments: 12。\n第2条，来自Hacker News。Google will soon share Android developers' addresses publicly。\nArticle URL: https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/ Comments URL: https://news.ycombinator.com/item?id=50678026 Points: 40 # Comments: 13。\n第3条，来自Hacker News。Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run。\nArticle URL: https://github.com/RiccardoSottini/AffrescoUI Comments URL: https://news.ycombinator.com/item?id=50677861 Points: 39 # Comments: 37。\n第4条，来自Hacker News。Show HN: Luciole Mono – terminal font designed for legibility。\nTLDR : Atkinson Hyperlegible Mono alternative Luciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the 。\n第5条，来自Hacker News。GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims。\nArticle URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 130 # Comments: 40。\n第6条，来自Hacker News。Unkernel: Real Linux kernel, compiled to WebAssembly。\nArticle URL: https://unkernel.dev Comments URL: https://news.ycombinator.com/item?id=50674218 Points: 490 # Comments: 132。\n第7条，来自Hacker News。Google's DeepCrossAttention achieves comparable model quality up to 3x faster。\nArticle URL: https://research.google/blog/supercharging-transformer-residual-connections/ Comments URL: https://news.ycombinator.com/item?id=50672565 Points: 525 # Comments: 183。\n以上就是今天的内容，我们明天见。",
-    "file": "episode-20261129-pm.mp3",
-    "transcript": "episode-20261129-pm.txt",
-    "vtt": "episode-20261129-pm.vtt",
-    "bytes": 1130544,
-    "pub": "2026-11-28T17:07:52.055867+00:00"
   }
 ]
