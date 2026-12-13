@@ -13,40 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 12 Dec 2026 22:41:20 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:28:04 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晨报 · 科技研发早报</title>
-      <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
-
-1. Context Scaling: A New Frontier of AI Scaling（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.33160
-
-2. Constraint-Aware Test-Time Scoring for LLM and VLM Candidate Selection（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.33161
-
-3. AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.33165
-
-4. General-Purpose Decision Models for AI Configuration Tuning（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.33190
-
-5. What, Who, and When: Structured Harm Assessment for Mental Health Safety via Short Reasoning（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.33263
-
-6. Certify What You Plant: Shortcut-Free Proof Depth in Logical Reasoning Data（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.33303
-
-7. The Platonic Representation Hypothesis in Jacobian-Space: Language and Vision Models Agree Approximately Up to a Rotation（来源：arXiv cs.AI）
-   https://arxiv.org/abs/2611.33304</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261128-am.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261128-am.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261128-am.mp3" length="946800" type="audio/mpeg"/>
-      <pubDate>Fri, 27 Nov 2026 22:40:50 +0000</pubDate>
-    </item>
     <item>
       <title>晚报 · 科技研发早报</title>
       <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
@@ -1037,6 +1008,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261213-am.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261213-am.mp3" length="1248336" type="audio/mpeg"/>
       <pubDate>Sat, 12 Dec 2026 22:41:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>晚报 · 汽车与机器人工程师早报：聚焦物理AI数据瓶颈、碳化硅垂直整合与自动驾驶演进</title>
+      <description>大家好，欢迎收听今天的科技早报与技术分析。我是你们的主播。今天我们聚焦AI前沿、汽车智能化和机器人这三个方向，精选了七条重磅资讯，结合我们电动助力转向和电机控制的工程背景，来看看这些前沿动态将如何影响我们的日常研发。让我们马上开始。
+
+1. The hidden data problem holding back physical AI（来源：The Robot Report）
+   应用分析：在EPS控制算法的标定和异常检测中，我们同样面临海量台架和实车数据的采集与清洗难题。我们需要借鉴物理AI的数据基础设施思路，建设高效的数据流管道，把Simulink联合仿真和实车标定数据结构化，提升AI模型在转矩脉动抑制和故障诊断中的落地效率。
+   https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/
+
+2. Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip（来源：EE Times）
+   应用分析：随着更高转矩密度的P-EPS和R-EPS系统演进，对控制器逆变器端的功率器件提出了更高要求。我们在进行功率级硬件选型和热设计时，应密切关注碳化硅产业链从晶体到芯片的垂直整合动态，以评估未来高压架构下减小控制器体积、提升开关频率、降低损耗的可行性。
+   https://www.eetimes.com/wolfspeed-ceo-robert-feurle-on-the-power-of-vertical-integration-from-crystal-to-chip/
+
+3. Zoox co-founder’s newest project is a shape-shifting delivery robot（来源：TechCrunch）
+   应用分析：这类新型机器人的底盘执行器对高集成度、高安全冗余和低成本有着严苛要求。对于从事线控转向架构设计的工程师来说，可以关注其在底盘域控和轮毂/关节一体化执行器上的创新，为我们未来转向系统的冗余备份和机械解耦设计提供横向对标案例。
+   https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting delivery-robot/
+
+4. Can Rivian’s adventurous spirit survive the robotaxi era?（来源：TechCrunch）
+   应用分析：Robotaxi对底盘的耐久性、全冗余线控转向（Steer-by-Wire）以及系统功能安全（ISO 26262 ASIL D）提出了终极考验。我们在开发高等级自动驾驶配套的转向系统时，必须从一开始就将整车厂的架构演进考量进去，确保软硬件架构具备向全冗余无机械连接方向平滑升级的能力。
+   https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/
+
+5. Macronix NVM: Overcoming Next-Gen Storage Hurdles in AI, Automotive, and Healthcare（来源：EE Times）
+   应用分析：在EPS控制器的MCU外挂闪存或片上存储设计中，随着功能安全等级的提高和控制算法复杂化（如在线参数辨识及AI模型的嵌入），对存储的擦写寿命、读取速度和抗干扰能力要求越来越高。此类车规级存储方案值得我们在硬件BOM优化和功能安全冗余设计时进行评估。
+   https://www.eetimes.com/macronix-nvm-overcoming-next-gen-storage-hurdles-in-ai-automotive-and-healthcare/
+
+6. Lynk &amp; Co launches flagship 900L 7-seat plug-in hybrid SUV in China starting at $43,200（来源：CnEVPost）
+   应用分析：大七座旗舰SUV对转向系统的手感调校、低速轻便性与高速沉稳性有着更高的NVH和助力特性要求。我们在进行助力曲线标定和回正、阻尼补偿调校时，需要紧贴这类主流车型的用户体验痛点，通过Simulink模型化设计和台架测试快速迭代手感方案。
+   https://cnevpost.com/2026/12/12/lynk-co-launches-900l-hybrid-suv/
+
+7. Nio Firefly launches Glow Rod collector's edition limited to 3 units, sells out instantly（来源：CnEVPost）
+   应用分析：对于空间紧凑的小型车，C-EPS或DP-EPS的电机及控制器布置空间极其有限。这促使我们在进行永磁同步电机选型时，必须高度关注转矩密度与体积的平衡，通过优化FOC控制算法在有限硬件成本下实现更优秀的NVH表现。
+   https://cnevpost.com/2026/12/12/nio-firefly-launches-glow-rod-edition-sells-out-instantly/</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261213-pm.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261213-pm.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261213-pm.mp3" length="1094544" type="audio/mpeg"/>
+      <pubDate>Sun, 13 Dec 2026 00:28:04 +0000</pubDate>
     </item>
   </channel>
 </rss>

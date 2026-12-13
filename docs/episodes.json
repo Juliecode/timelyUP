@@ -1,5 +1,18 @@
 [
   {
+    "id": "2026-12-13-pm",
+    "date": "2026-12-13",
+    "slot": "pm",
+    "title": "晚报 · 汽车与机器人工程师早报：聚焦物理AI数据瓶颈、碳化硅垂直整合与自动驾驶演进",
+    "notes": "大家好，欢迎收听今天的科技早报与技术分析。我是你们的主播。今天我们聚焦AI前沿、汽车智能化和机器人这三个方向，精选了七条重磅资讯，结合我们电动助力转向和电机控制的工程背景，来看看这些前沿动态将如何影响我们的日常研发。让我们马上开始。\n\n1. The hidden data problem holding back physical AI（来源：The Robot Report）\n   应用分析：在EPS控制算法的标定和异常检测中，我们同样面临海量台架和实车数据的采集与清洗难题。我们需要借鉴物理AI的数据基础设施思路，建设高效的数据流管道，把Simulink联合仿真和实车标定数据结构化，提升AI模型在转矩脉动抑制和故障诊断中的落地效率。\n   https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/\n\n2. Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip（来源：EE Times）\n   应用分析：随着更高转矩密度的P-EPS和R-EPS系统演进，对控制器逆变器端的功率器件提出了更高要求。我们在进行功率级硬件选型和热设计时，应密切关注碳化硅产业链从晶体到芯片的垂直整合动态，以评估未来高压架构下减小控制器体积、提升开关频率、降低损耗的可行性。\n   https://www.eetimes.com/wolfspeed-ceo-robert-feurle-on-the-power-of-vertical-integration-from-crystal-to-chip/\n\n3. Zoox co-founder’s newest project is a shape-shifting delivery robot（来源：TechCrunch）\n   应用分析：这类新型机器人的底盘执行器对高集成度、高安全冗余和低成本有着严苛要求。对于从事线控转向架构设计的工程师来说，可以关注其在底盘域控和轮毂/关节一体化执行器上的创新，为我们未来转向系统的冗余备份和机械解耦设计提供横向对标案例。\n   https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting delivery-robot/\n\n4. Can Rivian’s adventurous spirit survive the robotaxi era?（来源：TechCrunch）\n   应用分析：Robotaxi对底盘的耐久性、全冗余线控转向（Steer-by-Wire）以及系统功能安全（ISO 26262 ASIL D）提出了终极考验。我们在开发高等级自动驾驶配套的转向系统时，必须从一开始就将整车厂的架构演进考量进去，确保软硬件架构具备向全冗余无机械连接方向平滑升级的能力。\n   https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/\n\n5. Macronix NVM: Overcoming Next-Gen Storage Hurdles in AI, Automotive, and Healthcare（来源：EE Times）\n   应用分析：在EPS控制器的MCU外挂闪存或片上存储设计中，随着功能安全等级的提高和控制算法复杂化（如在线参数辨识及AI模型的嵌入），对存储的擦写寿命、读取速度和抗干扰能力要求越来越高。此类车规级存储方案值得我们在硬件BOM优化和功能安全冗余设计时进行评估。\n   https://www.eetimes.com/macronix-nvm-overcoming-next-gen-storage-hurdles-in-ai-automotive-and-healthcare/\n\n6. Lynk & Co launches flagship 900L 7-seat plug-in hybrid SUV in China starting at $43,200（来源：CnEVPost）\n   应用分析：大七座旗舰SUV对转向系统的手感调校、低速轻便性与高速沉稳性有着更高的NVH和助力特性要求。我们在进行助力曲线标定和回正、阻尼补偿调校时，需要紧贴这类主流车型的用户体验痛点，通过Simulink模型化设计和台架测试快速迭代手感方案。\n   https://cnevpost.com/2026/12/12/lynk-co-launches-900l-hybrid-suv/\n\n7. Nio Firefly launches Glow Rod collector's edition limited to 3 units, sells out instantly（来源：CnEVPost）\n   应用分析：对于空间紧凑的小型车，C-EPS或DP-EPS的电机及控制器布置空间极其有限。这促使我们在进行永磁同步电机选型时，必须高度关注转矩密度与体积的平衡，通过优化FOC控制算法在有限硬件成本下实现更优秀的NVH表现。\n   https://cnevpost.com/2026/12/12/nio-firefly-launches-glow-rod-edition-sells-out-instantly/",
+    "script": "各位工程师朋友大家好，欢迎收听今天的科技早报。我是你们的技术分析师。今天我们重点来看一看物理人工智能、汽车智能化以及机器人执行器领域的最新进展，并结合我们日常在电动助力转向和电机控制开发中的痛点，聊聊这些新技术到底能不能用、怎么用。首先我们关注的是机器人报告上的一篇关于物理人工智能的文章，标题是物理人工智能背后的隐藏数据问题。文章指出，机器人行业正面临海量数据的基础设施瓶颈。回到我们的工作背景，我们在做EPS控制算法的标定、转矩脉动抑制以及故障诊断时，同样面临大量台架和实车数据的采集与清洗难题。我们完全可以借鉴物理人工智能的数据基础设施思路，把Simulink联合仿真和实车标定数据结构化，提升AI模型在控制系统中的落地效率。接着我们来看EE Times报道的碳化硅动态，Wolfspeed首席执行官探讨了从晶体到芯片的垂直整合。这对于我们设计高端EPS控制器的功率级硬件具有重要参考意义。随着更高转矩密度的转向系统演进，我们在进行功率级器件选型和热设计时，需要关注碳化硅垂直整合带来的供应链与成本变化，评估其在提升开关频率和降低损耗上的潜力。在自动驾驶和机器人底盘方面，TechCrunch报道了Zoox联合创始人的新项目，一家专注于开发可变形配送机器人的公司。这类新型底盘执行器对高集成度和高安全冗余有着严苛要求，这可以作为我们未来研发线控转向系统以及底盘域控架构时的优秀对标案例。同时，TechCrunch也报道了Rivian在Robotaxi时代的战略转型。高级别自动驾驶对全冗余线控转向和功能安全提出了终极考验，我们在开发配套转向系统时，必须确保软硬件架构具备向无机械连接方向平滑升级的能力。在硬件和存储方面，EE Times报道了旺宏电子针对人工智能、汽车和医疗的下一代非易失性存储技术。在EPS控制器的MCU外挂闪存设计中，随着功能安全等级的提高和控制算法复杂化，对存储的擦写寿命和抗干扰能力要求越来越高，这类车规级存储方案值得我们在硬件优化时进行评估。最后我们看两则汽车市场的新动态。CnEVPost报道了领克汽车发布旗舰七座插电混动SUV九百L，以及蔚来Firefly限量版车型的热销。这些新车对转向系统的手感调校、NVH性能以及电机的转矩密度提出了极高要求。我们在进行助力曲线标定和永磁同步电机选型时，必须紧贴这些主流车型的实际需求，通过模型化设计和台架测试不断优化控制策略。好，以上就是今天早报的全部内容。感谢大家的收听，我们明天见。",
+    "file": "episode-20261213-pm.mp3",
+    "transcript": "episode-20261213-pm.txt",
+    "vtt": "episode-20261213-pm.vtt",
+    "bytes": 1094544,
+    "pub": "2026-12-13T00:28:04.339125+00:00"
+  },
+  {
     "id": "2026-12-13-am",
     "date": "2026-12-13",
     "slot": "am",
@@ -375,18 +388,5 @@
     "vtt": "episode-20261129-pm.vtt",
     "bytes": 1130544,
     "pub": "2026-11-28T17:07:52.055867+00:00"
-  },
-  {
-    "id": "2026-11-28-am",
-    "date": "2026-11-28",
-    "slot": "am",
-    "title": "晨报 · 科技研发早报",
-    "notes": "欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。\n\n1. Context Scaling: A New Frontier of AI Scaling（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.33160\n\n2. Constraint-Aware Test-Time Scoring for LLM and VLM Candidate Selection（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.33161\n\n3. AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.33165\n\n4. General-Purpose Decision Models for AI Configuration Tuning（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.33190\n\n5. What, Who, and When: Structured Harm Assessment for Mental Health Safety via Short Reasoning（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.33263\n\n6. Certify What You Plant: Shortcut-Free Proof Depth in Logical Reasoning Data（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.33303\n\n7. The Platonic Representation Hypothesis in Jacobian-Space: Language and Vision Models Agree Approximately Up to a Rotation（来源：arXiv cs.AI）\n   https://arxiv.org/abs/2611.33304",
-    "script": "欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。\n第1条，来自arXiv cs.AI。Context Scaling: A New Frontier of AI Scaling。\narXiv:2611.33160v1 Announce Type: new Abstract: Many failures of deployed AI arise not from weak inference but from a mismatch between the state a task depends on and the context available when the sy。\n第2条，来自arXiv cs.AI。Constraint-Aware Test-Time Scoring for LLM and VLM Candidate Selection。\narXiv:2611.33161v1 Announce Type: new Abstract: When an LLM or VLM produces several candidate answers, picking the best one usually relies on the model's own confidence, a learned judge model, or a do。\n第3条，来自arXiv cs.AI。AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics。\narXiv:2611.33165v1 Announce Type: new Abstract: AI systems are increasingly capable of producing machine-checked Lean proofs of advanced mathematical results. Real mathematical formalization, however,。\n第4条，来自arXiv cs.AI。General-Purpose Decision Models for AI Configuration Tuning。\narXiv:2611.33190v1 Announce Type: new Abstract: AI configuration tuning searches for settings that improve the performance of AI systems under a limited budget. Existing tuners use different sampling 。\n第5条，来自arXiv cs.AI。What, Who, and When: Structured Harm Assessment for Mental Health Safety via Short Reasoning。\narXiv:2611.33263v1 Announce Type: new Abstract: The growing use of large language models (LLMs) for mental health support raises important safety concerns. Existing guard models primarily identify cat。\n第6条，来自arXiv cs.AI。Certify What You Plant: Shortcut-Free Proof Depth in Logical Reasoning Data。\narXiv:2611.33303v1 Announce Type: new Abstract: Procedurally generated logic problems are used to both evaluate and train reasoning in language models. Their difficulty is usually set by planting a pr。\n第7条，来自arXiv cs.AI。The Platonic Representation Hypothesis in Jacobian-Space: Language and Vision Models Agree Approximately Up to a Rotation。\narXiv:2611.33304v1 Announce Type: new Abstract: The Platonic Representation Hypothesis (PRH) posits that AI models converge toward a shared representation of the world, even when trained on different 。\n以上就是今天的内容，我们明天见。",
-    "file": "episode-20261128-am.mp3",
-    "transcript": "episode-20261128-am.txt",
-    "vtt": "episode-20261128-am.vtt",
-    "bytes": 946800,
-    "pub": "2026-11-27T22:40:50.422142+00:00"
   }
 ]
