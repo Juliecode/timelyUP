@@ -13,40 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 13 Dec 2026 22:42:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:03:17 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晨报 · 科技研发早报</title>
-      <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
-
-1. Show HN: Venndetta, daily Venn diagram puzzles about real-world data（来源：Hacker News）
-   https://trost.co/venndetta/
-
-2. Show HN: I made a tiny live replica of SFO（来源：Hacker News）
-   https://tinysfo.com/
-
-3. Gmail "Send as" ends January 2027（来源：Hacker News）
-   https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing
-
-4. M 5.0 earthquake - 5 km SW of Manhattan Beach, CA（来源：Hacker News）
-   https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive
-
-5. Physics Breakthrough Simulator（来源：Hacker News）
-   https://pages.ethanmdavidson.com/ai-physics-breakthrough
-
-6. Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run（来源：Hacker News）
-   https://github.com/RiccardoSottini/AffrescoUI
-
-7. Show HN: Luciole Mono – terminal font designed for legibility（来源：Hacker News）
-   https://scriptor-pro.github.io/luciole-mono/</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261129-am.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261129-am.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261129-am.mp3" length="1049904" type="audio/mpeg"/>
-      <pubDate>Sat, 28 Nov 2026 22:41:30 +0000</pubDate>
-    </item>
     <item>
       <title>晚报 · 科技研发早报</title>
       <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
@@ -1051,6 +1022,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261214-am.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261214-am.mp3" length="1178496" type="audio/mpeg"/>
       <pubDate>Sun, 13 Dec 2026 22:42:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>晚报 · 科技早报：Rivian 自动驾驶进展与 AI 安全前沿观察</title>
+      <description>工程师朋友们早安，欢迎收听今天的科技早报。今天我们重点关注汽车智能化与人工智能领域的最新进展，包括 Rivian 在自动驾驶与 Robotaxi 上的布局，以及 Anthropic 关于 AI 安全的用户诉求等核心资讯。接下来让我们进入详细内容。
+
+1. TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off（来源：TechCrunch）
+   应用分析：对于 EPS 和线控转向研发，Rivian 的智驾落地验证了高阶自动驾驶对转向系统低延迟、高可靠执行冗余的刚性需求。我们在推进系统架构设计和功能安全冗余方案时，应密切关注头部车企在软硬件解耦和底盘域控集成上的落地节奏。
+   https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/
+
+2. Can Rivian’s adventurous spirit survive the robotaxi era?（来源：TechCrunch）
+   应用分析：Robotaxi 架构（如其涉及的自动驾驶车型 D2）对底盘转向执行机构的连续工作寿命和故障降级能力要求极高。这提醒我们在进行 PMSM 电机控制策略、转矩脉动抑制以及热管理设计时，必须将高强度、长周期的商用场景作为边界条件纳入考量。
+   https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/
+
+3. Claude users’ biggest request is AI safety（来源：TechCrunch）
+   应用分析：虽然这是一条软件与 AI 安全的资讯，但 AI 技术未来若向底盘控制、自动标定或预测性维护渗透，功能安全与可靠性验证将是决定其能否上车的第一红线。我们在探索用数据驱动或 AI 方法优化控制策略时，必须建立严格的安全边界与故障诊断降级机制。
+   https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/
+
+4. Researchers found that video games like Tetris can hinder AI cyberattacks（来源：TechCrunch）
+   应用分析：纯理论或有趣的安全实验，对底盘控制和嵌入式系统无直接应用价值，暂不投入精力。
+   https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/
+
+5. Researchers derailed AI cyberattacks with video games（来源：TechCrunch）
+   应用分析：属于网络安全与 AI 智能体层面的研究，与底层电机控制、FOC、EPS 硬件及嵌入式软件开发无直接关联，跳过不看。
+   https://techcrunch.com/2026/12/12/researchers-derailed-ai-cyberattacks-with-video-games
+
+6. Boox’s Picco takes the tiny e-reader crown（来源：TechCrunch）
+   应用分析：与汽车底层控制、电机及嵌入式研发无关，无需关注。
+   https://techcrunch.com/2026/12/13/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on
+
+7. Why I’m returning the hottest cameras of the year（来源：TechCrunch）
+   应用分析：属于消费电子和日常科技生活范畴，对我们的专业研发工作没有参考价值。
+   https://techcrunch.com/2026/12/13/techcrunch-middle-tech-crunch-middle-tech-crunch-middle-tech-crunch-middle/</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261214-pm.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261214-pm.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261214-pm.mp3" length="744336" type="audio/mpeg"/>
+      <pubDate>Mon, 14 Dec 2026 00:03:17 +0000</pubDate>
     </item>
   </channel>
 </rss>
