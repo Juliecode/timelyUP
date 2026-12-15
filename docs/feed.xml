@@ -13,40 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 14 Dec 2026 22:41:12 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:34:49 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晨报 · 科技研发早报</title>
-      <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
-
-1. The End of Robot Learning and the Last Research Agenda（来源：Hacker News）
-   https://vedder.io/misc/end_of_robot_learning.html
-
-2. Why I can't sell you a €1 email inbox（来源：Hacker News）
-   https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/
-
-3. Four federal cases trace $974M in Nvidia chips and servers to China（来源：Hacker News）
-   https://ailately.com/articles/chip-smuggling-route-to-china
-
-4. If you want failover to work well, use it often（来源：Hacker News）
-   https://bencane.com/posts/2026-11-25-failover-often/
-
-5. Salesforce: Turning a Freescale Dev Board into a Macintosh（来源：Hacker News）
-   https://bbenchoff.com/pages/Salesforce.html
-
-6. So you want to build a mainstream formally verifiable language（来源：Hacker News）
-   https://danilafe.com/blog/verifiable_language/
-
-7. Get a Cable Modem Go to Jail (1999)（来源：Hacker News）
-   http://telecom.csail.mit.edu/judy-sammel.html</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261130-am.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261130-am.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261130-am.mp3" length="1175760" type="audio/mpeg"/>
-      <pubDate>Sun, 29 Nov 2026 22:41:16 +0000</pubDate>
-    </item>
     <item>
       <title>晚报 · 科技研发早报</title>
       <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
@@ -1065,6 +1036,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261215-am.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261215-am.mp3" length="1632096" type="audio/mpeg"/>
       <pubDate>Mon, 14 Dec 2026 22:41:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>晚报 · 研发工程师科技早报：聚焦电机控制、汽车智能化与前沿AI</title>
+      <description>各位研发工程师朋友们大家早上好，今天是二零二六年十二月十五日星期一。欢迎收听今天的科技早报，我是你们的技术分析师。今天我们为您精选了七条覆盖AI前沿、汽车智能化和机器人及电机控制领域的重磅资讯。让我们马上进入今天的技术早报。
+
+1. Motor Control, from Humanoids to Automotive（来源：Power Electronics News）
+   应用分析：在实际的EPS产品研发和线控转向架构演进中，人形机器人的高转矩密度伺服电机与控制算法可以为我们提供极具价值的参考。建议在做PMSM永磁同步电机的转矩脉动抑制和无传感器控制策略时，可以借鉴机器人关节在极端动态响应下的模型预测控制或非线性补偿思路，看能否通过软件算法优化来降低硬件成本并提升手感还原度。
+   https://www.powerelectronicsnews.com/motor-control-from-humanoids-to-automotive/
+
+2. CES 2027: EMASS Shows Always-On Edge AI for Battery-Powered Devices（来源：EE Times）
+   应用分析：虽然这是一则面向展会的报道，但它提到的边缘端AI预测性维护极其符合您用AI方法改进控制、故障诊断与预测性维护的方向。在EPS系统或者汽车电子中，我们可以评估是否能在现有的MCU上利用轻量化边缘AI来实时监测电机的轴承磨损、温漂或转子异常，从而在功能安全ISO 26262框架下实现更早的故障诊断与降级策略。
+   https://www.eetimes.com/ces-2027-emass-shows-always-on-edge-ai-for-battery-powered-devices/
+
+3. Volkswagen to Design In-house Chips to Bolster AI, SDV Platforms（来源：EE Times）
+   应用分析：对于做底层控制的工程师而言，车企自研芯片意味着未来我们要针对特定的专用加速指令集或定制化MCU内核来优化控制算法。在进行嵌入式C代码生成和基于MATLAB/Simulink的模型化设计时，需要提前关注这些自研平台对功能安全认证和算力资源的支持，为下一代线控转向控制器做好软硬件架构储备。
+   https://www.eetimes.com/volkswagen-to-design-in-house-chips-to-bolster-ai-sdv-platforms/
+
+4. Dongfeng starts bringing quantum-resistant security to its mass-produced cars（来源：CnEVPost）
+   应用分析：虽然这项技术主要处于网关和通信层，但随着线控转向逐步走向完全去机械连接，控制指令的通讯安全与网络安全等级将和ISO 26262功能安全深度绑定。在进行EPS系统架构设计时，通信链路的加解密耗时和算力开销将直接影响控制回路的实时性，需在MCU选型时评估其处理能力。
+   https://cnevpost.com/2026/12/15/dongfeng-bringing-quantum-resistant-security-mass-produced-cars/
+
+5. Vishay Extends Automotive MLCC Voltage Ratings to 3 kV（来源：Power Electronics News）
+   应用分析：如果您在设计工作电压更高、功率密度更大的新型EPS功率级或使用SiC/GaN器件的电机驱动电路时，这类高耐压、符合AEC-Q200的车规级MLCC是解决逆变器母线侧滤波和EMI抑制的关键硬件。值得在原理图设计和硬件选型阶段进行评估，确保满足高压下的爬电距离和可靠性要求。
+   https://www.powerelectronicsnews.com/vishay-extends-automotive-mlcc-voltage-ratings-to-3-kv/
+
+6. ETA Green Power partners with siliXcon on heavy rare earth-free electric drives（来源：Charged EVs）
+   应用分析：摆脱重稀土可能对PMSM永磁同步电机的磁密和高温退磁特性带来挑战，这反过来对电机的控制策略提出了更高要求。如果您所在的团队未来需要评估无重稀土或低稀土电机方案，必须在FOC算法、弱磁控制以及基于模型的参数辨识上做更多技术储备，以补偿由于材料改变带来的转矩波动和非线性问题。
+   https://chargedevs.com/newswire/eta-green-power-partners-with-silixcon-on-heavy-rare-earth-free-electric-drives/
+
+7. Kodiak AI makes the leap to commercial driverless trucking on public highways（来源：TechCrunch）
+   应用分析：对于致力于线控转向和冗余底盘架构的工程师来说，商用车的全无人驾驶落地对转向系统的安全性、失效安全和失效运行提出了极为苛刻的考验。我们需要重点关注其底盘冗余架构、双路电源以及转向执行器在极端工况下的故障诊断与降级表现，这些都可以作为我们自身在开发高级别自动驾驶底盘时的重要工程标杆。
+   https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261215-pm.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261215-pm.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261215-pm.mp3" length="1857024" type="audio/mpeg"/>
+      <pubDate>Tue, 15 Dec 2026 05:34:49 +0000</pubDate>
     </item>
   </channel>
 </rss>
