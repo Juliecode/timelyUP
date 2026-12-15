@@ -13,40 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 15 Dec 2026 05:34:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:04:32 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晚报 · 科技研发早报</title>
-      <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
-
-1. Behringer shuts down its German development center after 37 Years（来源：Hacker News）
-   https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html
-
-2. CrowdGPT – A Collaboratively Trained AI（来源：Hacker News）
-   https://www.crowdgpt.net/
-
-3. Show HN: Device, a free open-source DAW for Mac, Windows and Linux（来源：Hacker News）
-   https://devicedaw.github.io/
-
-4. Philip Emanuel Weidmann, developer of Heretic, found dead（来源：Hacker News）
-   https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/
-
-5. A 5090 has more transistors than existed on the planet in 1972（来源：Hacker News）
-   https://piyh.github.io/transistor-history-vs-flagship-devices/
-
-6. No WiFi on British Airways today cause their SSL certificate expired 4 days ago（来源：Hacker News）
-   https://twitter.com/andrewjscott/status/2127358922671497266
-
-7. DoorDash reduced LLM search costs by 98% without losing accuracy（来源：Hacker News）
-   https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261201-pm.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261201-pm.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261201-pm.mp3" length="1309824" type="audio/mpeg"/>
-      <pubDate>Mon, 30 Nov 2026 21:38:10 +0000</pubDate>
-    </item>
     <item>
       <title>晨报 · 科技研发早报</title>
       <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
@@ -1072,6 +1043,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261215-pm.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261215-pm.mp3" length="1857024" type="audio/mpeg"/>
       <pubDate>Tue, 15 Dec 2026 05:34:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>晨报 · 研发工程师科技早报：聚焦汽车智能化、机器人关节与AI底层控制技术突破</title>
+      <description>各位工程师朋友，大家早上好！今天是星期二。欢迎收听今天的科技早报，我是你们的技术分析师。今天我们重点关注AI前沿、汽车智能化以及机器人这三个方向的硬核技术进展。废话不多说，我们直接进入今天的硬核速递。
+
+1. TARSBOT and Aptiv Team Up for Factory Floor Embodied AI（来源：IEEE Spectrum）
+   应用分析：能不能用：完全可以作为技术对标和参考。怎么用：我们在做EPS电机控制、转矩脉动抑制以及FOC矢量控制时，可以借鉴其在物理世界（如负载突变、摩擦力矩扰动）下的建模与动态补偿思路。值不值得投入：非常值得关注其底层的电机伺服架构和多轴协同控制方案，这对于未来人形机器人关节执行器和汽车线控转向（Steer-by-Wire）的技术迁移有极高的参考价值。
+   https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots
+
+2. Seres Launches AIROB Brand to Enter Consumer Robotics Market（来源：CnEVPost）
+   应用分析：能不能用：可以直接关注整车厂在机器人关节执行器上的自研或供应链布局。怎么用：车企做机器人通常会复用车载MCU、功率器件、甚至底盘电机的电控技术。我们可以研究其机器人在高动态抓取和力控底盘上的协同逻辑，评估其高功率密度PMSM电机的设计方案。值不值得投入：值得密切关注其对电机控制人才和软硬件架构的需求，这直接关联到汽车底盘和机器人关节的技术融合趋势。
+   https://cnevpost.com/2026/12/15/seres-airob-robotics-brand/
+
+3. Huawei-backed Aito Launches New M7 SUV with Upgraded 800V Platform（来源：CnEVPost）
+   应用分析：能不能用：必须结合800V电气架构来重新评估EPS控制器的硬件设计。怎么用：在进行控制器软硬件设计时，需确保DC/DC降压隔离、电流采样及MOSFET/IGBT功率级满足800V系统下的ISO 26262功能安全与EMC抗扰度要求。值不值得投入：非常值得。全面适配800V高压平台是当前底盘电子硬件迭代的硬性指标，直接影响高压车载电源的抗干扰与故障降级策略。
+   https://cnevpost.com/2026/12/15/aito-launches-new-m7/
+
+4. Nio ES9 Cleared for L3 Autonomous Driving Tests at China's Maximum Highway Speed Limit（来源：CnEVPost）
+   应用分析：能不能用：可以通过L3级测试场景反推EPS的安全设计规范。怎么用：在开发无传感器控制（Sensorless）或双冗余电机控制策略时，必须将高速L3自动驾驶下的突发扰动、路感还原（Road Feel）及转矩脉动抑制做到极致。值不值得投入：高度值得投入。L3放开意味着线控转向（Steer-by-Wire）和高端R-EPS的需求会进入快车道，直接决定了我们在助力策略和手感调校上的技术上限。
+   https://cnevpost.com/2026/12/15/nio-es9-cleared-l3-tests-maximum-highway-speed-limit/
+
+5. Dongfeng Starts Bringing Quantum-Resistant Security to Mass-Produced Cars（来源：CnEVPost）
+   应用分析：能不能用：短期内不直接影响底层的FOC电机控制算法，但对整车网络安全架构有长远影响。怎么用：在设计MCU通信协议栈和Bootloader时，需要关注上层软件架构中加密算法对实时性（Latency）和中断开销的影响，避免安全加密导致控制回路周期变长。值不值得投入：作为系统架构师，需要提前了解抗量子加密对车载嵌入式MCU算力和存储空间带来的额外负担。
+   https://cnevpost.com/2026/12/15/dongfeng-bringing-quantum-resistant-security-mass-produced-cars/
+
+6. Vishay Extends Automotive MLCC Voltage Ratings to 3 kV（来源：CnEVPost）
+   应用分析：能不能用：可以直接用于EPS控制器电源输入级或逆变桥周边的滤波与去耦设计。怎么用：在硬件原理图设计和PCBLayout阶段，利用这些3kV高压MLCC来优化功率级电磁兼容（EMC）和瞬态电压抑制，确保电流采样和功率MOSFET驱动电路在恶劣噪声环境下的稳定性。值不值得投入：硬件工程师和器件选型人员值得重点关注，这直接关系到控制器在车载高压强电环境下的可靠性与安规裕度。
+   https://powerelectronicsnews.com/vishay-extends-automotive-mlcc-voltage-ratings-to-3-kv/
+
+7. Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization（来源：arXiv cs.AI）
+   应用分析：能不能用：在底盘控制核心代码（如FOC状态机、PWM生成）中，绝对不能盲目信任AI生成的底层汇编或优化代码。怎么用：如果使用AI辅助编写或优化嵌入式C代码，必须建立严格的MIL/SIL联合仿真验证与硬件在环（HIL）测试防线，不能仅依赖静态形式化检查工具。值不值得投入：值得高度警惕。底盘控制涉及功能安全（ISO 26262 ASIL D），任何静默编译错误都可能引发灾难性后果，严禁在核心算法上跳过传统的白盒测试与严苛的台架验证。
+   https://arxiv.org/abs/2612.19294</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261216-am.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261216-am.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261216-am.mp3" length="1396368" type="audio/mpeg"/>
+      <pubDate>Tue, 15 Dec 2026 16:04:32 +0000</pubDate>
     </item>
   </channel>
 </rss>
