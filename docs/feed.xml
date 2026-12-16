@@ -13,47 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 16 Dec 2026 19:05:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:41:15 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晚报 · 智驾与执行器前沿速递：从人形机器人关节进展到车规级功率半导体创新</title>
-      <description>各位研发工程师朋友，大家好，欢迎收听今天的科技早报与技术分析。我是你们的主播。今天我们从全球最新资讯中，精选了 7 条覆盖 AI 前沿、汽车智能化和机器人的重磅技术动态。特别是人形机器人的关节执行器、稀土永磁替代方案以及车载功率器件的最新进展，对我们从事转向系统和电机控制的工程师来说非常有启发。接下来，我们直接进入今天的详细内容。
-
-1. Niron Magnetics to build $1.8 billion rare-earth-free magnet plant in Alabama（来源：Charged EVs）
-   应用分析：目前现阶段在量产EPS和机器人关节上，铁氮化物等无稀土永磁体在转矩密度、高温退磁特性和综合成本上仍需验证，短期内无法直接替换现有的高性能NdFeB（钕铁硼）电机。但在前瞻研发阶段，建议密切关注其材料特性的磁性能数据，评估其在低成本C-EPS或非关键辅助电机上的可行性。
-   https://chargedevs.com/newswire/niron-magnetics-to-build-1-8-billion-rare-earth-free-magnet-plant-in-alabama/
-
-2. Nidec Mobility selects onsemi SiC JFETs for hybrid-vehicle DC-DC converters（来源：Charged EVs）
-   应用分析：如果你的团队正在研发面向800V高压平台或线控转向的冗余域控/集中式电源架构，SiC JFET的常开特性与高效开关表现值得纳入高压DC-DC或逆变器功率级设计的技术预研中，有助于进一步提升功率密度。
-   https://chargedevs.com/newswire/nidec-mobility-selects-onsemi-sic-jfets-for-hybrid-vehicle-dc-dc-converters/
-
-3. Xpeng exec says China's legged robot export controls won't affect Iron, H2 2027 global deliveries intact（来源：CnEVPost）
-   应用分析：可以持续关注小鹏Iron在关节电机、减速机集成以及一体化控制器上的工程实现。人形机器人的高集成度关节设计思路，对于我们把EPS电机、减速机构和控制器进一步紧凑化集成的软硬件架构设计，有很好的技术溢出和参考价值。
-   https://cnevpost.com/2026/12/02/xpeng-china-legged-robot-export-controls-wont-affect-iron/
-
-4. Proception takes hands-first approach with Pro-1 robot（来源：The Robot Report）
-   应用分析：腱绳驱动带来的柔性传动和非线性摩擦补偿，非常考验状态观测器与前馈控制的设计。如果你在做EPS的路感还原、摩擦补偿或回正控制，可以借鉴其在处理多自由度柔性传动和力矩精确追踪时的控制算法思路。
-   https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/
-
-5. CATL, SAIC-GM-Wuling strike battery swap deal to build 1-million-vehicle ecosystem（来源：Charged EVs）
-   应用分析：作为底盘和EPS工程师，换电车型的整车质心变化、前轴载荷分布调整会对转向助力特性和回正手感产生实际影响。我们需要在前期标定阶段，针对换电车型不同的载荷状态，考虑建立自适应的助力曲线或动态阻尼补偿策略。
-   https://cnevpost.com/2026/02/catl-saic-gm-wuling-battery-swap-deal-1-million-vehicle-ecosystem/
-
-6. Embedded Embraces AI Agents For Development（来源：EE Times）
-   应用分析：在日常工作中，可以尝试引入AI工具辅助编写底层嵌入式C代码、编写单元测试用例，或者辅助处理MATLAB/Simulink模型的代码生成配置。但在涉及功能安全（ISO 26262）的关键控制代码（如FOC电流环和安全监控逻辑）时，必须坚持人工严格审查和HIL台架验证，不能盲目全盘依赖AI。
-   https://www.eetimes.com/embedded-embraces-ai-agents-for-development/
-
-7. Accelerating LLM Inference for Physical AI with Speculative Decoding（来源：EE Times）
-   应用分析：对于我们探索用AI/数据驱动方法（如神经网络观测器、基于强化学习的非线性控制优化）替代传统PID或模型预测控制时，边缘端算力和推理延迟是最大瓶颈。推测解码等边缘加速方案为未来在车载MCU或域控上部署端到端AI控制策略提供了可行的硬件和算法优化路径。
-   https://www.eetimes.com/physical-ai-speculative-decoding</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261202-pm.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261202-pm.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261202-pm.mp3" length="1760976" type="audio/mpeg"/>
-      <pubDate>Wed, 02 Dec 2026 06:03:46 +0000</pubDate>
-    </item>
     <item>
       <title>晨报 · 科技早报：聚焦人形机器人关节执行器、汽车智能网联与电机控制前沿</title>
       <description>工程师朋友们早上好，今天是二零二六年十二月三号。欢迎收听今天的科技早报，我是你们的技术分析师。今天我们重点关注人形机器人灵巧手与执行器、汽车电动化与智能化，以及嵌入式和电机控制领域的最新动态。下面我们直接进入正题。
@@ -1093,6 +1057,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261217-pm.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261217-pm.mp3" length="1304208" type="audio/mpeg"/>
       <pubDate>Wed, 16 Dec 2026 19:05:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>晨报 · 智驾与执行器前沿速递：从ABB机器人驱动接口到车载驱动与高压栅极驱动解析</title>
+      <description>工程师朋友们大家好，欢迎收听今天的技术早报。我是你们的技术分析师。今天我们从全球最新资讯中，精选了最具工程价值的七条内容，涵盖人工智能、汽车智能化以及机器人与电机控制交叉领域。接下来，让我们直奔主题。
+
+1. ABB wants AI developers to put its robots to work（来源：The Robot Report）
+   应用分析：能不能用：完全可以用作方法论参考。怎么用：我们可以借鉴其将底层伺服与上层AI算法解耦的思路，在EPS台架测试或Simulink模型化设计中，建立标准的数据采集和控制接口，方便后续引入强化学习或神经网络观测器来优化转矩脉动抑制和手感调校。值不值得投入：很值得花时间研究其软件架构和数据流向，以提升我们的算法验证效率。
+   https://www.therobotreport.com/abb-want-ai-developers-to-put-its-robots-to-work/
+
+2. Lucid details Atlas drive unit and Midsize architecture for its next family of EVs（来源：Charged EVs）
+   应用分析：能不能用：可以作为整车电驱动及高级转向系统架构集成的对标参考。怎么用：分析其电驱动单元在效率、体积和热管理上的设计权衡，观察其如何平衡电机控制性能与成本，这对于我们优化P-EPS或DP-EPS的电机选型与功率级热设计很有启发。值不值得投入：值得作为行业标杆技术追踪。
+   https://chargedevs.com/newswire/lucid-details-atlas-drive-unit-and-midsize-architecture-for-its-next-family-of-evs/
+
+3. Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs（来源：Power Electronics News）
+   应用分析：能不能用：不能直接用于12伏或48伏的EPS控制器，但其高可靠性栅极驱动的设计理念完全可迁移。怎么用：在设计EPS的功率级MOSFET/IGBT驱动电路时，可以参考其隔离、故障诊断、退饱和保护以及ISO 26262功能安全设计思路。值不值得投入：值得硬件设计工程师深入研读其规格书。
+   https://www.powerelectronicsnews.com/power-integrations-launches-railway-grade-gate-driver-for-high-voltage-igbts/
+
+4. TDK launches four-line power EMC filters for EV charging and motor drives（来源：Charged EVs）
+   应用分析：能不能用：可以在控制器硬件设计和台架测试阶段参考其滤波拓扑。怎么用：在FOC控制中，PWM开关频率往往会带来严重的传导和辐射骚扰。我们可以参考该滤波器的设计原理，优化EPS控制器硬件的PCB布线、共模电感选型以及滤波器布局，解决NVH和EMC超标问题。值不值得投入：非常值得，EMC是EPS硬件落地的关键难点。
+   https://chargedevs.com/newswire/tdk-launches-four-line-power-emc-filters-for-ev-charging-and-motor-drives/
+
+5. Advanced Magnet Lab opens customer qualification of its sintered NdFeB magnets（来源：Charged EVs）
+   应用分析：能不能用：作为供应链和材料选型的前沿信息。怎么用：关注新型烧结钕铁硼磁体的矫顽力和温度系数，评估其在高温和极端工况下对永磁同步电机转矩输出稳定性的提升，从而在电机选型和弱磁控制策略中进行针对性补偿。值不值得投入：建议技术团队的电机专家保持常规关注。
+   https://chargedevs.com/newswire/advanced-magnet-lab-opens-customer-qualification-of-sintered-ndfeb-magnets/
+
+6. Deep Latent State Propagation for Autoregressive Transformers（来源：arXiv cs.LG）
+   应用分析：能不能用：属于前沿AI架构，不能直接部署在车载MCU上，但算法思想高度相关。怎么用：可以将其作为一种思维启发，探索能否将这种连续潜在状态传播的数学结构引入到非线性系统的状态观测器设计中，用数据驱动方法提升电机无传感器控制的精度。值不值得投入：适合对AI与控制交叉方向感兴趣的工程师进行学术探索。
+   https://arxiv.org/abs/2612.23076
+
+7. B-PAC: Training Ten Million Logic Gates Without Real Numbers（来源：arXiv cs.LG）
+   应用分析：能不能用：在资源极度受限的车规级MCU上实现超高速逻辑推理时具有极高潜力。怎么用：如果未来我们需要在低成本MCU上部署极简的故障诊断或控制逻辑，可以借鉴这种免乘法器的位操作思想，降低硬件算力开销。值不值得投入：作为长期的底层算法储备可以适当了解。
+   https://arxiv.org/abs/2612.23184</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261217-am.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261217-am.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261217-am.mp3" length="999936" type="audio/mpeg"/>
+      <pubDate>Wed, 16 Dec 2026 22:41:15 +0000</pubDate>
     </item>
   </channel>
 </rss>
