@@ -13,40 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 15 Dec 2026 16:04:32 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 03:53:35 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晨报 · 科技研发早报</title>
-      <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
-
-1. Behringer shuts down its German development center after 37 Years（来源：Hacker News）
-   https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html
-
-2. CrowdGPT – A Collaboratively Trained AI（来源：Hacker News）
-   https://www.crowdgpt.net/
-
-3. Show HN: Device, a free open-source DAW for Mac, Windows and Linux（来源：Hacker News）
-   https://devicedaw.github.io/
-
-4. Philip Emanuel Weidmann, developer of Heretic, found dead（来源：Hacker News）
-   https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/
-
-5. People must remain in control of the future（来源：Hacker News）
-   https://openai.com/index/people-must-remain-in-control-of-the-future/
-
-6. A 5090 has more transistors than existed on the planet in 1972（来源：Hacker News）
-   https://piyh.github.io/transistor-history-vs-flagship-devices/
-
-7. No WiFi on British Airways today: SSL certificate expired（来源：Hacker News）
-   https://twitter.com/andrewjscott/status/2127358922671497266</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261201-am.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261201-am.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261201-am.mp3" length="1272816" type="audio/mpeg"/>
-      <pubDate>Mon, 30 Nov 2026 22:41:13 +0000</pubDate>
-    </item>
     <item>
       <title>晨报 · 科技研发早报</title>
       <description>欢迎收听今天的科技研发早报。以下是今天精选的几条前沿进展。
@@ -1079,6 +1050,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261216-am.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261216-am.mp3" length="1396368" type="audio/mpeg"/>
       <pubDate>Tue, 15 Dec 2026 16:04:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>晚报 · 科技早报：聚焦具身智能与汽车电动化前沿，探讨工程落地新路径</title>
+      <description>各位工程师朋友们大家好，今天是二零二六年十二月十六日，欢迎收听今天的科技早报。今天我们重点关注AI前沿、汽车智能化与机器人三大方向的最新动态。人形机器人走进真实的汽车工厂，华为发布升级的八百伏平台，以及多款面向嵌入式与控制系统的AI架构与仿真新进展。接下来让我们逐一深入剖析，看看这些前沿技术对我们的底层研发究竟意味着什么。
+
+1. TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors（来源：IEEE Spectrum）
+   应用分析：能不能用：完全可以用作技术参考和场景对标。怎么用：人形机器人的关节伺服电机与汽车EPS的PMSM永磁同步电机在拓扑和控制上高度相似（如FOC矢量控制、转矩脉动抑制）。我们可以借鉴其高动态响应下的鲁棒控制策略，以及在复杂工况下的热管理经验。值不值得投入：非常值得投入，人形机器人的供应链和控制需求正在反哺汽车底盘执行器技术。
+   https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots
+
+2. Seres launches AIROB brand to enter consumer robotics market（来源：CnEVPost）
+   应用分析：能不能用：可以作为车企内部技术协同和跨界研发的业务参考。怎么用：车企的整车制造经验（如功能安全ISO 26262、车载嵌入式软硬件规范）可以直接赋能机器人关节控制器。我们可以在团队内部关注这种整车厂向机器人延伸的架构设计，评估是否能将车规级MCU和电机驱动方案复用到机器人关节上。值不值得投入：值得密切关注，这是车企开辟第二增长曲线的重要方向。
+   https://cnevpost.com/2026/12/15/seres-airob-robotics-brand/
+
+3. Huawei-backed Aito launches new M7 SUV with lower starting price, upgraded 800V platform（来源：CnEVPost）
+   应用分析：能不能用：直接对应我们当前的高压整车架构设计。怎么用：在八百伏高压平台下，转向控制器（EPS ECU）的逆变桥和电源管理模块需要面对更高的dv/dt冲击和电磁干扰（EMC）。我们需要在硬件原理图设计和功率级选型中，重点提升隔离防护、电流采样抗干扰能力以及失效保护（Fail-Safe）机制。值不值得投入：必须全力投入，八百伏架构已经是当前车型的标配趋势。
+   https://cnevpost.com/2026/12/15/aito-launches-new-m7/
+
+4. Lucid details Atlas drive unit and Midsize architecture for its next family of EVs（来源：Charged EVs）
+   应用分析：能不能用：可以用作架构对标与方案评估。怎么用：分析其Atlas驱动单元在电机电磁设计、转矩密度优化以及热管理方面的公开参数，对比我们在PMSM电机设计上的转矩脉动和效率表现。在追求紧凑布局的中型车架构时，可以借鉴其机电一体化集成思路。值不值得投入：值得作为研发对标的长期输入。
+   https://chargedevs.com/newswire/lucid-details-atlas-drive-unit-and-midsize-architecture-for-its-next-family-of-evs/
+
+5. Nio ES9 cleared for L3 autonomous driving tests at China's maximum highway speed limit（来源：CnEVPost）
+   应用分析：能不能用：直接指导我们的L3及线控转向系统设计。怎么用：L3自动驾驶要求EPS系统具备双路冗余电源、双路通信和失效安全降级策略。我们需要在控制软件中完善状态观测器和故障诊断逻辑，确保在主通道失效时无缝切换到备用助力通道，满足功能安全最高等级要求。值不值得投入：这是当前的核心攻坚方向，必须深度投入。
+   https://cnevpost.com/2026/12/15/nio-es9-cleared-l3-tests-maximum-highway-speed-limit/
+
+6. ForgeNet: A Deep Learning-Based Surrogate Model for Cold Forging Simulation With Adaptive Remeshing（来源：arXiv cs.LG）
+   应用分析：能不能用：可以尝试用在算法和标定优化中。怎么用：在EPS助力策略调感、电机电磁场分析或动力学仿真中，传统有限元和Simulink联合仿真耗时较长。我们可以借鉴这种将空间连续场投影到固定网格的思想，训练一个轻量级的代理模型来替代部分繁重的仿真计算，从而加速控制参数的自动标定。值不值得投入：值得算法工程师在研发之余进行技术预研。
+   https://arxiv.org/abs/2612.19214
+
+7. LuckySpec: Window-Aware Expert Pruning for Speculative Decoding in Sparse Mixture-of-Experts Models（来源：arXiv cs.LG）
+   应用分析：能不能用：概念可迁移至车规嵌入式算法优化。怎么用：我们在车规级MCU（如英飞凌或恩智浦芯片）上部署复杂的控制算法或神经网络观测器时，常受限于硬件算力和内存。可以借鉴其动态剪枝和算力分配思想，精简代码执行路径。值不值得投入：作为开阔算法思路的泛读材料即可，不必作为近期主力投入。
+   https://arxiv.org/abs/2612.19204</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261216-pm.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261216-pm.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261216-pm.mp3" length="1243872" type="audio/mpeg"/>
+      <pubDate>Wed, 16 Dec 2026 03:53:35 +0000</pubDate>
     </item>
   </channel>
 </rss>
