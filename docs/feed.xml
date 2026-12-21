@@ -13,47 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 21 Dec 2026 18:08:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 22:42:04 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晨报 · 科技早报：聚焦AI、汽车智能化与底层控制前沿</title>
-      <description>各位工程师朋友们早上好，今天是二零二六年十二月七日，欢迎收听今天的科技早报。今天我们重点关注AI前沿、汽车智能化以及底层控制领域的最新动态。一起来看看有哪些值得我们研发人员关注的技术干货。
-
-1. OpenAI and Anthropic found weaknesses in internet cryptography（来源：The Verge）
-   应用分析：在汽车电子和功能安全设计中，尤其是涉及整车OTA、底盘域控与云端交互时，我们要重新审视密码学的鲁棒性。建议在车载通信协议和网关设计中，关注后量子密码学的发展，提前评估软硬件升级的安全边界。
-   https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography
-
-2. Making open-source models reliable research assistants for mathematicians（来源：Hacker News）
-   应用分析：对于我们日常进行控制算法设计，比如建立电机的数学模型、推导观测器公式、或者做模型预测控制MPC的矩阵推导时，可以利用这类高可靠性的推理大模型来辅助进行公式推导和代码自检，减少手算失误，提升研发效率。
-   https://hy.tencent.ai/research/hymath?langVersion=en
-
-3. Mid-conversation system instructions in the Gemini API（来源：Hacker News）
-   应用分析：这与我们在汽车底盘控制中的动态工况切换（如从舒适模式无缝切换到运动模式，实时调整转向助力曲线和阻尼补偿参数）有相似的逻辑。我们可以借鉴这种动态热切换的设计思想，优化车载嵌入式软件中状态机的在线配置逻辑。
-   https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/
-
-4. Apple could build an App Store for AI agents（来源：The Verge）
-   应用分析：在汽车智能化和智能座舱演进的背景下，底层的线控转向与底盘控制系统未来也将更多地与高阶智驾AI Agent进行交互。我们需要提前关注这种分布式、模块化智能体接口的设计规范，确保底盘执行器能够安全、低延迟地响应上层AI指令。
-   https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store
-
-5. BYD opens China's northernmost flash charging station, extreme-cold charging takes only 3 minutes longer（来源：CnEVPost）
-   应用分析：极寒环境对整车及各个子系统的性能都是严峻考验。作为转向系统工程师，极端低温下润滑脂的粘度变化、机械部件的收缩以及电机控制器的温漂和低温启动性能，同样是我们进行低温标定和NVH测试时必须重点攻克的痛点。
-   https://cnevpost.com/2026/12/06/byd-opens-china-northernmost-flash-charging-station-mohe/
-
-6. CATL, BYD lead ex-China EV battery market as Chinese suppliers' share jumps to 57.1% in January-October（来源：CnEVPost）
-   应用分析：供应链的全球化意味着我们在设计EPS等底盘核心零部件时，必须从一开始就对标国际顶级的质量标准与功能安全规范（如ISO 26262），在电机选型、MCU芯片国产化与海外合规性上做好前瞻性布局，提升产品的全球竞争力。
-   https://cnevpost.com/2026/12/06/ev-battery-market-share-ex-china-jan-oct-2026/
-
-7. Intel confirms Hyper-Threading flaw in several CPUs（来源：Hacker News）
-   应用分析：对于我们开发车规级MCU和控制器硬件而言，这给我们敲响了警钟：硬件层面的设计缺陷往往代价高昂且无法通过OTA弥补。我们在进行汽车转向控制器硬件选型和底层驱动设计时，必须严格进行失效模式与影响分析FMEA，确保硬件架构的冗余与高可靠性。
-   https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261207-am.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261207-am.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261207-am.mp3" length="972000" type="audio/mpeg"/>
-      <pubDate>Sun, 06 Dec 2026 22:41:19 +0000</pubDate>
-    </item>
     <item>
       <title>晚报 · 研发工程师科技早报：聚焦AI代理、碳化硅功率器件演进与智驾底盘新技术</title>
       <description>各位研发工程师朋友们大家好，欢迎收听今天的科技早报。我是你们的技术分析师。今天我们为您精选了七条覆盖人工智能前沿、汽车智能化与底盘电子、以及电力电子与执行器方向的核心资讯。让我们来看看今天有哪些值得底层开发与系统架构设计工程师重点关注的技术突破。
@@ -1090,6 +1054,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261222-pm.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261222-pm.mp3" length="1332000" type="audio/mpeg"/>
       <pubDate>Mon, 21 Dec 2026 18:08:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>晨报 · 科技早报：转向架构演进与汽车电子前沿解析</title>
+      <description>各位工程师朋友，大家早上好！欢迎收听今天的科技早报。今天我们重点关注汽车智能化、AI底层控制与动力电子的最新进展。接下来，让我们一起解读今天最值得关注的七条技术资讯。
+
+1. Ars Technica: Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe（来源：Ars Technica）
+   应用分析：作为EPS和电机控制工程师，我们需要密切关注轴向磁通电机的应用落地。虽然目前乘用车EPS主流仍采用径向磁通PMSM，但面对未来线控转向对更高转矩密度、更小安装空间的需求，轴向磁通电机的转矩脉动抑制、FOC控制策略以及散热设计是极具价值的技术储备。目前可以从文献和样件测试入手，评估其在极端工况下的NVH表现。
+   https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe
+
+2. CnEVPost: JAC shares fall over 3% after sharp drop at open on recall of over 25,000 Maextro vehicles（来源：CnEVPost）
+   应用分析：对于从事转向系统架构与机械/软件开发的工程师而言，这是一个强烈的警示。底盘核心零部件（如EPS转向柱、齿轮齿条、支架及电控单元）必须经历严苛的MIL/SIL/HIL以及整车级疲劳和振动测试。在进行C-EPS或DP-EPS的机械结构与软件降级策略设计时，必须充分考虑极端载荷下的结构强度与ISO 26262功能安全冗余。
+   https://cnevpost.com/2026/12/21/jac-shares-fall-recall-maextro-vehicles
+
+3. Charged EVs: MacDermid Alpha launches Argomax 2147 silver sintering paste for large power modules（来源：Charged EVs）
+   应用分析：在EPS控制器（ECU）硬件设计中，逆变桥功率级的封装工艺直接决定了热管理和电流输出能力。随着更高电流密度的PMSM驱动需求增加，采用银烧结技术替代传统焊料可以显著降低热疲劳失效风险。硬件工程师可以评估该烧结材料在车载高温、强振动环境下的寿命表现，提升控制器功率级的可靠性。
+   https://chargedevs.com/newswire/macdermid-alpha-launches-argomax-2147-silver-sintering-paste-for-large-power-modules
+
+4. Power Electronics News: High-Voltage Semi-Superjunction SiC Devices Provide a Path to Higher Efficiency（来源：Power Electronics News）
+   应用分析：虽然车用12V/48V低压EPS多采用硅基MOSFET，但随着商用车转向系统、高压电气架构（800V及以上）以及线控转向对系统集成度要求的提升，先进功率半导体的演进对电机驱动控制器的效率优化至关重要。硬件设计团队可关注SiC器件在逆变桥中的开关损耗优化，为下一代高效能电控单元预留技术方案。
+   https://www.powerelectronicsnews.com/high-voltage-semi-superjunction-sic-devices-provide-a-path-to-higher-efficiency/
+
+5. arXiv cs.LG: Post-training World Models for Control（来源：arXiv cs.LG）
+   应用分析：对于研究用AI和数据驱动方法改进EPS助力策略、手感调校及状态观测的工程师来说，这是一个极具启发性的方向。我们可以探索将车辆动力学与电机控制对象建模为状态空间中的世界模型，利用离线车辆标定数据训练动态预测器，进而通过强化学习或模型预测控制（MPC）优化助力曲线和阻尼补偿。这有望大幅缩短整车标定周期，提升控制算法在复杂工况下的鲁棒性。
+   https://arxiv.org/abs/2612.29520
+
+6. arXiv cs.LG: Quantum-Inspired Contrastive Mixture-of-Experts for Continuous Control（来源：arXiv cs.LG）
+   应用分析：在电机的全工况控制中（如从低速泊车的大转向角大转矩，到高速行驶的小转向角精准路感），系统表现出强烈的非平稳性和非线性。传统FOC的PI参数或单一前馈模型在全域很难兼顾。我们可以研究将CMoE架构引入神经网络观测器或自适应控制算法中，将不同的控制专家分别对应不同的工况区间（如摩擦补偿、阻尼还原、转矩脉动抑制），从而在嵌入式MCU上实现更强的自适应能力和鲁棒性。
+   https://arxiv.org/abs/2612.29460
+
+7. arXiv cs.AI: Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning（来源：arXiv cs.AI）
+   应用分析：在汽车电子的功能安全（ISO 26262）和软件诊断中，如何对复杂的控制算法、状态估计器或故障诊断逻辑进行有效监控是一个核心痛点。我们可以借鉴这种通过内部激活信号探测异常的思想，在EPS控制器的软件架构中，利用轻量级内部状态监测（如观测器残差、内部变量激活轨迹）来实时诊断FOC无传感器控制算法的失步、转矩突变或传感器失效，提升系统在功能安全失效降级时的诊断准确率。
+   https://arxiv.org/abs/2612.29452</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261222-am.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261222-am.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261222-am.mp3" length="1442736" type="audio/mpeg"/>
+      <pubDate>Mon, 21 Dec 2026 22:42:04 +0000</pubDate>
     </item>
   </channel>
 </rss>
