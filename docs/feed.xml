@@ -13,47 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:42:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:06:06 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晚报 · 研发工程师科技早报：聚焦AI代理、碳化硅功率器件演进与智驾底盘新技术</title>
-      <description>各位研发工程师朋友们大家好，欢迎收听今天的科技早报。我是你们的技术分析师。今天我们为您精选了七条覆盖人工智能前沿、汽车智能化与底盘电子、以及电力电子与执行器方向的核心资讯。让我们来看看今天有哪些值得底层开发与系统架构设计工程师重点关注的技术突破。
-
-1. Onsemi EliteSiC M4 Moves to Trench SiC MOSFET Architecture（来源：Power Electronics News）
-   应用分析：在我们的EPS控制器功率级硬件设计（尤其是大功率R-EPS或线控转向系统）中，若选用新型沟槽型碳化硅器件，需要重点评估其短路耐受时间、dv/dt下的开关损耗以及栅极驱动电路的抗干扰能力，防范因通道密度提升带来的栅氧可靠性风险。
-   https://www.powerelectronicsnews.com/onsemi-elitesic-m4-moves-to-trench-sic-mosfet-architecture/
-
-2. AUDI E7X secures L3 road test license in Shanghai, becoming Audi brand's first L3 test vehicle（来源：CnEVPost）
-   应用分析：我们在规划下一代线控转向和冗余C-EPS系统时，必须参考L3车型的整车架构需求，落实双通道ECU、双电机或双传感器信号采集的ISO 26262功能安全设计，确保在单点故障下转向助力不会突然丢失。
-   https://cnevpost.com/2026/12/07/audi-e7x-secures-l3-road-test-license-shanghai/
-
-3. Inside Motional’s road to driverless robotaxis with Uber（来源：The Robot Report）
-   应用分析：我们可以借鉴Robotaxi在极端工况下的软件架构与异常处理逻辑，将其融入到我们基于模型的标定和助力策略中，提升EPS在复杂路况下的路感还原和转矩脉动抑制能力。
-   https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/
-
-4. Kernel-based data-driven moving horizon estimation with batch state predictors（来源：arXiv eess.SY 控制系统）
-   应用分析：在PMSM永磁同步电机的无传感器控制和参数辨识中，转子位置和速度观测器常常受温度引起的电阻磁链温漂困扰。我们可以尝试引入这种数据驱动的MHE方法，改善无传感器算法在电机参数变化时的鲁棒性。
-   https://arxiv.org/abs/2612.06752
-
-5. An Adaptive Learning Control Strategy based on Observed DoS Attack Data（来源：arXiv eess.SY 控制系统）
-   应用分析：在设计线控转向或智能底盘的通信与控制融合算法时，若遇到总线通信延迟或恶意干扰，可以借鉴这种基于攻击观测数据的自适应学习控制策略，在保障系统稳定性的同时避免过大的控制消耗。
-   https://arxiv.org/abs/2612.07209
-
-6. A reduced-order physical digital twin of an HTST pasteurization pilot plant for industrial maintenance and control training: experimental identification and fault detection with automatic shutdown（来源：arXiv eess.SY 控制系统）
-   应用分析：这可以直接迁移到我们的EPS台架测试和HIL硬件在环测试中。通过建立电机的降阶物理数字孪生模型，在测试过程中实时比对观测值与模型期望值，能够高效实现转矩输出异常、逆变器故障的自动化诊断与保护触发。
-   https://arxiv.org/abs/2612.07605
-
-7. How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram（来源：arXiv cs.AI）
-   应用分析：我们在利用AI工具辅助编写MATLAB/Simulink控制算法脚本、生成FOC控制逻辑的测试用例或编写嵌入式C代码时，应当采用代码生成而非大模型直接心算推理的模式，确保工程实现的严谨性和可靠性。
-   https://arxiv.org/abs/2612.06323</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261208-pm.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261208-pm.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261208-pm.mp3" length="1745280" type="audio/mpeg"/>
-      <pubDate>Mon, 07 Dec 2026 22:04:56 +0000</pubDate>
-    </item>
     <item>
       <title>晨报 · 科技早报：聚焦AI前沿、汽车智能化与机器人关键技术演进</title>
       <description>各位研发工程师朋友们大家好，欢迎收听今天的科技早报。我是你们的技术分析师。今天我们从全球最新资讯中，为您精选了七条覆盖人工智能前沿、汽车智能化以及机器人与控制系统的硬核技术动态。让我们立刻来看看今天有哪些值得关注的行业进展。
@@ -1090,6 +1054,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261222-am.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261222-am.mp3" length="1442736" type="audio/mpeg"/>
       <pubDate>Mon, 21 Dec 2026 22:42:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>晚报 · 研发工程师科技早报：聚焦AI世界模型、汽车电动化与机器人执行器前沿</title>
+      <description>工程师朋友们早安，今天是二零二六年十二月二十二号，星期二。欢迎收听今天的科技早报，我是你们的主播兼技术分析师。今天我们重点关注 AI 前沿、汽车智能化和机器人这三个方向。近期在世界模型、功率半导体以及自动驾驶商业化上都有不少硬核进展。接下来，让我们直奔技术干货。
+
+1. Learning Action-Conditioned World Model through Point Trajectory Forecasting（来源：arXiv cs.AI）
+   应用分析：能不能用：完全可以用。怎么用：在进行复杂机械臂或具身智能机器人的末端轨迹控制时，可以将该动作条件世界模型作为仿真或规划的前端预测器，用来预判电机输出转矩和位置轨迹的响应。值不值得投入：非常值得，它提供了一条将视觉反馈与底层电机控制相结合的新路径，有助于提升机器人执行器的控制鲁棒性。
+   https://arxiv.org/abs/2612.31674
+
+2. UniTra: Learning Unified Transition Representations for Latent World Models（来源：arXiv cs.LG）
+   应用分析：能不能用：可以直接借鉴其思想。怎么用：在开发基于模型的标定或无传感器控制算法时，可以参考这种跨动力学形式的一致性表示方法，用来改进永磁同步电机（PMSM）在复杂工况下的参数辨识与状态观测精度。值不值得投入：值得在中长期算法预研中投入，帮助提升控制策略对温漂和非线性干扰的适应能力。
+   https://arxiv.org/abs/2612.31430
+
+3. Micron and Wolfspeed Announce $600M Semiconductor Deal（来源：Power Electronics News）
+   应用分析：能不能用：可以作为硬件选型和架构规划的重要参考。怎么用：在进行线控转向或高性能大功率执行器电机控制器（Inverter / MCU）的硬件架构设计时，密切关注 SiC 和 GaN 供应链的演进，评估高压功率器件在满足 ISO 26262 功能安全和高转矩密度要求下的应用潜力。值不值得投入：属于硬件工程师和系统架构师必须持续跟踪的行业核心动态。
+   https://www.powerelectronicsnews.com/micron-and-wolfspeed-announce-600m-semiconductor-deal
+
+4. STMicroelectronics on GaN and SiC Selection for 800-V AI Data Centers（来源：Power Electronics News）
+   应用分析：能不能用：完全可作为高压电气架构设计的理论依据。怎么用：在规划下一代高压汽车电子及线控转向控制器时，参考其关于 GaN 和 SiC 器件选型的核心指标，优化功率级的开关频率与拓扑结构。值不值得投入：值得硬件研发团队深入研读，指导高压功率板的抗干扰与降本设计。
+   https://www.powerelectronicsnews.com/stmicroelectronics-on-gan-and-sic-selection-for-800-v-ai-data-centers
+
+5. Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe（来源：Ars Technica）
+   应用分析：能不能用：目前处于整车前沿应用阶段。怎么用：关注轴向磁通电机在动态响应、转矩脉动抑制以及空间紧凑性上的工程表现，评估其未来向高端乘用车 EPS 或重载转向系统迁移的可行性。值不值得投入：作为技术跟踪重点，值得评估其在特殊高性能定位车型上的工程落地价值。
+   https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe
+
+6. Xpeng opens robotaxi service to public, starting with Guangzhou（来源：CnEVPost）
+   应用分析：能不能用：作为系统架构和功能安全设计的对标案例。怎么用：在研发冗余 EPS 架构及故障诊断、降级策略时，研究 Robotaxi 对转向系统在全生命周期内的功能安全（ISO 26262）和高可用性要求。值不值得投入：值得作为整车级智能化趋势的重要参考，确保底层控制方案满足高级别自动驾驶的安全冗余标准。
+   https://cnevpost.com/2026/12/02/xpeng-opens-robotaxi-service-to-public/
+
+7. Agentic AI in Silicon and Systems Engineering: Multiple Paths, One Ground Truth（来源：EE Times）
+   应用分析：能不能用：完全可以用。怎么用：在利用 MATLAB/Simulink 或 AI 工具生成控制代码和进行自动标定时，必须坚持以台架测试、HIL（硬件在环）验证和传统物理求解器作为最终的校验标准，避免盲目依赖黑盒模型。值不值得投入：极具指导意义，能够帮助团队在追求 AI 提效的同时，守住嵌入式功能安全的底线。
+   https://www.eetimes.com/agentic-ai-in-silicon-and-systems-engineering-multiple-paths-one-ground-truth/</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261223-pm.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261223-pm.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261223-pm.mp3" length="1519920" type="audio/mpeg"/>
+      <pubDate>Tue, 22 Dec 2026 16:06:06 +0000</pubDate>
     </item>
   </channel>
 </rss>
