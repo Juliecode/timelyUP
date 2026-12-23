@@ -13,46 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 22 Dec 2026 22:41:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:44:56 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晚报 · 科技早报：聚焦AI、汽车智能化与机器人前沿技术</title>
-      <description>各位研发工程师朋友们大家好，今天是二零二六年十二月九日，欢迎收听今天的科技早报。今天我们精选了七条涵盖人工智能、汽车智能化和机器人方向的重要资讯，结合底层控制与嵌入式研发视角，带大家看看这些前沿动态对我们的日常开发到底有哪些实际价值。让我们马上开始。
-
-1. Improved Short-Circuit Performance for GaN GIT HEMTs in Motor Drive Applications（来源：Power Electronics News）
-   应用分析：在我们的 EPS 控制器功率级设计中，如果未来尝试评估氮化镓器件以进一步提升逆变器效率和减小体积，短路鲁棒性是核心痛点。该文提到的门极驱动与采样优化方案，可以直接为我们在高频开关下的硬件短路保护策略、退饱和检测时间配置提供参考设计思路。
-   https://www.powerelectronicsnews.com/improved-short-circuit-performance-for-gan-git-hemts-in-motor-drive-applications/
-
-2. Onsemi EliteSiC M4 Moves to Trench SiC MOSFET Architecture（来源：Power Electronics News）
-   应用分析：在进行高性能 P-EPS 或 R-EPS 控制器硬件选型时，功率器件的架构升级会改变死区时间（Deadtime）补偿和开关纹波。我们需要关注这类沟槽型碳化硅器件在实际开关过程中的dv/dt表现，评估其对电机端高频轴电压及轴承电流的影响，并在软件调制策略中做相应调整。
-   https://www.powerelectronicsnews.com/onsemi-elitesic-m4-moves-to-trench-sic-mosfet-architecture/
-
-3. Geometric Suppression of Passive S-shaped Deformation for Stiffness Enhancement in Rod-Driven Continuum Robots（来源：arXiv cs.RO）
-   应用分析：虽然我们做的是刚性加适当柔顺补偿的转向系统，但在研究线控转向的机械弹性建模、转向节与拉杆的非线性变形补偿时，这种通过几何约束优化多段变形的方法非常值得借鉴。我们可以用类似的多段建模思想来优化手感调校中的刚度补偿算法。
-   https://arxiv.org/abs/2612.08041
-
-4. Learning Virtual Passive Dynamic Walking Using the Kneed Walker Model for Guiding Policies（来源：arXiv cs.RO）
-   应用分析：这套分层控制思路完全可以迁移到我们的 EPS 助力策略和转矩控制中。比如，我们可以用简化的车辆动力学和电机解析模型作为高层前馈指导，再利用强化学习或数据驱动模型来补偿未建模动态（如温漂、摩擦力非线性、齿槽转矩脉动），从而提升无传感器控制的鲁棒性。
-   https://arxiv.org/abs/2612.08048
-
-5. TSMC, Samsung reportedly halt some Chinese automotive chip projects as US tightens export controls（来源：CnEVPost）
-   应用分析：如果供应链发生变动，我们在进行基于模型的软件开发时，必须更加重视控制代码的平台独立性和可移植性。采用 MATLAB/Simulink 进行自动代码生成时，要严格保证底层底层外设抽象层（PAL）和电机控制算法的解耦，以便在更换 MCU 平台时能够快速进行 SIL/HIL 验证和重新标定。
-   https://cnevpost.com/2026/12/08/tsmc-samsung-halt-some-chinese-automotive-chip-projects-report/
-
-6. Voyah launches 2027 Taishan all-electric SUV featuring Huawei's latest smart driving system（来源：整车厂对高阶智驾的推进，直接转化为对底盘转向系统的压力：要求 EPS 具备极高的响应带宽、更低的转矩纹波以及符合功能安全最高等级的冗余设计。我们在进行 DP-EPS 以及向线控转向演进时，必须对标这种整车需求，在软件架构上强化失效安全降级策略。）
-   https://cnevpost.com/2026/12/08/voyah-launches-2027-taishan/
-
-7. AI-fueled chip shortage will add $300 to new car prices by 2027 report says（来源：Ars Technica）
-   应用分析：面对芯片和BOM成本压力，我们在做电机控制和控制器设计时，需要从方案层面考虑降本。例如，深入研究无传感器（Sensorless）FOC 控制策略，省去昂贵的绝对位置传感器或冗余解析器；或者通过软件算法优化来降低对高性能、高主频 MCU 的极度依赖，提升性价比。
-   https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261209-pm.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261209-pm.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261209-pm.mp3" length="1175184" type="audio/mpeg"/>
-      <pubDate>Tue, 08 Dec 2026 20:47:33 +0000</pubDate>
-    </item>
     <item>
       <title>晨报 · 聚焦底层控制与智能出行：AI、汽车智能化与机器人前沿精选</title>
       <description>各位工程师朋友大家好，欢迎收听今天的科技早报与技术分析。我是你们的主播。今天我们从全球最新资讯中，精选了 7 条兼具前沿探索与工程价值的硬核内容，重点覆盖 AI 前沿、汽车智能化与机器人三大方向。无论你是搞电机控制、底盘架构，还是智能驾驶与嵌入式研发，今天的干货绝对不容错过。我们马上开始。
@@ -1090,6 +1055,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261223-am.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261223-am.mp3" length="1510416" type="audio/mpeg"/>
       <pubDate>Tue, 22 Dec 2026 22:41:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>晚报 · 研发工程师科技早报：聚焦大模型进展、汽车智能化与底盘电动化新趋势</title>
+      <description>工程师朋友们早，今天是技术早报时间。今天我们精选了七条覆盖AI前沿、汽车智能化和底层硬件的重要资讯。无论你是做大模型应用、自动驾驶，还是像我一样深耕汽车底盘和电机控制，今天的硬核干货都不容错过。让我们直接进入正题。
+
+1. Nio, CATL deepen strategic partnership, making large cylindrical batteries next-stage focus（来源：CnEVPost）
+   应用分析：大圆柱电池在空间利用率、热管理和结构强度上具备独特优势。在进行EPS（电动助力转向）系统尤其是R-EPS（齿条式电动助力转向）或线控转向的整车舱位布置时，需要密切关注大圆柱电池包的几何尺寸与底盘空间干涉情况。同时，电池高功率充放电特性的提升，对整车12V/48V车载供电网络及EPS控制器（ECU）的电源稳定性提出了更高要求，在硬件电源冗余和抗电压跌落设计中需要提前做好对齐。
+   https://cnevpost.com/2026/12/23/nio-catl-deepen-partnership-cylindrical-batteries-next-focus/?ref=rss
+
+2. Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side（来源：TechCrunch）
+   应用分析：Robotaxi走向商业化对转向系统（特别是满足ASIL D功能安全的线控转向 Steer-by-Wire）提出了强制性需求。作为EPS工程师，我们要借鉴这种高可靠性量产车的冗余设计经验，在电机控制策略、双路MCU架构以及故障诊断与降级机制上加大投入，确保执行层面的万无一失。
+   https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/
+
+3. Pony AI and Verne enter Germany, plan autonomous rides in Berlin with Uber（来源：TechCrunch）
+   应用分析：全球化自动驾驶落地意味着车辆需要满足严苛的海外法规与功能安全标准。我们在开发底盘控制算法和转向手感调校时，需要考虑不同市场的合规认证需求，尤其是针对欧洲市场的ISO 26262功能安全审计与整车台架标定测试，应尽早将相关标准融入开发流程。
+   https://techcrunch.com/2026/12/23/pony-ai-verne-enter-germany-autonomous-rides-berlin-uber/?ref=rss
+
+4. Micron and Wolfspeed Announce $600M Semiconductor Deal（来源：Power Electronics News）
+   应用分析：宽禁带半导体在车载功率器件和高性能电机控制器中的应用正在加速。虽然目前EPS多采用成熟的MOSFET或IGBT，但面对更高功率密度和车载空间缩减的趋势，评估SiC和GaN在EPS逆变功率级（Inverter Stage）的应用极具前瞻价值。我们要关注其封装技术与成本下降曲线，评估未来在提高转矩密度和降低开关损耗上的可行性。
+   https://www.powerelectronicsnews.com/micron-and-wolfspeed-announce-600m-semiconductor-deal/
+
+5. STMicroelectronics on GaN and SiC Selection for 800-V AI Data Centers（来源：Power Electronics News）
+   应用分析：随着电动车向800V高压平台演进，EPS等底盘执行器的底层功率器件也面临高压绝缘、开关损耗和热管理挑战。我们可以借鉴文章中关于宽禁带器件在恶劣热负荷下的选型与保护策略，优化EPS控制器的硬件设计，提升系统在高温大电流工况下的鲁棒性。
+   https://www.powerelectronicsnews.com/stmicroelectronics-on-gan-and-sic-selection-for-800-v-ai-data-centers/
+
+6. Chalmers researchers develop three-minute capacity test for used battery cells（来源：Charged EVs）
+   应用分析：虽然这是一项电池健康度检测技术，但其背后“利用快速激励与数据建模评估内部状态”的思想，完全可以迁移到我们的电机控制与预测性维护中。比如，我们能否通过类似的快速辨识算法，在三分钟内完成对永磁同步电机（PMSM）的磁链、定子电阻等关键参数的在线辨识，从而解决温漂带来的控制精度下降问题？这非常值得在台架上进行算法验证。
+   https://chargedevs.com/newswire/chalmers-researchers-develop-three-minute-capacity-test-for-used-battery-cells/
+
+7. GLM-5.4 Weights Released（来源：Hacker News）
+   应用分析：在汽车研发和嵌入式系统开发中，利用本地开源大模型来辅助代码生成、MATLAB/Simulink模型化设计的脚本编写、以及复杂的工程故障日志诊断，能够极大提升日常开发效率。由于是开源权重，可以进行私有化部署，完全不用担心核心研发数据的安全泄露，值得在团队内部搭建专属的AI编程与排错助手。
+   https://huggingface.co/zai-org/GLM-5.4</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261224-pm.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261224-pm.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261224-pm.mp3" length="1362384" type="audio/mpeg"/>
+      <pubDate>Wed, 23 Dec 2026 16:44:56 +0000</pubDate>
     </item>
   </channel>
 </rss>
