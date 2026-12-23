@@ -13,47 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 23 Dec 2026 16:44:56 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:41:19 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晨报 · 聚焦底层控制与智能出行：AI、汽车智能化与机器人前沿精选</title>
-      <description>各位工程师朋友大家好，欢迎收听今天的科技早报与技术分析。我是你们的主播。今天我们从全球最新资讯中，精选了 7 条兼具前沿探索与工程价值的硬核内容，重点覆盖 AI 前沿、汽车智能化与机器人三大方向。无论你是搞电机控制、底盘架构，还是智能驾驶与嵌入式研发，今天的干货绝对不容错过。我们马上开始。
-
-1. Improved Short-Circuit Performance for GaN GIT HEMTs in Motor Drive Applications（来源：Power Electronics News）
-   应用分析：在我们的 EPS 控制器设计和永磁同步电机驱动开发中，如果未来尝试评估更先进的功率级以提高功率密度、减小逆变器体积，这项关于 GaN 栅极驱动与短路保护的优化方案非常值得参考。我们需要密切关注其在实际硬件台架和故障诊断中的动态响应与可靠性表现。
-   https://www.powerelectronicsnews.com/improved-short-circuit-performance-for-gan-git-hemts-in-motor-drive_applications/
-
-2. TSMC, Samsung reportedly halt some Chinese automotive chip projects as US tightens export controls（来源：CnEVPost）
-   应用分析：在进行 EPS 控制器和底盘域控的芯片选型时，必须把地缘政治与供应链安全作为首要考量。我们应当加快推进国产车规级 MCU 和功率芯片的替代评估与兼容性验证，确保关键项目不会因为代工厂策略调整而被迫中断。
-   https://cnevpost.com/2026/12/08/tsmc-samsung-halt-some-chinese-automotive-chip-projects-report/
-
-3. CATL powers AutoFlight's V5000 Matrix 1+9-seat passenger eVTOL with up to 1,500 km range（来源：CnEVPost）
-   应用分析：虽然我们聚焦地面车辆，但 eVTOL 领域在电机高功率密度、高可靠性永磁同步电机控制以及轻量化热管理上的技术突破，非常值得我们用来对标学习。特别是在思考下一代线控转向和高负载机器人关节时，可以借鉴其极致的系统集成思路。
-   https://cnevpost.com/2026/12/08/catl-powers-autoflight-v5000-matrix-passenger-evtol/
-
-4. Learning Virtual Passive Dynamic Walking Using the Kneed Walker Model for Guiding Policies（来源：arXiv cs.RO）
-   应用分析：我们在研究 EPS 的回正、阻尼和摩擦补偿，或者在探索机器人关节的平滑轨迹跟踪和阻抗控制时，可以借鉴这种“简化解析模型引导强化学习/高级控制”的分层思想。用解析模型保证基础稳定性，用数据驱动或学习方法补偿非线性误差，是提升控制鲁棒性的有效途径。
-   https://arxiv.org/abs/2612.08048
-
-5. Geometric Suppression of Passive S-shaped Deformation for Stiffness Enhancement in Rod-Driven Continuum Robots（来源：arXiv cs.RO）
-   应用分析：在设计线控转向系统的机械传动结构或机器人柔性关节时，我们常常面临“柔顺以吸收冲击”和“刚性以保证响应带宽”的矛盾。这种通过中间约束盘重新分配变形、提升局部刚度的几何设计思路，可以直接迁移到我们对传动轴系、转向柱刚度或柔性执行器的结构优化中。
-   https://arxiv.org/abs/2612.08041
-
-6. Beyond Success Rate: Phase-Conditioned Diagnosis of Behavior Cloning Policies for Robotic Manipulation（来源：arXiv cs.RO）
-   应用分析：当我们尝试用 AI 和数据驱动方法来优化 EPS 的自动标定、手感调校或故障诊断时，也可以引入这种“分阶段诊断（Phase-Conditioned Diagnosis）”的理念。在进行 MIL 或 HIL 测试时，不能只看最终指标是否合格，而要细分到控制周期的不同阶段去排查观测器误差或动态响应缺陷。
-   https://arxiv.org/abs/2612.08042
-
-7. AMD acquires robotics simulation developer Robotec.ai（来源：The Robot Report）
-   应用分析：我们在日常的 MATLAB/Simulink 模型化设计和硬件在环测试中，越来越依赖高质量的仿真环境。AMD 收购仿真开发商意味着未来面向异构计算的高效物理仿真工具会更丰富，我们可以关注其对实时多体动力学和复杂电机控制仿真性能的提升，看是否能引入到我们的台架虚拟验证流程中。
-   https://www.therobotreport.com/robotec-ai-acquisition-amd</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261209-am.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261209-am.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261209-am.mp3" length="1291392" type="audio/mpeg"/>
-      <pubDate>Tue, 08 Dec 2026 22:41:06 +0000</pubDate>
-    </item>
     <item>
       <title>晨报 · 科技早报：聚焦AI前沿、汽车智能化与机器人关键技术演进</title>
       <description>工程师朋友们早上好。欢迎收听今天的科技早报。今天我们精选了七条覆盖人工智能前沿、汽车智能化以及机器人与电机控制领域的硬核资讯，结合我们的研发背景为您做深度的技术剖析。让我们直接进入今天的硬核内容。
@@ -1091,6 +1055,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261224-pm.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261224-pm.mp3" length="1362384" type="audio/mpeg"/>
       <pubDate>Wed, 23 Dec 2026 16:44:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>晨报 · 研发工程师科技早报：特斯拉无方向盘 Cybercab 交付、大圆柱电池生态深化及端侧高效 AI 进展</title>
+      <description>各位研发工程师朋友们大家好，欢迎收听今天的科技早报。今天我们将重点关注汽车智能化、大圆柱电池生态以及 AI 前沿进展。让我们来看看今天有哪些值得深入剖析的技术干货。
+
+1. Tesla delivers its first Cybercab to a private customer（来源：TechCrunch）
+   应用分析：对于正在攻克线控转向冗余与功能安全架构的工程师来说，必须高度关注无方向盘整车的底盘安全冗余设计。我们的 EPS 团队需要提前储备双冗余电机、冗余位置/转矩传感器以及全失效模式下的降级控制策略，以适应未来无物理转向柱系统的架构演进。
+   https://techcrunch.com/2026/12/23/tesla-deliver-its-first-cybercab-to-a-private-customer/
+
+2. Nio, CATL deepen strategic partnership, making large cylindrical batteries next-stage focus（来源：CnEVPost）
+   应用分析：作为底盘与转向系统研发人员，大圆柱电池的普及会重塑整车前后舱的质量分布和振动模态。我们需要在 EPS 控制器的 NVH 调校和转矩脉动抑制上，考虑电池包及底盘刚度变化带来的谐振频率偏移，优化电机的谐波注入与阻尼补偿策略。
+   https://cnevpost.com/2026/12/23/nio-catl-deepen-partnership-cylindrical-batteries-next-focus/
+
+3. BYD brings its five-minute Flash EV Chargers to the UK（来源：Charged EVs）
+   应用分析：超高功率充电带来的热负荷会快速改变整车及线束、控制器的热环境。在我们的电控和电机热管理设计中，需要引入更精确的损耗模型和基于模型预测控制的温升观测器，确保功率器件在极端工况下的热安全与电流降额控制。
+   https://chargedevs.com/newswire/byd-brings-its-five-minute-flash-ev-chargers-to-the-uk/
+
+4. Anthropic’s "shadow company" of AI agents（来源：TechCrunch）
+   应用分析：我们可以借鉴这种 Agent 自动化思路，将 MATLAB/Simulink 模型代码生成、MIL/SIL 联合仿真以及自动标定流程通过多智能体进行串联，大幅减少在控制策略参数寻优和重复性代码验证上的耗时，提高嵌入式软件的开发效率。
+   https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/
+
+5. Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB（来源：Hacker News）
+   应用分析：在探索用 AI/数据驱动方法改进 EPS 助力手感、摩擦补偿及故障诊断时，我们可以关注这类轻量化推理框架。未来如果要在资源受限的 MCU 上部署神经网络观测器或自适应控制算法，必须依赖这种极致内存优化的工程思路。
+   https://github.com/erfanzar/inferrex
+
+6. Cognition brings its AI coding agent Devin to iPhone and iPad（来源：TechCrunch）
+   应用分析：在台架测试或整车标定现场，如果遇到突发的嵌入式 C 语言底层逻辑问题或通信协议报错，可以通过移动端 Agent 快速进行代码审查和初步修改建议的生成，缩短现场调试的响应时间。
+   https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/
+
+7. Vishay Introduces High-Precision Thin-Film Resistor（来源：Power Electronics News）
+   应用分析：在 EPS 电机控制器的硬件设计中，电流采样电路的精度直接决定了 FOC 矢量控制中相电流解耦和转矩脉动抑制的效果。这类高精度、温度稳定性好的采样电阻，非常适合用于提升电流采样信噪比、降低温漂对助力手感的影响。
+   https://www.powerelectronicsnews.com/vishay-introduces-high-precision-thin-film-resistor/</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261224-am.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261224-am.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261224-am.mp3" length="1295136" type="audio/mpeg"/>
+      <pubDate>Wed, 23 Dec 2026 22:41:19 +0000</pubDate>
     </item>
   </channel>
 </rss>
