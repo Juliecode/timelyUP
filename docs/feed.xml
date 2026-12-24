@@ -13,47 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 24 Dec 2026 16:38:59 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 22:41:58 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晚报 · 科技早报：聚焦AI前沿、汽车智能化与机器人关键技术演进</title>
-      <description>各位研发工程师朋友们大家好，欢迎收听今天的科技早报。今天我们为您精选了七条覆盖AI前沿、汽车智能化与机器人交叉领域的硬核技术资讯。从无磁电机驱动到具身智能世界模型，再到硬件验证与仿真安全，让我们一起看看这些前沿进展如何赋能我们的工程实践。
-
-1. ORNL and BorgWarner develop a wireless excitation system for brushless, magnet-free motors（来源：Charged EVs）
-   应用分析：能不能用：完全可以作为下一代无磁高性能驱动架构的参考方案。怎么用：关注其无线能量传输与转子侧功率变换的拓扑结构，评估在转向电机或人形机器人关节中替代PMSM的可能性。值不值得投入：值得在中长期前瞻研发中投入评估，尤其在应对稀土供应链风险和高温退磁场景下具备极高工程价值。
-   https://chargedevs.com/newswire/hzb-uses-epr-on-a-chip-sensors-to-track-lithium-dendrite-growth-in-anode-free-cells/
-
-2. Scaling Quadruped World Models: A 120-Million-Parameter Predictive Model of the Unitree Go2（来源：arXiv cs.RO）
-   应用分析：能不能用：其多尺度递归状态预测架构可以直接迁移到EPS及线控转向的车辆状态观测与非线性动力学估计中。怎么用：利用类似的世界模型架构来替代传统简化的车辆单自由度或二自由度模型，提升在复杂路面和饱和工况下的非线性状态观测精度。值不值得投入：非常值得，特别是对于想用数据驱动方法提升控制鲁棒性和故障预测的团队。
-   https://arxiv.org/abs/2612.11790
-
-3. Safety-Gated Sim-to-Real: Pre-Deployment Verification of Policies（来源：arXiv cs.LG）
-   应用分析：能不能用：可以直接借鉴其“主动预部署验证与批评家集成不确定性量化”的思路。怎么用：在将Simulink生成的EPS控制代码或强化学习助力策略刷入MCU/HIL台架前，通过集成多个观测器或模型副本来评估未建模动态的风险区间。值不值得投入：强烈推荐，能够大幅缩短标定周期并降低台架测试的撞机或失控风险。
-   https://arxiv.org/abs/2507.06111v2
-
-4. Unified SE(3) Whole-Body Trajectory Optimization and Command-Adjustable Agile Motion Imitation for Wheeled-Quadruped Robots（来源：arXiv cs.RO）
-   应用分析：能不能用：其中的动力学残差修正与全身体轨迹优化框架可用于线控转向（SbW）在极限工况下的前馈补偿。怎么用：在MATLAB/Simulink中构建多体动力学或运动学模型时，引入基于残差修正的思想补偿摩擦力和转矩脉动。值不值得投入：对于做底盘高级控制算法的工程师，非常值得投入时间研究其数学推导与优化求解器配置。
-   https://arxiv.org/abs/2612.11864
-
-5. Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking（来源：arXiv cs.AI）
-   应用分析：能不能用：可以用于辅助编写和验证EPS控制器底层的关键数字逻辑或安全状态机（Safety Mechanism）。怎么用：当形式化验证工具在验证复杂的电机控制状态转换或故障诊断逻辑时遇到瓶颈，可引入LLM分析RTL语义并生成辅助断言。值不值得投入：适合有资源做EDA工具链智能化升级或对功能安全合规有极高要求的团队投入。
-   https://arxiv.org/abs/2612.11771
-
-6. Awomo-0.5 Technical Report（来源：arXiv cs.RO）
-   应用分析：能不能用：暂时无法直接用于车载底层ECU的实时控制（算力和实时性限制），但对上层的自动驾驶规控或驾驶员意图理解有启发。怎么用：可作为研究车内人机共驾、驾驶员手势/视线意图识别与转向助力策略动态自适应的前瞻架构参考。值不值得投入：主要作为AI算法研究员的技术储备，嵌入式底层开发人员可暂缓投入。
-   https://arxiv.org/abs/2612.11741
-
-7. VW leaders split over bringing Xpeng-developed architecture to Europe（来源：CnEVPost）
-   应用分析：能不能用：作为行业趋势参考。怎么用：在设计EPS及线控转向控制器时，必须考虑面向中央计算与区域控制（Centralized/Zonal E/E Architecture）的接口标准化与以太网通信需求。值不值得投入：属于业务战略与架构规划层面的必读资讯，需密切关注车企EE架构迭代对底层软硬件解耦的影响。
-   https://cnevpost.com/2026/12/09/vw-leaders-split-bringing-xpeng-architecture-europe/</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261210-pm.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261210-pm.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261210-pm.mp3" length="1164816" type="audio/mpeg"/>
-      <pubDate>Wed, 09 Dec 2026 23:40:19 +0000</pubDate>
-    </item>
     <item>
       <title>晨报 · 研发工程师科技早报：聚焦汽车智能化、电机执行器与前沿AI控制</title>
       <description>工程师朋友们早安，欢迎收听今天的科技早报。我是你们的技术分析师和主播。今天我们从海量资讯中，为你精选了七条最值得关注的前沿动态，涵盖汽车智能化、机器人关节与控制、以及大模型底层架构。结合我们的EPS产品研发与电机控制背景，让我们一起来看看这些技术能不能用、怎么用，以及值不值得投入。
@@ -1091,6 +1055,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261225-pm.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261225-pm.mp3" length="2061648" type="audio/mpeg"/>
       <pubDate>Thu, 24 Dec 2026 16:38:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>晨报 · 研发工程师科技早报：聚焦汽车三电、高压架构与智能机器人执行器进展</title>
+      <description>各位研发工程师朋友，大家好，今天是二零二六年十二月二十五日。欢迎收听今天的科技早报。我是你们的技术分析师。今天我们重点关注汽车智能化、动力与高压架构、以及机器人领域的最新动态。接下来，让我们直奔技术干货。
+
+1. Tesla delivers its first Cybercab to a private customer（来源：TechCrunch）
+   应用分析：对于我们从事转向系统架构和线控转向研发的工程师而言，Cybercab完全取消机械物理连接，意味着整个转向系统必须达到极高的功能安全等级（ASIL D）和全冗余备份能力（包括电源、通信、电机和控制单元）。在设计中，我们需要重点评估无方向盘车辆中的紧急接管逻辑、双冗余永磁同步电机驱动架构，以及对失效运行模式的严格控制，确保底盘执行层万无一失。
+   https://techcrunch.com/2026/12/23/tesla-delivery-cybercab-steering-wheel-less/
+
+2. Humanoid Robots Take a Step Back From Legs（来源：IEEE Spectrum）
+   应用分析：人形机器人或具身智能机器人的关节执行器与我们车用电机的底层控制策略（如FOC矢量控制、转矩脉动抑制、温漂补偿）技术高度同源。虽然底盘形态从双足变为轮式，但上层操作机构和下层驱动执行器的伺服控制要求依然极高。我们可以借鉴其高转矩密度电机的设计经验，以及在特定载荷下的高精度位置与速度观测算法，来优化我们自身的永磁同步电机驱动方案。
+   https://spectrum.ieee.org/wheeled-humanoid-robot
+
+3. Zeekr starts pre-sales of refreshed 001, with launch and deliveries set for January 8（来源：CnEVPost）
+   应用分析：九百伏高压平台的普及对全车的车载电子元器件、逆变器功率级、以及转向控制器（EPS ECU）的电气隔离和耐压设计提出了更高要求。我们需要在控制器硬件设计中重新评估功率器件的爬电距离、电磁兼容（EMC）性能以及高压环境下的功能安全机制，确保EPS系统在宽电压输入范围下的稳定性和鲁棒性。
+   https://cnevpost.com/2026/12/24/zeekr-starts-pre-sales-2027-001/
+
+4. BYD commercial vehicles enter flash charging era as T5 light truck charges from 10% to 70% in 8 minutes（来源：CnEVPost）
+   应用分析：商用车的高压化和闪充技术意味着底盘电子电气架构面临恶劣工况与大电流冲击的严峻考验。作为转向工程师，我们需要关注商用车电动助力转向（如CEPS或DP-EPS）在频繁大负荷、大功率充放电电网波动环境下的电源冗余和瞬态电压抑制设计，提升系统的抗干扰能力。
+   https://cnevpost.com/2026/12/24/byd-commercial-vehicles-enter-flash-charging-era-chery-icar/
+
+5. Vishay extends its automotive MLCC series to 3 kV for EV power electronics（来源：Charged EVs）
+   应用分析：在高压电动汽车和线控转向的功率级设计中，高压电容是保证逆变器稳定、抑制高频纹波的关键元件。我们在设计EPS控制器的功率板时，可以关注这类高压耐受器件的选型，用来优化逆变桥臂的开关噪声和高频电磁干扰，从而改善电机的NVH表现和开关损耗。
+   https://chargedevs.com/newswire/vishay-extends-its-automotive-mlcc-series-to-3-kv-for-ev-power-electronics/
+
+6. NOVOSENSE LED Drivers Achieve ASIL B Functional Safety Certification（来源：Power Electronics News）
+   应用分析：这提醒我们在整车电子架构中，底层芯片的功能安全认证（如ISO 26262）是标配趋势。无论是驱动芯片还是我们EPS系统的MCU与电流采样芯片，采用具备ASIL B甚至ASIL D认证的元器件，能够大大简化我们做系统级功能安全分析和失效模式及影响分析（FMEA）的流程，缩短开发周期。
+   https://www.powerelectronicsnews.com/novosense-led-drivers-achieve-asil-b-functional-safety-certification/
+
+7. Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia（来源：EE Times）
+   应用分析：对于嵌入式软件和控制算法工程师而言，评估新型MCU的内核算力、外设资源（如高精度PWM、高级定时器、多通道ADC采样）至关重要。我们在进行永磁同步电机的FOC控制算法开发时，经常需要依赖MCU的硬件数学加速器和采样同步机制来降低控制周期。这款芯片的获奖参数和架构值得我们在未来进行低成本、高安全性EPS控制器选型时作为技术对标。
+   https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261225-am.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261225-am.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261225-am.mp3" length="1531872" type="audio/mpeg"/>
+      <pubDate>Thu, 24 Dec 2026 22:41:58 +0000</pubDate>
     </item>
   </channel>
 </rss>
