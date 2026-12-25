@@ -13,47 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 25 Dec 2026 16:41:28 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 22:41:19 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晚报 · 研发工程师科技早报：聚焦AI前沿、汽车智能化与机器人技术突破</title>
-      <description>工程师朋友们，大家早上好！欢迎收听今天的科技早报。今天我们重点关注 AI 前沿、汽车智能化与机器人三大方向的最新进展，看看有哪些技术突破和工程落地机会值得我们投入精力。让我们马上开始。
-
-1. DeFormer: Deformation Transformers with Contact-Aware Local Corrections for Full-Vehicle Crash Simulation（来源：arXiv cs.LG）
-   应用分析：在 EPS 系统研发中，虽然我们的核心是电机与控制算法，但转向系统与前舱车身、副车架的碰撞安全耦合（如转向柱侵入量评估）至关重要。我们可以借鉴 DeFormer 这种将全局网络与局部接触校正相结合的思想，构建轻量级的转向系统及支架动态变形 AI 代理模型，用于快速评估碰撞载荷下的结构响应与功能安全边界，非常值得在前瞻设计阶段进行技术预研。
-   https://arxiv.org/abs/2612.13879
-
-2. Xpeng establishes Hong Kong R&amp;D center to expand global robotics and physical AI push（来源：CnEVPost）
-   应用分析：作为 EPS 工程师，我们的电机控制策略、FOC 矢量控制、转矩脉动抑制以及功能安全设计，与人形机器人和具身智能的关节伺服执行器技术高度重合。车企加大具身智能投入意味着车规级电控技术和人才将迎来与机器人领域的深度融合，我们可以关注其开源成果或技术演进路径，将机器人高性能执行器控制算法引入到高级线控转向系统的研发中。
-   https://cnevpost.com/2026/12/10/xpeng-estabs-hk-rd-center-robotics-physical-ai/
-
-3. Black Forest Labs acquires mimic robotics（来源：The Robot Report）
-   应用分析：对于从事底层控制与执行器研发的工程师来说，AI 模仿学习正在从软件层面走向物理世界的执行层。虽然我们不直接做上层视觉，但机器人手眼协同和精细操作对关节执行器的带宽、力矩响应、阻尼与路感还原提出了极高要求。这印证了数据驱动与强化学习控制在执行器层面的应用潜力，未来我们的电机控制策略可能需要更好地适配 AI 策略生成的动态轨迹。
-   https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/
-
-4. Teradyne Robotics sues China’s Dobot over cobot patents（来源：The Robot Report）
-   应用分析：对于涉及电机控制算法、硬件架构及功能安全的研发团队而言，专利合规与技术壁垒布局至关重要。我们在进行 FOC 算法优化、无传感器观测器设计或软硬件架构创新时，必须强化知识产权检索，防范侵权风险，同时通过自主核心算法构筑技术护城河。
-   https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot patents
-
-5. CATL begins batch production of sodium-ion energy storage systems, ships first products（来源：CnEVPost）
-   应用分析：虽然现阶段 EPS 系统采用车载 12 伏或 48 伏低压铅酸或锂电供电，但电池技术的迭代会直接影响整车电气架构（如线控底盘的冗余电源供电设计）。钠离子电池在低温性能和成本上的优势，未来可能改变低压辅助供电系统的选型。我们应当关注其充放电特性及电压平台变化对 EPS 控制器电源输入级（如 DCDC 及功率级母线电压波动）带来的影响。
-   https://cnevpost.com/2026/12/10/catl-begins-batch-production-sodium-energy-storage-systems/
-
-6. Vishay Adds Axial and Radial MLCCs for Automotive Electronics（来源：Power Electronics News）
-   应用分析：在设计 EPS 控制器硬件时，功率级附近的去耦电容和采样电路极易因机械振动和热胀冷缩产生微裂纹，进而引发电流采样异常或短路。威世推出的具备 AEC-Q200 认证且抗机械应力的轴向和径向多层陶瓷电容器，可以直接用于我们的 ECU 硬件改版中，提升抗振动与抗热冲击能力，确保满足功能安全标准。
-   https://www.powerelectronicsnews.com/vishay-adds-axial-and-radial-mlccs-for-automotive-electronics/
-
-7. Async Attention（来源：arXiv cs.LG）
-   应用分析：虽然我们不直接做大语言模型推理，但这种“将高计算开销、非实时的复杂观测或预处理从主控制循环中解耦、采用异步流水线处理”的系统架构思想，完美适用于嵌入式实时控制系统。例如，在实现复杂的模型预测控制（MPC）或基于神经网络的在线参数辨识与温漂补偿时，我们可以借鉴异步并发的设计理念，将高开销的 AI 计算放在低优先级后台线程或异构核心上运行，确保底层 FOC 电流环（几十千赫兹）的实时性与确定性不受影响。
-   https://arxiv.org/abs/2612.13771</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261211-pm.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261211-pm.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261211-pm.mp3" length="1623744" type="audio/mpeg"/>
-      <pubDate>Fri, 11 Dec 2026 01:53:37 +0000</pubDate>
-    </item>
     <item>
       <title>晨报 · 科技早报：聚焦AI前沿、汽车智能化与机器人关键技术演进</title>
       <description>各位研发工程师朋友们大家好，今天是十二月十二号。欢迎收听今天的科技早报，我是你们的技术分析师。今天我们为您精选了七条覆盖人工智能前沿、汽车智能化以及机器人与高端制造领域的重磅技术资讯。让我们直奔主题，看看今天有哪些值得技术人关注的干货。
@@ -1091,6 +1055,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261226-pm.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261226-pm.mp3" length="1427472" type="audio/mpeg"/>
       <pubDate>Fri, 25 Dec 2026 16:41:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>晨报 · 汽车与机器人核心技术早报：聚焦小鹏机器人团队扩张、ST 碳化硅芯片及大模型控制与诊断前沿</title>
+      <description>工程师朋友们早安，欢迎收听今天的科技早报。今天我们重点关注汽车智能化、机器人硬件及执行器生态，以及大模型控制与诊断领域的最新进展。让我们直奔主题。
+
+1. Xpeng accelerates robotics talent buildup, expects R&amp;D team to exceed 1,000 in 2027, report says（来源：CnEVPost）
+   应用分析：作为EPS研发工程师，我们的底层技术（如PMSM电机控制、FOC算法、减速机构和功能安全设计）与人形机器人关节执行器高度互通。车企向机器人领域的布局说明底层伺服控制人才极具溢出价值，我们可以密切关注车企内部转岗或机器人供应链硬件架构的机会，把汽车级的电机控制和NVH抑制经验迁移到机器人关节开发中。
+   https://cnevpost.com/2026/12/25/xpeng-accelerates-robotics-talent-buildup-rd-team-1000-2027/?ref=rss
+
+2. Diodes Expands into Semiconductor Testing with ElevATE, ST on GaN and SiC for 800-V AI Data Centers, Semi-Superjunction SiC Devices for Higher Efficiency: Power Electronics Week Insights（来源：Power Electronics News）
+   应用分析：在我们的EPS控制器功率级设计中，器件选型直接决定了逆变器的效率、开关损耗和热性能。随着汽车电气架构向更高电压演进，关注碳化硅和新型半超结器件的动态，有助于我们在未来更高功率密度的EPS和线控转向系统硬件设计中提前布局，评估其在成本、开关损耗和热管理上的优势。
+   https://www.powerelectronicsnews.com/diodes-expands-into-semiconductor-testing-with-elevate-st-on-gan-and-sic-for-800-v-ai-data-centers-semi-superjunction-sic-devices-for-higher-efficiency: Power Electronics Week Insights
+
+3. Why DC-Link Capacitor Film Is Becoming a Limit in SiC and GaN Converters（来源：Power Electronics News）
+   应用分析：虽然EPS系统通常工作在十二伏或四十八伏，但随着线控转向（Steer-by-Wire）和更高功率架构的发展，逆变器及母线支撑电容器的高温、高频纹波电流承受能力至关重要。了解母线电容薄膜的物理限制和新材料进展，对我们在控制器硬件抗纹波、高可靠性设计中有很好的参考意义。
+   https://www.powerelectronicsnews.com/why-dc-link-capacitor-film-is-becoming-a-limit-in-sic-and-gan-converters
+
+4. Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override（来源：arXiv cs.AI）
+   应用分析：在将AI或数据驱动方法引入控制系统（例如用神经网络观测器替代传统状态观测器）时，我们最担心的是模型在面对未见过的新上下文或异常边缘工况时产生“意义覆盖”或失控。这种隐状态诊断方法启发我们在开发基于深度学习的电机故障诊断或自适应控制算法时，设计内部状态的可观测性和鲁棒性监控手段。
+   https://arxiv.org/abs/2612.37899
+
+5. Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production（来源：arXiv cs.AI）
+   应用分析：我们在处理复杂的工程标定、多变量助力曲线优化或故障树诊断时，也可以借鉴这种“基于真实闭环反馈来定位系统内部各环节错误”的因果图思想。无论是车载控制软件的自动化测试，还是台架标定中异常工况的根因定位，这套方法论都具有极高的工程借鉴价值。
+   https://arxiv.org/abs/2612.38007
+
+6. BYD to hold vehicle intelligence event on December 27, teasing city-driving upgrade（来源：CnEVPost）
+   应用分析：智驾系统的快速普及和城市领航功能的下放，对底盘执行机构（特别是转向系统）提出了更高要求。线控转向和高带宽、低延迟的EPS系统是城市复杂智驾场景下横向控制的安全底座。我们需要关注整车智驾升级对转向系统在响应带宽、总线通讯及功能安全等级（ASIL D）上的新需求。
+   https://cnevpost.com/2026/12/25/byd-vehicle-intelligence-event-dec-27-2026/?ref=rss
+
+7. (Why) Are AI Models Dishonest?（来源：arXiv cs.AI）
+   应用分析：虽然这是一篇纯大模型层面的研究，但对我们在车载嵌入式系统中部署AI模型或复杂查表算法时的鲁棒性验证有警示意义。在面对外部压力（如传感器噪声、总线丢包、极端温度等边界条件）时，系统是否会输出看似合理但违背物理规律的错误控制指令，是我们做安全冗余和功能安全诊断时必须防范的风险。
+   https://arxiv.org/abs/2612.37876</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261226-am.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261226-am.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261226-am.mp3" length="1168848" type="audio/mpeg"/>
+      <pubDate>Fri, 25 Dec 2026 22:41:19 +0000</pubDate>
     </item>
   </channel>
 </rss>
