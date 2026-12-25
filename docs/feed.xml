@@ -13,47 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 24 Dec 2026 22:41:58 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 16:41:28 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晨报 · 研发工程师科技早报：聚焦汽车智能化、电机执行器与前沿AI控制</title>
-      <description>工程师朋友们早安，欢迎收听今天的科技早报。我是你们的技术分析师和主播。今天我们从海量资讯中，为你精选了七条最值得关注的前沿动态，涵盖汽车智能化、机器人关节与控制、以及大模型底层架构。结合我们的EPS产品研发与电机控制背景，让我们一起来看看这些技术能不能用、怎么用，以及值不值得投入。
-
-1. ORNL and BorgWarner develop a wireless excitation system for brushless, magnet-free motors（来源：Charged EVs）
-   应用分析：能不能用：可以作为下一代无稀土、低成本电机架构（如线控转向执行器或大功率驱动电机）的技术储备。怎么用：研究其无线能量传输与转子侧励磁控制的软硬件拓扑，评估在动态响应和空间限制下的可行性。值不值得投入：值得中长期关注，尤其在原材料成本波动风险高时，是极具潜力的降本增效路线。
-   https://chargedevs.com/newswire/ornl-and-borgwarner-develop-a-wireless-excitation-system-for-brushless-magnet-free-motors/
-
-2. DeFormer: Deformation Transformers with Contact-Aware Local Corrections for Full-Vehicle Crash Simulation（来源：arXiv cs.LG）
-   应用分析：能不能用：可以直接用于整车及转向系统刚度、碰撞安全特性的快速仿真评估。怎么用：将其引入到EPS系统及前舱碰撞下的结构变形联合仿真中，替代部分费时的有限元迭代。值不值得投入：值得，特别是当团队需要利用AI进行高效设计空间探索和虚拟标定时，这类能够处理接触和几何变形的模型非常实用。
-   https://arxiv.org/abs/2612.13879
-
-3. PKET: A Transformer with Photonic Kernel Self-Attention for Rotating Machinery Fault Diagnosis（来源：arXiv cs.LG）
-   应用分析：能不能用：其核心思想可用于EPS电机的在线故障诊断、转矩脉动异常检测及预测性维护。怎么用：将光子核注意力或类似的健壮特征提取方法迁移到电机电流、位置采样信号的时序分析中，提升在转速剧烈变化或噪声环境下的鲁棒性。值不值得投入：算法层面的思路值得借鉴，但需评估其在车载MCU或边缘计算硬件上的实时性与算力开销。
-   https://arxiv.org/abs/2612.13788
-
-4. Xpeng establishes Hong Kong R&amp;D center to expand global robotics and physical AI push（来源：CnEVPost）
-   应用分析：能不能用：作为宏观产业动态参考。怎么用：关注其在物理AI和机器人关节驱动、感知控制方面的技术开源或人才流动，寻找底层伺服控制技术在车机与机器人之间的复用点。值不值得投入：对于技术方向对齐很有价值，有助于明确车载执行器技术向机器人领域迁移的边界。
-   https://cnevpost.com/2026/12/10/xpeng-x-hk-rd-center-robotics-physical-ai/
-
-5. Black Forest Labs acquires mimic robotics（来源：The Robot Report）
-   应用分析：能不能用：不可直接应用于工程代码，但极具行业风向标意义。怎么用：关注其在机器人轻量化高响应执行器和灵巧手控制上的软硬件解法。值不值得投入：作为了解机器人领域伺服控制和力反馈技术演进的窗口，值得持续追踪。
-   https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/
-
-6. HZB uses EPR-on-a-Chip sensors to track lithium dendrite growth in anode-free cells（来源：Charged EVs）
-   应用分析：能不能用：虽针对电池枝晶，但其“芯片级内嵌状态观测与实时故障监测”的思路对高性能汽车电子安全设计有启发。怎么用：参考其在狭小空间内集成高灵敏度传感与底层嵌入式诊断的架构设计。值不值得投入：适合关注车载高压及储能系统状态监测的工程师作为前沿方案参考。
-   https://chargedevs.com/newswire/hzb-uses-epr-on-a-chip-sensors-to-track-lithium-dendrite-growth-in-anode-free-cells/
-
-7. Async Attention（来源：arXiv cs.LG）
-   应用分析：能不能用：不适用于车端实时嵌入式控制，但对云端大模型辅助代码生成、MATLAB模型自动生成验证平台及研发辅助工具链有重大提速价值。怎么用：在搭建内部AI辅助研发、模型批量仿真及标定后台时，可利用异步流水线架构优化大吞吐量任务。值不值得投入：负责研发基础设施和AI工具链的团队非常值得引入测试。
-   https://arxiv.org/abs/2612.13771</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261211-am.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261211-am.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261211-am.mp3" length="1223856" type="audio/mpeg"/>
-      <pubDate>Thu, 10 Dec 2026 22:41:23 +0000</pubDate>
-    </item>
     <item>
       <title>晚报 · 研发工程师科技早报：聚焦AI前沿、汽车智能化与机器人技术突破</title>
       <description>工程师朋友们，大家早上好！欢迎收听今天的科技早报。今天我们重点关注 AI 前沿、汽车智能化与机器人三大方向的最新进展，看看有哪些技术突破和工程落地机会值得我们投入精力。让我们马上开始。
@@ -1091,6 +1055,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261225-am.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261225-am.mp3" length="1531872" type="audio/mpeg"/>
       <pubDate>Thu, 24 Dec 2026 22:41:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>晚报 · 研发工程师科技早报：聚焦AI前沿、汽车智能化与机器人技术突破</title>
+      <description>各位研发工程师朋友们大家好，今天是十二月二十五号星期五。欢迎收听今天的科技早报。今天我们重点关注AI前沿、汽车智能化以及机器人三个方向的最新行业动态与技术进展。下面我们直接进入正题。
+
+1. Xpeng accelerates robotics talent buildup, expects R&amp;D team to exceed 1,000 in 2027, report says（来源：CnEVPost）
+   应用分析：作为从事EPS和电机控制的工程师，我们可以看到汽车底盘/动力总成的电机驱动与控制技术（如PMSM控制、逆变、功能安全）是机器人关节的绝对核心。如果考虑职业拓展或技术迁移，机器人关节伺服控制是一个绝佳的出口；在研发上，也可以借鉴车企的高可靠性供应链和量产经验来优化当前的高功率密度电机控制方案。
+   https://cnevpost.com/2026/12/25/xpeng-accelerates-robotics-talent-buildup-rd-team-1000-2027/?ref=rss
+
+2. Humanoid Robots Take a Step Back From Legs（来源：IEEE Spectrum）
+   应用分析：对我们而言，轮式或底盘移动机器人的转向与驱动架构（如驱动轮伺服、转向电机控制）与汽车底盘线控技术高度同源。在设计转向系统或进行底盘集成时，这种带有人形上装的轮式机器人架构可以为我们提供更务实的机电一体化设计参考，避免盲目追求纯足式的高难度控制，而专注于高效可靠的执行器落地。
+   https://spectrum.ieee.org/wheeled-humanoid-robot
+
+3. Vishay extends its automotive MLCC series to 3 kV for EV power electronics（来源：Charged EVs）
+   应用分析：在设计EPS控制器硬件（尤其是功率级和逆变桥、DC-link及电源稳压电路）时，面对高压电气架构的演进，我们需要关注高压车规级MLCC等关键元器件的选型与安规裕度，确保在严苛温度和电压波动下的可靠性，防止电容击穿失效。
+   https://chargedevs.com/newswire/vishay-extends-s-automotive-mlcc-series-to-3-kv-for-ev-power-electronics/
+
+4. Why DC-Link Capacitor Film Is Becoming a Limit in SiC and GaN Converters（来源：Power Electronics News）
+   应用分析：如果我们的控制器正尝试应用宽禁带半导体（如SiC）来提升逆变器开关频率和功率密度，母线电容的纹波电流承受能力和高频特性将成为关键瓶颈。这提示我们在硬件架构设计和逆变器转矩脉动抑制中，必须同步评估新型电容材料和高频母线设计，降低杂散电感。
+   https://www.powerelectronicsnews.com/why-dc-link-capacitor-film-is-becoming-a-limit-in-sic-and-gan-converters/
+
+5. NOVOSENSE LED Drivers Achieve ASIL B Functional Safety Certification（来源：Power Electronics News）
+   应用分析：对于涉及ISO 26262功能安全的EPS控制器设计，芯片级的功能安全认证（如ASIL B甚至ASIL D）是硬性门槛。我们在选择MCU、电源芯片或门驱动芯片时，必须严格审查其安全手册、失效模式及诊断覆盖率，这直接关系到系统降级策略的软硬件实现。
+   https://www.powerelectronicsnews.com/novosense-led-drivers-achieve-asil-b-functional-safety-certification/
+
+6. BYD to hold vehicle intelligence event on December 27, teasing city-driving upgrade（来源：CnEVPost）
+   应用分析：智驾系统向城市导航升级，意味着对车辆底盘执行机构（尤其是线控转向Steer-by-Wire、精准的路径跟踪与低延迟响应）提出了极高的闭环控制要求。我们在开发转向助力曲线、回正补偿及自动驾驶横向控制接口时，需要充分预留高频控制带宽与低延迟响应能力，以匹配高阶智驾的需求。
+   https://cnevpost.com/2026/12/25/byd-vehicle-intelligence-event-dec-27-2026/?ref=rss
+
+7. Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override（来源：arXiv cs.AI）
+   应用分析：虽然这是一篇AI基础研究，但其通过隐藏状态诊断和协变分析来追踪系统内部响应偏移的思路，对我们利用数据驱动或神经网络观测器来做EPS电机的参数辨识、温度漂移补偿以及状态异常检测有很好的方法论启发。我们可以借鉴这种监控内部状态漂移的思想来提升控制算法的鲁棒性。
+   https://arxiv.org/abs/2612.37899</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261226-pm.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261226-pm.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261226-pm.mp3" length="1427472" type="audio/mpeg"/>
+      <pubDate>Fri, 25 Dec 2026 16:41:28 +0000</pubDate>
     </item>
   </channel>
 </rss>
