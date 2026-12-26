@@ -13,47 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 26 Dec 2026 16:18:29 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 22:41:35 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晚报 · 研发工程师科技早报：聚焦AI前沿、汽车智能化与机器人执行器</title>
-      <description>各位研发工程师朋友们大家好，今天是十二月十二号，欢迎收听今天的科技早报。今天我们重点精选了人工智能前沿、汽车智能化与底盘电动化，以及机器人与具身智能领域的七条重磅资讯。特别是多项突破性的控制、仿真与硬件架构进展，与我们日常从事的电机控制、系统架构和功能安全研发息息相关。接下来让我们逐一深入剖析。
-
-1. VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation（来源：arXiv cs.AI）
-   应用分析：在进行汽车电子控制器的底层逻辑设计或FPGA加速单元开发时，可以尝试使用这类基于综合工具闭环反馈的方法来微调本地私有代码大模型，从而提高生成的Verilog或VHDL代码的综合通过率，减少人工排查语法和非可综合语法的重复劳动。
-   https://arxiv.org/abs/2612.15841
-
-2. OpenAI says GPT-6.3 Astra now natively understands video and audio（来源：The Verge）
-   应用分析：在转向系统台架测试或整车NVH异响排查时，未来我们可以把电流、转矩采样波形和麦克风音频直接输入给具备原生多模态能力的模型，让它直接从时序波形中“听”出电机抖动或“看”出电流谐波异常，辅助进行预测性维护和故障诊断。
-   https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra
-
-3. BYD deploys sodium-ion batteries on Qingdao Port AGV in commercialization push（来源：CnEVPost）
-   应用分析：如果我们在做底盘线控转向或辅助电源系统的后备冗余供电设计时，钠离子电池的高低温特性和低成本方案可以作为传统12V/48V铅酸或磷酸铁锂电池的有力补充方案，尤其是在极端温度环境下的EPS系统冗余供电上值得评估。
-   https://cnevpost.com/2026/12/11/byd-deploys-sodium-ion-batteries-qingdao-port-agv/
-
-4. Xtrac, Helix, New Eagle and Zoerkler combine to form electric drive group Primacy Systems（来源：Charged EVs）
-   应用分析：对于从事底盘和转向集成的工程师来说，这类传动与电机集成集团的出现意味着未来底盘域控与电驱电机的协同开发接口将更加标准化，有助于我们在推进P-EPS、R-EPS以及线控转向系统集成时获取更成熟的模块化方案。
-   https://chargedevs.com/newswire/xtrac-helix-new-eagle-and-zoerkler-combine-to-form-electric-drive-group-primacy-systems/
-
-5. A Kresling Origami Locomotor with Adaptive Control for Granular Terrain Mobility（来源：arXiv cs.RO）
-   应用分析：这种通过改变机械结构顺应性（Compliance）和弹性能量存储来优化控制性能的思路，可以直接借鉴到汽车EPS的阻尼、回正和摩擦补偿手感调校中，特别是在非结构化路面和打滑工况下的路感还原策略上。
-   https://arxiv.org/abs/2612.15687
-
-6. OnCue: Reusing a Humanoid Whole-Body Policy for Precision Manipulation（来源：arXiv cs.RO）
-   应用分析：当我们面对线控转向系统中的冗余控制通道、或者是将整车底盘动力学控制与转向助力策略叠加时，OnCue提出的通过因果响应模型在软件层面消除指令耦合、不破坏底层基础控制的方法极具参考价值，可用于解决控制器软硬件降级和多模态控制指令冲突。
-   https://arxiv.org/abs/2612.16075
-
-7. When Does Tracking Error Matter in UMI? An Empirical Study of Pose Noise and Manipulation Performance（来源：arXiv cs.RO）
-   应用分析：在我们在进行EPS电机的无传感器控制算法、转子位置估计观测器验证，或是利用数据驱动/机器学习方法来优化电机控制策略时，必须高度重视采样噪声与速度相关误差对辨识结果的影响，这提醒我们在硬件采样级必须做好滤波与噪声抑制。
-   https://arxiv.org/abs/2612.16040</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261212-pm.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261212-pm.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261212-pm.mp3" length="1157472" type="audio/mpeg"/>
-      <pubDate>Sat, 12 Dec 2026 01:50:20 +0000</pubDate>
-    </item>
     <item>
       <title>晨报 · 研发工程师科技早报：物理AI数据瓶颈、SiC功率器件演进与车载电驱动集团重组</title>
       <description>工程师朋友们早上好，欢迎收听今天的科技早报。今天我们重点关注物理人工智能的数据挑战、车载功率半导体与电驱动系统的最新动态，以及前沿控制和自动化领域的工程进展。让我们直奔主题。
@@ -1091,6 +1055,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261227-pm.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261227-pm.mp3" length="1206864" type="audio/mpeg"/>
       <pubDate>Sat, 26 Dec 2026 16:18:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>晨报 · 研发工程师科技早报：聚焦汽车电子、电机控制与AI前沿交叉</title>
+      <description>工程师朋友们早上好，欢迎收听今天的科技早报。我是你们的技术分析师。今天我们重点关注汽车电子、电机控制与硬件、以及AI前沿交叉领域的最新进展。废话不多说，让我们直接切入今天的核心资讯与硬核分析。
+
+1. EPC begins mass production of 100 V EPC2375 GaN FET for motor drives and DC-DC converters（来源：Charged EVs）
+   应用分析：能不能用、怎么用、值不值得投入？完全值得在下一代低压（如48V或传统12V升级架构）辅助电机或高频DC-DC设计中评估。由于GaN具备极低的导通电阻和开关损耗，可以尝试将其引入到更高开关频率的FOC逆变器中，以抑制电流纹波、减小转矩脉动，同时优化控制器NVH表现。但在导入时需格外注意其封装散热、EMI（电磁干扰）抑制以及ISO 26262功能安全下的瞬态过压保护设计。
+   https://chargedevs.com/newswire/epc-begins-mass-production-of-100-v-epc2375-gan-fet-for-motor-drives-and-dc-dc-converters/
+
+2. Nio Firefly reaches 110,000th delivery, just 29 days after hitting 100,000（来源：CnEVPost）
+   应用分析：能不能用、怎么用、值不值得投入？作为EPS研发人员，我们应关注这类高性价比车型的供应链降本与量产稳定性经验。在面对大规模量产交付时，软件标定的一致性、无传感器控制算法对不同批次电机参数离散的鲁棒性，是保障底盘质感和避免售后故障的关键。这提示我们在日常研发中要加强基于模型的自动化标定和鲁棒性验证。
+   https://cnevpost.com/2026/12/26/nio-firefly-110000th-delivery/?ref=rss
+
+3. BYD opens 3,000th highway flash-charging station in China, plans 3,000 more in 2027（来源：CnEVPost）
+   应用分析：能不能用、怎么用、值不值得投入？虽然这属于基建侧，但它直接映射了整车架构的发展方向。高压快充平台普及后，整车电磁环境（EMI）会变得更加恶劣。EPS作为紧邻底盘高压线束的敏感电子部件，我们在做控制器硬件和软件滤波设计时，必须提高对共模干扰和瞬态浪涌的抵御能力，确保功能安全（ISO 26262）不会因高压环境而触发误诊断或降级。
+   https://cnevpost.com/2026/12/26/byd-opens-3000th-highway-flash-charging-station-china/?ref=rss
+
+4. Nio's semi-solid-state battery supplier WeLion completes nearly $300 million pre-IPO financing（来源：CnEVPost）
+   应用分析：能不能用、怎么用、值不值得投入？电池技术的升级会直接改变整车的轴荷分配、簧下质量及质心位置。对于转向系统调校而言，电池包重量和刚度的变化会反向影响回正特性、路感还原以及摩擦补偿的标定参数。研发团队需要提前在Simulink中建立更精准的整车动力学与EPS联合仿真模型，提前预测不同电池配置下的手感差异，缩短整车标定周期。
+   https://cnevpost.com/2026/12/26/welion-completed-pre-IPO-financing/?ref=rss
+
+5. MateriAl: A virtual characterization engineer for short fiber-reinforced composites（来源：arXiv cs.AI）
+   应用分析：能不能用、怎么用、值不值得投入：高度值得关注！在EPS控制器的外壳、支架设计，或者电机定子灌封、碳纤维增强复合材料等轻量化、高强度机械结构设计中，材料参数识别和多物理场仿真往往耗时耗力。我们可以借鉴这种“本地大模型调度物理仿真工具”的思路，尝试在本地私有化部署轻量模型，用来辅助进行材料参数的反演和结构优化的参数推荐，既安全又能大幅提高研发效率。
+   https://arxiv.org/abs/2612.39837
+
+6. Quantized Tensor-Train Compressed Neural Operators for 3D Extended-Magnetohydrodynamics Simulation（来源：arXiv cs.LG）
+   应用分析：能不能用、怎么用、值不值得投入：非常对口！在进行永磁同步电机（PMSM）的电磁场、温度场联合仿真，或者利用神经网络观测器来做电机的非线性状态估计、转矩脉动与温漂补偿时，传统深度学习模型常常因为参数量大而难以在嵌入式MCU或快速仿真台架中落地。利用QTT这类张量压缩方法，可以有效压缩神经网络模型或状态观测器的体积，为未来将AI/数据驱动算法植入实时控制器或进行高效硬件在环（HIL）仿真提供了一条切实可行的降本增效路径。
+   https://arxiv.org/abs/2612.39875
+
+7. Frontier AI arrives in laptop-sized open models approximately 11 months later（来源：Hacker News）
+   应用分析：能不能用、怎么用、值不值得投入：值得战略投入。这意味着在不久的将来，我们在本地离线工作站甚至车载域控制器上，部署具备强推理能力的本地开源AI模型将完全可行。我们可以着手探索将这类开源模型本地化，用于解析复杂的工程需求文档、自动生成或审查MATLAB/Simulink代码框架、以及加速嵌入式C代码的静态缺陷排查，真正实现研发全流程的智能化升级。
+   https://epoch.ai/data-insights/laptop-open-models-eci-gap</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261227-am.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261227-am.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261227-am.mp3" length="2133648" type="audio/mpeg"/>
+      <pubDate>Sat, 26 Dec 2026 22:41:35 +0000</pubDate>
     </item>
   </channel>
 </rss>
