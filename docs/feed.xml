@@ -13,47 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 26 Dec 2026 22:41:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 16:22:40 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晨报 · 研发工程师科技早报：物理AI数据瓶颈、SiC功率器件演进与车载电驱动集团重组</title>
-      <description>工程师朋友们早上好，欢迎收听今天的科技早报。今天我们重点关注物理人工智能的数据挑战、车载功率半导体与电驱动系统的最新动态，以及前沿控制和自动化领域的工程进展。让我们直奔主题。
-
-1. The hidden data problem holding back physical AI（来源：The Robot Report）
-   应用分析：可以用。在收集EPS台架测试和整车运行的FOC电流、位置、转矩等高频时序数据时，必须提前搭建好结构化的数据管理与清洗基础设施，不能盲目堆砌数据量，而应关注特征提取和数据质量，为后续的AI算法标定和异常检测打好基础。
-   https://www.therobotreport.com/the-hidden-data-problem-holding-back physical-ai/
-
-2. Boosting Short-Circuit Robustness in GaN GIT HEMTs, Onsemi EliteSiC M4 Shifts to Trench SiC MOSFETs, QSPICE Course Episode 21: Power Electronics Week Insights（来源：Power Electronics News）
-   应用分析：值得关注。在进行EPS控制器硬件设计和功率器件选型时，需跟进安森美等厂商在沟槽型碳化硅器件上的热性能与短路耐受时间（Short-Circuit Withstand Time）进展，这对于提升系统在ISO 26262功能安全下的硬件诊断与降级保护能力至关重要。
-   https://www.powerelectronicsnews.com/boosting-short-circuit-robustness-in-gan-git-hemts-onsemi-elitesic-m4-shifts-to-trench-sic-mosfets-qspice-course-episode-21-power-electronics-week-insights/
-
-3. Xtrac, Helix, New Eagle and Zoerkler combine to form electric drive group Primacy Systems（来源：Charged EVs）
-   应用分析：可作为行业架构演进的参考。我们在做EPS系统架构设计，尤其是向线控转向演进时，也需要具备这种从电机、减速机构（如齿轮箱/滚珠丝杠）到ECU软硬件的全栈协同思维，关注产业链上下游的深度整合能力。
-   https://chargedevs.com/newswire/xtrac-helix-new-eagle-and-zoerkler-combine-to-form-electric-drive-group-primacy-systems/
-
-4. BNEF survey finds battery pack prices rose 5% in 2026, to $117/kWh（来源：Charged EVs）
-   应用分析：务实评估：成本压力将直接压到零部件研发端。我们在进行PMSM永磁同步电机选型和控制器BOM成本优化时，必须在转矩密度、性能指标与物料成本之间做更严格的平衡，寻找高性价比的国产芯片与磁材替代方案。
-   https://chargedevs.com/newswire/bnef-survey-finds-battery-pack-prices-rose-5-in-2026-to-117-kwh/
-
-5. Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip（来源：EE Times）
-   应用分析：在评估EPS逆变桥功率器件供应商时，应重点考察其晶圆制造和垂直整合能力，以确保车载环境下功率器件的批产一致性、热稳定性及抗老化能力，降低系统失效风险。
-   https://www.eetimes.com/wolfspeed-ceo-robert-feurle-on-the-power-of-vertical-integration-from-crystal-to-chip/
-
-6. Zoox co-founder’s newest project is a shape-shifting delivery robot（来源：TechCrunch）
-   应用分析：值得关注其底盘执行器和转向架构设计。机器人和特种车辆对紧凑型、高可靠性转向及驱动关节的需求，可以为我们未来探索线控转向的冗余执行器方案提供很好的跨界参考。
-   https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/
-
-7. Researchers derailed AI cyberattacks with video games（来源：The Verge）
-   应用分析：虽然属于安全攻防领域，但其背后的“干扰对抗与状态干扰”思路，对于研究自动驾驶和线控转向系统中，如何防止外部异常信号或总线指令对底层FOC控制环造成恶意干扰，具有一定的启发和警示作用。
-   https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261213-am.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261213-am.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261213-am.mp3" length="1248336" type="audio/mpeg"/>
-      <pubDate>Sat, 12 Dec 2026 22:41:20 +0000</pubDate>
-    </item>
     <item>
       <title>晚报 · 汽车与机器人工程师早报：聚焦物理AI数据瓶颈、碳化硅垂直整合与自动驾驶演进</title>
       <description>大家好，欢迎收听今天的科技早报与技术分析。我是你们的主播。今天我们聚焦AI前沿、汽车智能化和机器人这三个方向，精选了七条重磅资讯，结合我们电动助力转向和电机控制的工程背景，来看看这些前沿动态将如何影响我们的日常研发。让我们马上开始。
@@ -1091,6 +1055,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261227-am.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261227-am.mp3" length="2133648" type="audio/mpeg"/>
       <pubDate>Sat, 26 Dec 2026 22:41:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>晚报 · 汽车与嵌入式前沿早报：聚焦氮化镓功率器件、AI端侧大模型与智驾下沉</title>
+      <description>各位研发工程师朋友们大家早上好，欢迎收听今天的科技早报与技术分析。我是你们的主播。今天我们重点关注汽车智能化、前沿AI以及底层软硬件的最新进展。特别是面向电机控制和功率器件的硬核技术动态，对于我们做转向系统和伺服驱动研发的工程师来说，有很多非常务实的新参考。接下来，让我们进入今天的详细内容。
+
+1. EPC begins mass production of 100 V EPC2375 GaN FET for motor drives and DC-DC converters（来源：Charged EVs）
+   应用分析：能不能用：完全可以用在48伏低压架构下的电机驱动逆变器或DC-DC转换中。怎么用：在进行下一代高功率密度P-EPS、DP-EPS或R-EPS控制器硬件设计时，可以评估这款100伏氮化镓FET在FOC逆变桥中的表现，利用其零反向恢复电荷的特性来优化死区时间和电流纹波。值不值得投入：非常值得硬件工程师和功率驱动团队跟进评估，能显著改善电机控制的开关噪声与效率。
+   https://chargedevs.com/newswire/epc-begins-mass-production-of-100-v-epc2375-gan-fet-for-motor-drives-and-dc-dc-converters/
+
+2. Frontier AI arrives in laptop-sized open models approximately 11 months later（来源：Hacker News）
+   应用分析：能不能用：可以用来在本地工作站或车载边缘计算板卡上部署轻量级AI模型。怎么用：结合MATLAB/Simulink和嵌入式C开发，我们可以尝试把一些经过蒸馏的轻量模型用于EPS的异常检测、故障诊断或摩擦补偿参数的离线智能寻优。值不值得投入：值得算法团队部分投入，探索AI辅助控制标定，但目前不能直接介入核心实时安全控制环路。
+   https://epoch.ai/data-insights/laptop-open-models-eci-gap
+
+3. BYD brings Tesla FSD-like city navigation to budget models like Seagull, covering 3 million users in China（来源：CnEVPost）
+   应用分析：能不能用：作为行业趋势必须高度关注。怎么用：高级智驾下沉意味着底盘执行器必须具备更精准的转矩响应、更低的转矩脉动以及符合ISO 26262 ASIL D的高功能安全冗余。我们在设计面向高阶智驾的DP-EPS和R-EPS时，需要将软件的容错能力和快速响应能力作为核心指标来抓。值不值得投入：这是底盘研发团队必须全力投入的方向，决定了产品能否匹配车企智驾平权的步伐。
+   https://cnevpost.com/2026/12/27/byd-brings-tesla-fsd-like-city-navigation-to-budget-models/?ref=rss
+
+4. Power-Hungry Data Centers Welcome Analog Chips in 2027（来源：IEEE Spectrum）
+   应用分析：能不能用：短期内在车载MCU上直接使用模拟AI芯片尚不成熟，但其硬件架构思路值得参考。怎么用：关注模拟计算在传感器融合、高速电流采样信号处理等前端电路中的潜在应用。值不值得投入：目前保持技术追踪即可，暂不作为工程重点投入。
+   https://spectrum.ieee.org/analog-ai-chips
+
+5. BYD to increase stake in Horizon Robotics, deepening smart driving and embodied AI ties（来源：CnEVPost）
+   应用分析：能不能用：作为行业宏观背景理解。怎么用：关注智驾芯片厂商在跨界到具身智能（如人形机器人关节伺服）时的软硬件复用性，特别是电机控制IP和功能安全架构的共通点。值不值得投入：不需要直接投入资本，但要关注技术生态对我们底层软硬件架构选型的影响。
+   https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties/?ref=rss
+
+6. Xiaomi's updated SU7 Ultra to arrive in Q2 2027 amid intensifying performance EV rivalry（来源：CnEVPost）
+   应用分析：能不能用：作为标杆车型的性能指标参考。怎么用：在高性能车的转向手感调校中，需要针对三电极端的动力输出和高抓地力轮胎，优化助力曲线、阻尼补偿及回正特性，确保高速和赛道工况下的路感还原与稳定性。值不值得投入：研发高端车型转向系统的团队需要重点对标此类车型的动态性能指标。
+   https://cnevpost.com/2026/12/27/xiaomi-updated-su7-ultra-to-q2-2027/?ref=rss
+
+7. Japan's word of the year is 'gyurareru', a term for losing your job to AI（来源：Hacker News）
+   应用分析：能不能用：不涉及具体工程代码。怎么用：将精力聚焦在AI无法轻易替代的硬核工程领域——如复杂的电机控制算法调校、故障诊断、功能安全设计以及台架与整车实车标定。值不值得投入：全力投入提升自身在汽车底盘控制与嵌入式系统领域的深度专业能力。
+   https://www.nippon.com/en/articles/-/58275</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261228-pm.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261228-pm.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261228-pm.mp3" length="2382192" type="audio/mpeg"/>
+      <pubDate>Sun, 27 Dec 2026 16:22:40 +0000</pubDate>
     </item>
   </channel>
 </rss>
