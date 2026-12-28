@@ -13,47 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 28 Dec 2026 19:22:06 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 22:41:29 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晚报 · 科技早报：Rivian 自动驾驶进展与 AI 安全前沿观察</title>
-      <description>工程师朋友们早安，欢迎收听今天的科技早报。今天我们重点关注汽车智能化与人工智能领域的最新进展，包括 Rivian 在自动驾驶与 Robotaxi 上的布局，以及 Anthropic 关于 AI 安全的用户诉求等核心资讯。接下来让我们进入详细内容。
-
-1. TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off（来源：TechCrunch）
-   应用分析：对于 EPS 和线控转向研发，Rivian 的智驾落地验证了高阶自动驾驶对转向系统低延迟、高可靠执行冗余的刚性需求。我们在推进系统架构设计和功能安全冗余方案时，应密切关注头部车企在软硬件解耦和底盘域控集成上的落地节奏。
-   https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/
-
-2. Can Rivian’s adventurous spirit survive the robotaxi era?（来源：TechCrunch）
-   应用分析：Robotaxi 架构（如其涉及的自动驾驶车型 D2）对底盘转向执行机构的连续工作寿命和故障降级能力要求极高。这提醒我们在进行 PMSM 电机控制策略、转矩脉动抑制以及热管理设计时，必须将高强度、长周期的商用场景作为边界条件纳入考量。
-   https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/
-
-3. Claude users’ biggest request is AI safety（来源：TechCrunch）
-   应用分析：虽然这是一条软件与 AI 安全的资讯，但 AI 技术未来若向底盘控制、自动标定或预测性维护渗透，功能安全与可靠性验证将是决定其能否上车的第一红线。我们在探索用数据驱动或 AI 方法优化控制策略时，必须建立严格的安全边界与故障诊断降级机制。
-   https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/
-
-4. Researchers found that video games like Tetris can hinder AI cyberattacks（来源：TechCrunch）
-   应用分析：纯理论或有趣的安全实验，对底盘控制和嵌入式系统无直接应用价值，暂不投入精力。
-   https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/
-
-5. Researchers derailed AI cyberattacks with video games（来源：TechCrunch）
-   应用分析：属于网络安全与 AI 智能体层面的研究，与底层电机控制、FOC、EPS 硬件及嵌入式软件开发无直接关联，跳过不看。
-   https://techcrunch.com/2026/12/12/researchers-derailed-ai-cyberattacks-with-video-games
-
-6. Boox’s Picco takes the tiny e-reader crown（来源：TechCrunch）
-   应用分析：与汽车底层控制、电机及嵌入式研发无关，无需关注。
-   https://techcrunch.com/2026/12/13/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on
-
-7. Why I’m returning the hottest cameras of the year（来源：TechCrunch）
-   应用分析：属于消费电子和日常科技生活范畴，对我们的专业研发工作没有参考价值。
-   https://techcrunch.com/2026/12/13/techcrunch-middle-tech-crunch-middle-tech-crunch-middle-tech-crunch-middle/</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261214-pm.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261214-pm.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261214-pm.mp3" length="744336" type="audio/mpeg"/>
-      <pubDate>Mon, 14 Dec 2026 00:03:17 +0000</pubDate>
-    </item>
     <item>
       <title>晨报 · 聚焦汽车电子、电机控制与前沿 AI：研发工程师的硬核技术早报</title>
       <description>你好，我是你的技术分析师。今天是星期一，我们继续从全球前沿技术源头，为你精选最具工程价值和实操意义的硬核资讯。今天的重点涵盖汽车智能化与电动化、机器人底层控制，以及物理系统建模与 AI 结合的最新进展。作为身处一线的研发工程师，让我们直奔主题，看看这些新技术能不能用、怎么用、值不值得投入。
@@ -1091,6 +1055,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261229-pm.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261229-pm.mp3" length="1113696" type="audio/mpeg"/>
       <pubDate>Mon, 28 Dec 2026 19:22:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>晨报 · 科技早报：脑机结合与类脑计算迎来消费落地，车端控制与功率器件持续演进</title>
+      <description>各位研发工程师朋友们大家早上好，今天是二零二六年十二月二十九号，星期一。欢迎收听今天的科技早报，我是你们的主播兼技术分析师。今天为您精选了七条覆盖人工智能、汽车智能化与机器人及底层核心技术的硬核科技资讯。让我们来看看今天都有哪些值得关注的技术突破。
+
+1. Brain-Like Computing Is Coming to Consumers in Consumers in 2027（来源：IEEE Spectrum）
+   应用分析：对于我们做EPS电机控制和状态观测器开发来说，类脑芯片的脉冲神经网络处理架构在处理转矩脉动、振动信号和无传感器位置观测时，能够提供极低的延迟和功耗。虽然目前直接替换车规MCU为时尚早，但可以关注其在台架测试中进行实时异常检测和振动数据多模态分类的预研价值。
+   https://spectrum.ieee.org/neuromorphic-gadgets
+
+2. Mitsubishi Chemical and Japan Steel Works develop 6-inch GaN substrates for power devices（来源：Charged EVs）
+   应用分析：在我们的高级EPS（如线控转向Steer-by-Wire）和重载商用车转向执行器设计中，逆变器功率级对开关频率、热损耗和功率密度的要求极高。六英寸GaN衬底的成熟将进一步降低宽禁带半导体的成本并推动其在汽车功率级中的普及，值得我们在软硬件架构设计中提前评估其对FOC控制开关频率和dv/dtEMI抑制的影响。
+   https://chargedevs.com/newswire/mitsubishi-chemical-and-japan-steel-works-develop-6-inch-gan-substrates-for-power-devices
+
+3. Optimizing Power Density and Robustness in a Flying Capacitor Multi-level Converter（来源：Power Electronics News）
+   应用分析：在EPS电机驱动中，降低输出转矩纹波和减小控制器体积是核心痛点。多电平拓扑能有效降低相电压谐波，对减小永磁同步电机的转矩脉动和电磁噪声（NVH）非常有帮助。我们可以将这种三明治布局和主动平衡设计思路借鉴到我们高性能P-EPS或R-EPS的逆变器硬件原型设计中。
+   https://www.powerelectronicsnews.com/optimizing-power-density-and-robustness-in-a-flying-capacitor-multi-level-converter
+
+4. Nio rolls out latest vehicle system updates, bringing NWM 3.0 to over 800,000 users（来源：CnEVPost）
+   应用分析：转向系统作为底盘域的核心执行机构，对端到端的控制延迟和响应带宽极其敏感。百分之五十四的延迟降低对提升线控转向的手感还原和闭环带宽有着决定性作用。我们在设计助力策略、阻尼及回正补偿时，也需要对标这种极致的低延迟指标，优化控制器内部的采样、计算与PWM输出流水线。
+   https://cnevpost.com/2026/12/28/nio-system-updates-nwm-3-0/
+
+5. Xpeng announces new external supply partnership for chip unit following spin-off report（来源：CnEVPost）
+   应用分析：对于我们从事线控转向研发的工程师来说，L4级别自动驾驶对底盘执行器的功能安全和冗余度提出了极高要求。图灵芯片及相关域控制器的生态扩展，意味着我们需要确保EPS控制器在接口协议、总线通讯及双向安全冗余上，能够无缝对接主流的L4智驾域控平台。
+   https://cnevpost.com/2026/12/28/xpeng-external-supply-partnership-chip-unit/
+
+6. Former Li Auto smart driving chief joins robo-van maker Neolix as tech partner（来源：CnEVPost）
+   应用分析：无人物流车对转向执行机构的连续工作寿命、免维护性能和故障降级能力要求极高。新石器推进百万台量产的工程经验，可以为我们评估商用车及特殊场景下的DP-EPS、R-EPS耐久性以及冗余切换逻辑提供宝贵的工程对标参考。
+   https://cnevpost.com/2026/12/28/former-li-auto-smart-driving-chief-joins-neolix/
+
+7. Renesas Acquires Aras to Connect Design and Manufacturing Data（来源：Power Electronics News）
+   应用分析：我们在进行EPS控制器软硬件研发和功能安全开发时，需要严格遵循ISO 26262标准，对需求、设计、代码和测试进行全链路追溯。瑞萨这类上游芯片与工具链巨头在数据打通上的动作，未来将直接影响我们在嵌入式开发工具链中进行模型化设计、代码自动生成以及HIL测试时的数据一致性管理。
+   https://www.powerelectronicsnews.com/renesas-acquires-aras-to-connect-design-and-manufacturing-data/</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261229-am.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261229-am.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261229-am.mp3" length="1872864" type="audio/mpeg"/>
+      <pubDate>Mon, 28 Dec 2026 22:41:29 +0000</pubDate>
     </item>
   </channel>
 </rss>
