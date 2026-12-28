@@ -13,47 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 27 Dec 2026 22:41:44 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 19:22:06 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晨报 · 研发工程师的科技早报：聚焦AI、汽车智能化与前沿动向</title>
-      <description>工程师朋友们早上好，欢迎收听今天的科技早报。今天我们精选了多条涵盖前沿人工智能、自动驾驶与汽车智能化落地的重磅资讯，让我们一起来看看它们会如何影响我们的技术研发与工程实践。
-
-1. Rivian’s big autonomy bet is starting to pay off（来源：TechCrunch）
-   应用分析：对于正在从事底盘系统与线控转向（Steer-by-Wire）研发的我们来说，整车智驾系统的演进直接拉动了对底层执行器响应速度、功能安全等级以及总线通讯带宽的更高要求。我们在做无传感器控制、冗余架构以及转矩脉动抑制时，需要时刻对标这种整车级的架构升级，确保底盘执行机构能够完美匹配高阶自动驾驶的控制需求。
-   https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/
-
-2. Can Rivian’s adventurous spirit survive the robotaxi era?（来源：TechCrunch）
-   应用分析：Robotaxi 架构重度依赖冗余线控转向。我们可以重点关注这类商业化车型在转向系统设计上的冗余配置方案、故障诊断与降级策略，这与我们当前攻关的线控转向冗余架构、功能安全（ISO 26262）设计方向高度一致，是非常有价值的工程对标案例。
-   https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/
-
-3. Claude users’ biggest request is AI safety（来源：TechCrunch）
-   应用分析：在我们将 AI、数据驱动方法或复杂控制算法引入汽车电子和电机控制系统时，安全性与可解释性是最大的痛点。我们需要借鉴这种对安全边界和形式化验证的极致追求，确保任何引入的智能化控制算法（如神经网络观测器或自适应策略）都有严格的降级和安全保护机制。
-   https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/
-
-4. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers（来源：TechCrunch）
-   应用分析：在当前车企追求快速迭代、智驾功能大跃进的背景下，作为底层研发工程师，我们必须坚持工程底线，严格把控功能安全、台架测试以及整车标定的每一个验证环节，不能因为进度压力而放松对电机控制和转向系统鲁棒性的测试。
-   https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
-
-5. Researchers derailed AI cyberattacks with video games（来源：The Verge）
-   应用分析：虽然这是一则网络安全领域的新闻，但其背后的异常注入和鲁棒性测试思想可以迁移到我们的控制系统验证中。在对电机控制算法进行抗干扰、鲁棒性测试以及故障诊断与异常检测时，我们也可以主动设计一些极端、非线性的扰动模型（类似这种逻辑陷阱），来测试我们的观测器和控制策略在恶劣环境下的自愈和抗干扰能力。
-   https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
-
-6. OpenAI reportedly sees major revenue slowdown（来源：TechCrunch）
-   应用分析：对我们而言，这意味着在车企内部推动 AI 技术（如用 AI 辅助标定、自动生成控制代码、或者数据驱动的故障预测）时，高层会更加看重实际的降本增效和可落地性，而不是概念。我们需要把精力集中在那些能实实在在提升标定效率、解决电机转矩脉动或优化NVH的务实项目上。
-   https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown
-
-7. OpenAI’s new water and power numbers are missing the big picture（来源：TechCrunch）
-   应用分析：当我们在设计车规级域控、电机控制器（MCU 及功率级）时，功耗、散热与能效比同样是核心指标。我们在硬件选型和软件调度上，必须充分考虑热效应和能效限制，这与当前大模型基础设施面临的能耗挑战在底层工程思维上是完全一致的。
-   https://techcrunch.com/2026/12/12/openai-chatgpt-water-electricity-disclosures</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261214-am.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261214-am.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261214-am.mp3" length="1178496" type="audio/mpeg"/>
-      <pubDate>Sun, 13 Dec 2026 22:42:00 +0000</pubDate>
-    </item>
     <item>
       <title>晚报 · 科技早报：Rivian 自动驾驶进展与 AI 安全前沿观察</title>
       <description>工程师朋友们早安，欢迎收听今天的科技早报。今天我们重点关注汽车智能化与人工智能领域的最新进展，包括 Rivian 在自动驾驶与 Robotaxi 上的布局，以及 Anthropic 关于 AI 安全的用户诉求等核心资讯。接下来让我们进入详细内容。
@@ -1091,6 +1055,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261228-am.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261228-am.mp3" length="1319760" type="audio/mpeg"/>
       <pubDate>Sun, 27 Dec 2026 22:41:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>晚报 · 研发工程师科技早报：聚焦芯片材料、功率器件、智能驾驶与边缘AI</title>
+      <description>各位工程师朋友们大家好，欢迎收听今天的科技早报。我是你们的技术分析师。今天我们重点关注汽车电子、功率半导体、车载系统升级以及边缘AI等前沿动态。接下来让我们直奔技术干货。
+
+1. Mitsubishi Chemical and Japan Steel Works develop 6-inch GaN substrates for power devices（来源：Charged EVs）
+   应用分析：对于我们开发高端EPS或线控转向控制器而言，功率级器件如果能用上更高性能、更大尺寸的氮化镓或碳化硅模块，将有助于进一步提高开关频率、减小控制器体积、降低开关损耗。我们需要密切关注这类宽禁带半导体衬底量产后的成本下降曲线，评估其在车载电机驱动逆变桥中替代传统硅基或早期窄幅衬底器件的可行性。
+   https://chargedevs.com/newswire/mitsubishi-chemical-and-japan-steel-works-develop-6-inch-gan-substrates-for-power-devices/
+
+2. Optimizing Power Density and Robustness in a Flying Capacitor Multi-level Converter（来源：Power Electronics News）
+   应用分析：在高性能永磁同步电机驱动和高级转向系统中，提高功率密度和降低转矩脉动、降低高频开关噪声是核心痛点。这种多电平拓扑和低压氮化镓开关的结合方案，能有效改善输出电压波形，减少高次谐波引起的电机转矩纹波和NVH问题。值得在Simulink中搭建其电路模型，评估其在主动平衡控制和软硬件实现上的复杂度与性价比。
+   https://www.powerelectronicsnews.com/optimizing-power-density-and-robustness-in-a-flying-capacitor-multi-level-converter/
+
+3. Brain-Like Computing Is Coming to Consumers in 2027（来源：IEEE Spectrum）
+   应用分析：类脑芯片的核心优势在于低功耗和对复杂时序、高维传感信号的实时处理。对于汽车底盘域控、尤其是需要极低延迟的无传感器控制观测器或状态估计任务，类脑或类神经形态计算未来可能提供一种非传统算力支撑。虽然短期内无法直接替换现有车载MCU，但可以关注其在边缘端实现复杂模型预测控制或非线性状态估计的潜力。
+   https://spectrum.ieee.org/neuromorphic-gadgets
+
+4. Nio rolls out latest vehicle system updates, bringing NWM 3.0 to over 800,000 users（来源：CnEVPost）
+   应用分析：延迟降低百分之五十四意味着底盘各执行机构（如转向、制动、悬架）与上层智驾域控的交互更加实时顺畅。这对于我们在做线控转向或者高阶助力策略时具有参考价值——整车级通信协议的优化与软硬件解耦能显著提升手感调校的响应速度和拟真度。我们可以对标这种低延迟架构，优化内部控制环路的报文周期。
+   https://cnevpost.com/2026/12/28/nio-system-updates-nwm-3-0/?ref=rss
+
+5. Former Li Auto smart driving chief joins robo-van maker Neolix as tech partner（来源：CnEVPost）
+   应用分析：无人配送车和末端机器人高度依赖高可靠性的底盘转向与线控驱动执行器。这类具身智能载体对执行机构的耐久性、冗余设计以及低成本有着极高要求。我们可以将车载EPS技术向这类机器人执行器做技术迁移和方案拓展，寻找新的业务增长点。
+   https://cnevpost.com/2026/12/28/former-li-auto-smart-driving-chief-joins-neolix/?ref=rss
+
+6. Xpeng announces new external supply partnership for chip unit following spin-off report（来源：CnEVPost）
+   应用分析：自研智驾与底盘控制芯片的对外合作和商业化落地，正在改变供应链格局。对于我们在选型车载MCU和满足功能安全要求的芯片时，多了一种本土高性能计算与控制芯片的选择。需要关注其芯片在功能安全等级、温度范围以及嵌入式开发生态上的表现。
+   https://cnevpost.com/2026/12/28/xpeng-external-supply-partnership-chip-unit/?ref=rss
+
+7. Renesas Acquires Aras to Connect Design and Manufacturing Data（来源：Power Electronics News）
+   应用分析：作为主流车载MCU供应商，瑞萨打通PLM和制造数据将有助于提升芯片供应链的透明度和质量追溯能力。在我们的嵌入式软硬件开发和功能安全设计中，元器件生命周期管理、失效模式分析以及芯片原厂的数据支持至关重要。供应链巨头的软件与数据整合，未来有望为我们提供更完整的开发工具链与安全数据支持。
+   https://www.powerelectronicsnews.com/renesas-acquires-aras-to-connect-design-manufacturing-data/</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261229-pm.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261229-pm.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261229-pm.mp3" length="1113696" type="audio/mpeg"/>
+      <pubDate>Mon, 28 Dec 2026 19:22:06 +0000</pubDate>
     </item>
   </channel>
 </rss>
