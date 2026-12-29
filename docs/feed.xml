@@ -13,47 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 29 Dec 2026 16:44:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:41:47 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晚报 · 研发工程师科技早报：聚焦电机控制、汽车智能化与前沿AI</title>
-      <description>各位研发工程师朋友们大家早上好，今天是二零二六年十二月十五日星期一。欢迎收听今天的科技早报，我是你们的技术分析师。今天我们为您精选了七条覆盖AI前沿、汽车智能化和机器人及电机控制领域的重磅资讯。让我们马上进入今天的技术早报。
-
-1. Motor Control, from Humanoids to Automotive（来源：Power Electronics News）
-   应用分析：在实际的EPS产品研发和线控转向架构演进中，人形机器人的高转矩密度伺服电机与控制算法可以为我们提供极具价值的参考。建议在做PMSM永磁同步电机的转矩脉动抑制和无传感器控制策略时，可以借鉴机器人关节在极端动态响应下的模型预测控制或非线性补偿思路，看能否通过软件算法优化来降低硬件成本并提升手感还原度。
-   https://www.powerelectronicsnews.com/motor-control-from-humanoids-to-automotive/
-
-2. CES 2027: EMASS Shows Always-On Edge AI for Battery-Powered Devices（来源：EE Times）
-   应用分析：虽然这是一则面向展会的报道，但它提到的边缘端AI预测性维护极其符合您用AI方法改进控制、故障诊断与预测性维护的方向。在EPS系统或者汽车电子中，我们可以评估是否能在现有的MCU上利用轻量化边缘AI来实时监测电机的轴承磨损、温漂或转子异常，从而在功能安全ISO 26262框架下实现更早的故障诊断与降级策略。
-   https://www.eetimes.com/ces-2027-emass-shows-always-on-edge-ai-for-battery-powered-devices/
-
-3. Volkswagen to Design In-house Chips to Bolster AI, SDV Platforms（来源：EE Times）
-   应用分析：对于做底层控制的工程师而言，车企自研芯片意味着未来我们要针对特定的专用加速指令集或定制化MCU内核来优化控制算法。在进行嵌入式C代码生成和基于MATLAB/Simulink的模型化设计时，需要提前关注这些自研平台对功能安全认证和算力资源的支持，为下一代线控转向控制器做好软硬件架构储备。
-   https://www.eetimes.com/volkswagen-to-design-in-house-chips-to-bolster-ai-sdv-platforms/
-
-4. Dongfeng starts bringing quantum-resistant security to its mass-produced cars（来源：CnEVPost）
-   应用分析：虽然这项技术主要处于网关和通信层，但随着线控转向逐步走向完全去机械连接，控制指令的通讯安全与网络安全等级将和ISO 26262功能安全深度绑定。在进行EPS系统架构设计时，通信链路的加解密耗时和算力开销将直接影响控制回路的实时性，需在MCU选型时评估其处理能力。
-   https://cnevpost.com/2026/12/15/dongfeng-bringing-quantum-resistant-security-mass-produced-cars/
-
-5. Vishay Extends Automotive MLCC Voltage Ratings to 3 kV（来源：Power Electronics News）
-   应用分析：如果您在设计工作电压更高、功率密度更大的新型EPS功率级或使用SiC/GaN器件的电机驱动电路时，这类高耐压、符合AEC-Q200的车规级MLCC是解决逆变器母线侧滤波和EMI抑制的关键硬件。值得在原理图设计和硬件选型阶段进行评估，确保满足高压下的爬电距离和可靠性要求。
-   https://www.powerelectronicsnews.com/vishay-extends-automotive-mlcc-voltage-ratings-to-3-kv/
-
-6. ETA Green Power partners with siliXcon on heavy rare earth-free electric drives（来源：Charged EVs）
-   应用分析：摆脱重稀土可能对PMSM永磁同步电机的磁密和高温退磁特性带来挑战，这反过来对电机的控制策略提出了更高要求。如果您所在的团队未来需要评估无重稀土或低稀土电机方案，必须在FOC算法、弱磁控制以及基于模型的参数辨识上做更多技术储备，以补偿由于材料改变带来的转矩波动和非线性问题。
-   https://chargedevs.com/newswire/eta-green-power-partners-with-silixcon-on-heavy-rare-earth-free-electric-drives/
-
-7. Kodiak AI makes the leap to commercial driverless trucking on public highways（来源：TechCrunch）
-   应用分析：对于致力于线控转向和冗余底盘架构的工程师来说，商用车的全无人驾驶落地对转向系统的安全性、失效安全和失效运行提出了极为苛刻的考验。我们需要重点关注其底盘冗余架构、双路电源以及转向执行器在极端工况下的故障诊断与降级表现，这些都可以作为我们自身在开发高级别自动驾驶底盘时的重要工程标杆。
-   https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261215-pm.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261215-pm.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261215-pm.mp3" length="1857024" type="audio/mpeg"/>
-      <pubDate>Tue, 15 Dec 2026 05:34:49 +0000</pubDate>
-    </item>
     <item>
       <title>晨报 · 研发工程师科技早报：聚焦汽车智能化、机器人关节与AI底层控制技术突破</title>
       <description>各位工程师朋友，大家早上好！今天是星期二。欢迎收听今天的科技早报，我是你们的技术分析师。今天我们重点关注AI前沿、汽车智能化以及机器人这三个方向的硬核技术进展。废话不多说，我们直接进入今天的硬核速递。
@@ -1091,6 +1055,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261230-pm.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261230-pm.mp3" length="1261728" type="audio/mpeg"/>
       <pubDate>Tue, 29 Dec 2026 16:44:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>晨报 · 研发工程师科技早报：聚焦人形机器人关节执行器、大模型边缘部署与智能汽车新动向</title>
+      <description>各位研发工程师朋友们大家好，今天是二零二六年十二月三十日。欢迎收听今天的科技早报，今天我们重点关注AI前沿、汽车智能化和机器人方向的最新技术动态。
+
+1. Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s（来源：Hacker News）
+   应用分析：在汽车电子和机器人本地控制系统中，可以评估该模型的架构与量化方法，用于车内语音交互或本地轻量级推理。对于我们进行自动标定或异常检测的边缘节点，高吞吐量（115T/s）意味着可以实时处理更多控制日志与状态监测数据。
+   https://github.com/simeronAI/marlin
+
+2. High-Current Motor Drives in Compact Humanoid Joints（来源：Power Electronics News）
+   应用分析：可以直接借鉴人形机器人关节高功率密度逆变器的散热设计和热管理策略。在我们的PMSM永磁同步电机控制系统和功率级硬件设计中，当面临更紧凑的控制器空间时，需要重点关注热仿真、功率器件的开关损耗管理以及大电流下的电流采样精度。
+   https://www.powerelectronicsnews.com/high-current-motor-drives-in-compact-humanoid-joints/
+
+3. Enabling Next-Generation Industrial Robotics（来源：EE Times）
+   应用分析：可以关注其中关于高精度位置、电流传感器与先进电机驱动器的集成方案。对于提升EPS系统手感调校中的阻尼、回正以及摩擦补偿精度，工业机器人在运动控制算法和高带宽闭环控制上的工程经验可以直接迁移到我们的FOC矢量控制优化中。
+   https://www.eetimes.com/enabling-next-generation-industrial-robotics/
+
+4. AI Demand Pushes Lead Times for Motion Control Components to 12 Months（来源：EE Times）
+   应用分析：在进行EPS和线控转向系统的硬件架构设计和供应链规划时，必须提前评估关键传感器（如绝对式编码器、旋变）和精密机械件的供应链风险。在系统架构设计阶段就要考虑多源替代方案或国产化替代方案，避免因核心元器件交期过长导致项目延期。
+   https://www.eetimes.com/enabling-next-generation-industrial-robotics/
+
+5. XPeng CEO says humanoid robots could become more profitable than its cars（来源：TechCrunch）
+   应用分析：作为汽车EPS研发工程师，我们的电机控制、FOC算法、无传感器观测器和功能安全（ISO 26262）技术积累，正是人形机器人关节执行器最核心的技术底座。这为技术方向转型或跨领域研发提供了绝佳的战略参考。
+   https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-more-profitable-than-its-cars/
+
+6. Avatr opens pre-orders for flagship T09 SUV, with BEV variant debuting CATL's third-gen Qilin Battery（来源：CnEVPost）
+   应用分析：在进行高端纯电SUV的EPS助力策略与手感调校时，需要适配大电池包带来的整车轴荷与质心变化，针对性地优化助力曲线和回正补偿，确保在不同驾驶模式下都有稳定且线性的路感还原。
+   https://cnevpost.com/2026/12/29/avatr-opens-pre-orders-t09-suv/?ref=rss
+
+7. Dongfeng Honda adopts Voyah playbook and local supply chain under new leadership, breaking from slow JV pace（来源：CnEVPost）
+   应用分析：合资车企向全面新能源和智能驾驶转型时，对线控转向和高性能EPS的需求会急剧加速。我们需要确保基于模型的设计（MATLAB和Simulink代码生成）以及ISO 26262功能安全开发流程的高效落地，以满足主机厂快速迭代的软硬件集成开发节奏。
+   https://cnevpost.com/2026/12/29/dongfeng-honda-adopts-voyah-playbook-under-new-leadership/?ref=rss</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261230-am.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261230-am.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261230-am.mp3" length="1605456" type="audio/mpeg"/>
+      <pubDate>Tue, 29 Dec 2026 22:41:47 +0000</pubDate>
     </item>
   </channel>
 </rss>
