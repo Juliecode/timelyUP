@@ -13,47 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 28 Dec 2026 22:41:29 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 16:44:18 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晨报 · 聚焦汽车电子、电机控制与前沿 AI：研发工程师的硬核技术早报</title>
-      <description>你好，我是你的技术分析师。今天是星期一，我们继续从全球前沿技术源头，为你精选最具工程价值和实操意义的硬核资讯。今天的重点涵盖汽车智能化与电动化、机器人底层控制，以及物理系统建模与 AI 结合的最新进展。作为身处一线的研发工程师，让我们直奔主题，看看这些新技术能不能用、怎么用、值不值得投入。
-
-1. Volkswagen to Design In-house Chips to Bolster AI, SDV Platforms（来源：EE Times）
-   应用分析：对于我们做 EPS 和线控转向底盘控制的工程师来说，主机厂自研芯片意味着未来我们要针对特定架构（如 Lambda 51° 平台）进行底层嵌入式软件适配、功能安全 ISO 26262 协同开发，以及对 MCU 和功率驱动芯片提出定制化的性能需求。我们可以密切关注其对高实时性控制和功能安全冗余设计的要求，提前在软硬件解耦和软件架构上做好准备。
-   https://www.eetimes.com/volkswagen-to-design-in-house-chips-to-bolster-ai-sdv-platforms
-
-2. ETA Green Power partners with siliXcon on heavy rare earth-free electric drives（来源：Charged EVs）
-   应用分析：这直接对应了我们在 PMSM 电机选型和转矩密度优化中的痛点。如果采用无重稀土或少重稀土设计，电机的失磁风险、高温退磁特性会发生变化，这对我们的 FOC 控制策略、弱磁控制算法以及温度观测器提出了更高要求。我们需要评估这类新型电机在转矩脉动和效率上的表现，考虑在控制器软件中加入更先进的补偿算法。
-   https://chargedevs.com/newswire/eta-green-power-partners-with-silixcon-on-heavy-rare-earth-free-electric-drives
-
-3. Vishay Extends Automotive MLCC Voltage Ratings to 3 kV（来源：Power Electronics News）
-   应用分析：在设计 EPS 控制器的功率级电路和母线滤波时，高压、高可靠性的电容选型至关重要。我们可以将这款 3 千伏的车规级 MLCC 纳入硬件选型库，用在逆变桥的吸收回路或母线支撑上，提升系统抗浪涌和电磁兼容（EMC）的能力，特别是在面对 ISO 26262 功能安全和严苛的整车振动环境时。
-   https://www.powerelectronicsnews.com/vishay-extends-automotive-mlcc-voltage-ratings-to-3-kv/
-
-4. Motor Control, from Humanoids to Automotive（来源：Power Electronics News）
-   应用分析：人形机器人和 EPS 电机控制面临完全相同的核心挑战：转矩密度、极低转速下的转矩脉动抑制、NVH 噪声优化以及无传感器位置估计。我们可以直接借鉴人形机器人高动态伺服驱动中的先进算法（如模型预测控制 MPC 或高级滑模观测器），将其移植到我们的 EPS 助力策略和手感调校中，提升路感还原的细腻度。
-   https://www.powerelectronicsnews.com/powerelectronicsnews/motor-control-from-humanoids-to-automotive/
-
-5. Neural Networks for the Representation of Physical Systems: What Do They Learn?（来源：arXiv cs.LG）
-   应用分析：我们在做 EPS 电机温漂补偿和控制器热管理时，经常需要建立准确的物理状态观测模型。这篇文章提醒我们，不能盲目套用 Transformer 或标准 MLP，而应根据物理系统的空间耦合和记忆特征，选择如 FNO 或结构化的时序卷积网络。这可以直接指导我们在 MATLAB/Simulink 中搭建高效、低算力的嵌入式神经网络观测器。
-   https://arxiv.org/abs/2612.17617
-
-6. Physics-Based Machine Learning: Lecture Notes（来源：arXiv cs.LG）
-   应用分析：在进行 EPS 无传感器控制或电机参数在线辨识时，纯数据驱动的神经网络往往缺乏鲁棒性，而 PINN 可以将电机的数学物理方程（如电压平衡方程、磁链方程）直接嵌入损失函数。我们可以参考其中的方法论，在控制器设计中用物理约束来修正神经网络输出，确保模型在边界条件下的安全性和收敛性，非常适合用于模型化设计与算法验证。
-   https://arxiv.org/abs/2612.17513
-
-7. Kodiak AI launches daily driverless freight runs in Texas（来源：The Verge）
-   应用分析：商用车全无人化对底盘执行器的可靠性和功能安全提出了极其苛刻的要求，尤其是转向系统必须具备完善的故障诊断、热备份与安全降级机制。我们可以从其长里程、高负载的运行背景中汲取经验，审视我们当前正在设计的线控转向系统架构，确保冗余通道的切换逻辑和故障诊断覆盖率能够满足最高等级的功能安全标准。
-   https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261215-am.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261215-am.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261215-am.mp3" length="1632096" type="audio/mpeg"/>
-      <pubDate>Mon, 14 Dec 2026 22:41:12 +0000</pubDate>
-    </item>
     <item>
       <title>晚报 · 研发工程师科技早报：聚焦电机控制、汽车智能化与前沿AI</title>
       <description>各位研发工程师朋友们大家早上好，今天是二零二六年十二月十五日星期一。欢迎收听今天的科技早报，我是你们的技术分析师。今天我们为您精选了七条覆盖AI前沿、汽车智能化和机器人及电机控制领域的重磅资讯。让我们马上进入今天的技术早报。
@@ -1091,6 +1055,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261229-am.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261229-am.mp3" length="1872864" type="audio/mpeg"/>
       <pubDate>Mon, 28 Dec 2026 22:41:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>晚报 · 研发工程师早报：聚焦人形机器人关节执行器、高压功率器件、GaN材料与汽车智能化新进展</title>
+      <description>工程师朋友们早上好，今天是二零二六年十二月二十九日，欢迎收听新一期的科技早报。今天我们重点关注机器人与电机控制、汽车智能化及前沿硬件技术的最新动态。接下来进入今日的详细播报。
+
+1. High-Current Motor Drives in Compact Humanoid Joints（来源：Power Electronics News）
+   应用分析：在我们的EPS及线控转向控制器设计中，可以借鉴人形机器人关节在极小空间内集成逆变器和高电流密度的设计思路。重点关注其热管理方案（如三明治结构、先进导热材料）以及在密集发热情况下的FOC控制与PWM开关损耗抑制策略，这对提升P-EPS或DP-EPS的功率密度很有帮助。
+   https://www.powerelectronicsnews.com/high-current-motor-drives-in-compact-humanoid-joints/
+
+2. AI Demand Pushes Lead Times for Motion Control Components to 12 Months（来源：EE Times）
+   应用分析：作为硬件和系统架构工程师，我们在做电机控制方案选型时（例如无传感器控制策略研发或冗余传感器方案），必须高度警惕供应链风险。如果某些高精度绝对式编码器交期恶化，我们需要提前在软件上评估和备好无传感器（Sensorless）观测器算法（如滑模观测器、扩展卡尔曼滤波），作为应对硬件短缺和降本的有效备选方案。
+   https://www.eetimes.com/ai-demand-pushes-lead-times-for-motion-control-components-to-12-months/
+
+3. Mitsubishi Chemical and Japan Steel Works develop 6-inch GaN substrates for power devices（来源：Charged EVs）
+   应用分析：虽然目前汽车EPS多采用硅基MOSFET，但随着线控转向和重载机器人关节对逆变器效率和体积的要求越来越极端，GaN和SiC是必然的发展方向。我们可以关注6英寸GaN衬底量产后对降低功率器件成本的帮助，并在前瞻研发中评估在逆变桥中引入宽禁带器件以减少开关纹波和降低电机高频噪声的可行性。
+   https://chargedevs.com/newswire/mitsubishi-chemical-and-japan-steel-works-develop-6-inch-gan-substrates-for-power-devices/
+
+4. Power Integrations introduces gate driver for 4.5 kV and 6.5 kV IGBTs in rail inverters（来源：Charged EVs）
+   应用分析：虽然4.5千伏和6.5千伏主要用于轨道交通或重型商用车电驱，但其门极驱动板的设计理念（如高绝缘、米勒箝位、短路保护及故障诊断）完全可以借鉴到我们对汽车高压电驱或高可靠性EPS控制器的硬件设计中，特别是在满足ISO 26262功能安全关于功率级故障诊断的需求时。
+   https://chargedevs.com/newswire/power-integrations-introduces-gate-driver-for-4-5-kv-and-6-5-kv-igbts-in-rail-inverters/
+
+5. Renesas Acquires Aras to Connect Design and Manufacturing Data（来源：Power Electronics News）
+   应用分析：我们在使用瑞萨MCU进行EPS控制器软硬件开发时，可以期待其开发工具链与底层芯片特性的深度整合。未来在进行基于模型的开发、代码生成以及功能安全符合性验证时，供应链工具链的打通将有助于减少跨平台数据断层，提高标定和代码生成效率。
+   https://www.powerelectronicsnews.com/renesas-acquires-aras-to-connect-design-and-manufacturing-data/
+
+6. Chaevi to commercialize MCS charging system for heavy-duty EVs（来源：Charged EVs）
+   应用分析：虽然专注于乘用车EPS系统，但重型商用车的电动化和线控转向（Steer-by-Wire）需求正在快速增长。重卡转向系统需要应对更大的轴荷与更高的总线电压环境，MCS系统的推进意味着商用车电网和电源架构的升级，间接推动了高压转向电机的绝缘等级和功率设计标准的提升。
+   https://chargedevs.com/newswire/chaevi-to-commercialize-mcs-charging-system-for-heavy-duty-evs/
+
+7. Dongfeng Honda adopts Voyah playbook and local supply chain under new leadership, breaking from slow JV pace（来源：CnEVPost）
+   应用分析：随着传统合资车企加速转向并引入本土顶尖智驾方案，对底层线控底盘（特别是支持高级别自动驾驶冗余的线控转向Steer-by-Wire）的需求将呈井喷态势。这提醒我们必须加快推进线控转向的冗余架构设计、功能安全（ISO 26262）验证以及手感模拟算法的成熟度，以匹配车企快速落地的整车项目。
+   https://cnevpost.com/2026/12/29/dongfeng-honda-adopt-voyah-playbook-under-new-leadership/</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261230-pm.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261230-pm.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261230-pm.mp3" length="1261728" type="audio/mpeg"/>
+      <pubDate>Tue, 29 Dec 2026 16:44:18 +0000</pubDate>
     </item>
   </channel>
 </rss>
