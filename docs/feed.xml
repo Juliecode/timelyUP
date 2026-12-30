@@ -13,47 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 29 Dec 2026 22:41:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 16:27:02 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晨报 · 研发工程师科技早报：聚焦汽车智能化、机器人关节与AI底层控制技术突破</title>
-      <description>各位工程师朋友，大家早上好！今天是星期二。欢迎收听今天的科技早报，我是你们的技术分析师。今天我们重点关注AI前沿、汽车智能化以及机器人这三个方向的硬核技术进展。废话不多说，我们直接进入今天的硬核速递。
-
-1. TARSBOT and Aptiv Team Up for Factory Floor Embodied AI（来源：IEEE Spectrum）
-   应用分析：能不能用：完全可以作为技术对标和参考。怎么用：我们在做EPS电机控制、转矩脉动抑制以及FOC矢量控制时，可以借鉴其在物理世界（如负载突变、摩擦力矩扰动）下的建模与动态补偿思路。值不值得投入：非常值得关注其底层的电机伺服架构和多轴协同控制方案，这对于未来人形机器人关节执行器和汽车线控转向（Steer-by-Wire）的技术迁移有极高的参考价值。
-   https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots
-
-2. Seres Launches AIROB Brand to Enter Consumer Robotics Market（来源：CnEVPost）
-   应用分析：能不能用：可以直接关注整车厂在机器人关节执行器上的自研或供应链布局。怎么用：车企做机器人通常会复用车载MCU、功率器件、甚至底盘电机的电控技术。我们可以研究其机器人在高动态抓取和力控底盘上的协同逻辑，评估其高功率密度PMSM电机的设计方案。值不值得投入：值得密切关注其对电机控制人才和软硬件架构的需求，这直接关联到汽车底盘和机器人关节的技术融合趋势。
-   https://cnevpost.com/2026/12/15/seres-airob-robotics-brand/
-
-3. Huawei-backed Aito Launches New M7 SUV with Upgraded 800V Platform（来源：CnEVPost）
-   应用分析：能不能用：必须结合800V电气架构来重新评估EPS控制器的硬件设计。怎么用：在进行控制器软硬件设计时，需确保DC/DC降压隔离、电流采样及MOSFET/IGBT功率级满足800V系统下的ISO 26262功能安全与EMC抗扰度要求。值不值得投入：非常值得。全面适配800V高压平台是当前底盘电子硬件迭代的硬性指标，直接影响高压车载电源的抗干扰与故障降级策略。
-   https://cnevpost.com/2026/12/15/aito-launches-new-m7/
-
-4. Nio ES9 Cleared for L3 Autonomous Driving Tests at China's Maximum Highway Speed Limit（来源：CnEVPost）
-   应用分析：能不能用：可以通过L3级测试场景反推EPS的安全设计规范。怎么用：在开发无传感器控制（Sensorless）或双冗余电机控制策略时，必须将高速L3自动驾驶下的突发扰动、路感还原（Road Feel）及转矩脉动抑制做到极致。值不值得投入：高度值得投入。L3放开意味着线控转向（Steer-by-Wire）和高端R-EPS的需求会进入快车道，直接决定了我们在助力策略和手感调校上的技术上限。
-   https://cnevpost.com/2026/12/15/nio-es9-cleared-l3-tests-maximum-highway-speed-limit/
-
-5. Dongfeng Starts Bringing Quantum-Resistant Security to Mass-Produced Cars（来源：CnEVPost）
-   应用分析：能不能用：短期内不直接影响底层的FOC电机控制算法，但对整车网络安全架构有长远影响。怎么用：在设计MCU通信协议栈和Bootloader时，需要关注上层软件架构中加密算法对实时性（Latency）和中断开销的影响，避免安全加密导致控制回路周期变长。值不值得投入：作为系统架构师，需要提前了解抗量子加密对车载嵌入式MCU算力和存储空间带来的额外负担。
-   https://cnevpost.com/2026/12/15/dongfeng-bringing-quantum-resistant-security-mass-produced-cars/
-
-6. Vishay Extends Automotive MLCC Voltage Ratings to 3 kV（来源：CnEVPost）
-   应用分析：能不能用：可以直接用于EPS控制器电源输入级或逆变桥周边的滤波与去耦设计。怎么用：在硬件原理图设计和PCBLayout阶段，利用这些3kV高压MLCC来优化功率级电磁兼容（EMC）和瞬态电压抑制，确保电流采样和功率MOSFET驱动电路在恶劣噪声环境下的稳定性。值不值得投入：硬件工程师和器件选型人员值得重点关注，这直接关系到控制器在车载高压强电环境下的可靠性与安规裕度。
-   https://powerelectronicsnews.com/vishay-extends-automotive-mlcc-voltage-ratings-to-3-kv/
-
-7. Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization（来源：arXiv cs.AI）
-   应用分析：能不能用：在底盘控制核心代码（如FOC状态机、PWM生成）中，绝对不能盲目信任AI生成的底层汇编或优化代码。怎么用：如果使用AI辅助编写或优化嵌入式C代码，必须建立严格的MIL/SIL联合仿真验证与硬件在环（HIL）测试防线，不能仅依赖静态形式化检查工具。值不值得投入：值得高度警惕。底盘控制涉及功能安全（ISO 26262 ASIL D），任何静默编译错误都可能引发灾难性后果，严禁在核心算法上跳过传统的白盒测试与严苛的台架验证。
-   https://arxiv.org/abs/2612.19294</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261216-am.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261216-am.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261216-am.mp3" length="1396368" type="audio/mpeg"/>
-      <pubDate>Tue, 15 Dec 2026 16:04:32 +0000</pubDate>
-    </item>
     <item>
       <title>晚报 · 科技早报：聚焦具身智能与汽车电动化前沿，探讨工程落地新路径</title>
       <description>各位工程师朋友们大家好，今天是二零二六年十二月十六日，欢迎收听今天的科技早报。今天我们重点关注AI前沿、汽车智能化与机器人三大方向的最新动态。人形机器人走进真实的汽车工厂，华为发布升级的八百伏平台，以及多款面向嵌入式与控制系统的AI架构与仿真新进展。接下来让我们逐一深入剖析，看看这些前沿技术对我们的底层研发究竟意味着什么。
@@ -1091,6 +1055,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261230-am.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261230-am.mp3" length="1605456" type="audio/mpeg"/>
       <pubDate>Tue, 29 Dec 2026 22:41:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>晚报 · 研发工程师科技早报：聚焦人形机器人关节驱控、高集成电机驱动与汽车电动化前沿</title>
+      <description>各位研发工程师朋友们大家好，今天是科技早报。今天我们重点关注人形机器人关节驱动、汽车智能化与供应链、以及AI前沿技术的最新进展。废话不多说，让我们直接进入今天的高价值硬核资讯。
+
+1. High-Current Motor Drives in Compact Humanoid Joints（来源：Power Electronics News）
+   应用分析：在我们的P-EPS、R-EPS或人形机器人关节电机控制器设计中，面对高电流与紧凑空间带来的集中发热问题，不能仅仅依靠单纯缩小PCB尺寸。我们需要在功率级布局、MOSFET选型、散热路径优化（如双面散热或导热胶填充）以及损耗分析（开关损耗与导通损耗折衷）上做深度优化。目前非常值得在热仿真和硬件测试中投入精力去解决高功率密度下的热应力问题。
+   https://www.powerelectronicsnews.com/high-current-motor-drives-in-compact-humanoid-joints/
+
+2. XPeng CEO says humanoid robots could become more profitable than its cars（来源：TechCrunch）
+   应用分析：作为从事EPS和电机控制的工程师，我们可以看到汽车供应链的技术外溢效应非常明显。人形机器人的关节伺服电机控制、转矩脉动抑制以及轻量化设计，与我们正在攻关的高端转向执行器技术完全同源。我们可以密切关注这类车企在机器人电机和减速器集成上的工程路线，作为未来技术横向迁移的参考。
+   https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/
+
+3. Enabling Next-Generation Industrial Robotics（来源：EE Times）
+   应用分析：在我们的FOC矢量控制和控制策略开发中，电流和位置采样的精度直接决定了转矩纹波和NVH表现。该技术方向强调的高级电流/位置传感器与高效电机驱动方案，可以直接指导我们评估新型MCU的采样性能、ADC配置以及故障诊断机制，特别是在提升功能安全（ISO 26262）指标时的硬件冗余设计。
+   https://www.eetimes.com/enabling-next-generation-industrial-robotics/
+
+4. Tesla Giga Shanghai rolls off 1 millionth vehicle of 2026, hitting annual milestone for first time（来源：CnEVPost）
+   应用分析：对我们做底层转向系统研发的工程师来说，百万级年产量的背后意味着对供应商零部件（如MCU、功率器件、传感器）的一致性、稳定性和成本控制有着极其苛刻的要求。我们在进行电机控制策略及软件架构设计时，必须充分考虑DFSS（六西格玛设计）和量产鲁棒性，确保算法在不同批次硬件参数微小漂移下依然能稳定工作。
+   https://cnevpost.com/2026/12/30/tesla-giga-shanghai-rolls-off-1-millionth-vehicle-2026/?ref=rss
+
+5. Leapmotor signs 3-year, 100 GWh battery deal with Gotion（来源：CnEVPost）
+   应用分析：从系统层面看，大批量产车的12伏或48伏车载电源网络稳定性，直接影响到EPS电机的瞬态供电能力和弱磁控制时的母线电压波动。我们在设计电机控制器电源输入级保护、瞬态抗扰动以及DC-DC降级策略时，需要将这些宏观的电源平台趋势作为输入边界条件进行考量。
+   https://cnevpost.com/2026/12/30/leapmotor-signs-100-gwh-battery-deal-gotion/?ref=rss
+
+6. China's MIIT inspects supplier payment practices at BYD, Seres, SAIC, Sunwoda, and CALB（来源：CnEVPost）
+   应用分析：在研发过程中，优质的芯片、功率器件和传感器供应商是保证EPS控制器和算法稳定落地的基石。更健康的供应链现金流有助于保障我们在MCU选型、功能安全芯片研发以及小批量台架测试上的资源投入，减少因供应链财务风险带来的项目迭代延误。
+   https://cnevpost.com/2026/12/30/china-miit-inspects-supplier-payment-byd-seres-saic-sunwoda-calb/?ref=rss
+
+7. Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s（来源：Hacker News）
+   应用分析：虽然我们不直接做大语言模型，但边缘侧轻量化AI模型的发展对汽车嵌入式系统有着深远启发。我们可以思考如何将类似的轻量化神经网络模型（或状态观测器）部署到车规级MCU中，用于EPS的在线参数辨识、非线性摩擦补偿或机械故障的预测性维护，在算力受限的嵌入式车端实现AI算法落地。
+   https://github.com/simeronAI/marlin</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261231-pm.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261231-pm.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261231-pm.mp3" length="1359072" type="audio/mpeg"/>
+      <pubDate>Wed, 30 Dec 2026 16:27:02 +0000</pubDate>
     </item>
   </channel>
 </rss>
