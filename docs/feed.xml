@@ -13,47 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 30 Dec 2026 22:41:50 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 16:41:23 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晚报 · 聚焦汽车电子与机器人执行器：前沿控制算法与工程落地早报</title>
-      <description>工程师朋友们大家好，今天是技术早报时间。今天我们从海量资讯中，为你精选了七条覆盖人工智能前沿、汽车智能化与机器人关键技术的硬核内容。我们将重点关注大模型工程化落地、电机驱动与永磁材料、机器人关节测试以及高速数字隔离等与底层研发紧密相关的前沿动态。下面我们直接进入正题。
-
-1. Lucid details Atlas drive unit and Midsize architecture for its next family of EVs（来源：Charged EVs）
-   应用分析：能不能用：虽然我们主攻 EPS 电动助力转向，但电驱总成的热管理、逆变器拓扑以及高压架构设计理念完全互通。怎么用：可以分析其 Atlas 驱动单元在逆变器功率级集成和空间布局上的工程取舍，优化我们自身在 P-EPS 或 DP-EPS 控制器中对功率器件的热设计和电磁兼容布局。值不值得投入：极具参考价值，有助于对标国际先进电驱系统的工程成熟度。
-   https://chargedevs.com/newswire/lucid-details-atlas-drive-unit-and-midsize-architecture-for-next-family-of-evs/
-
-2. Advanced Magnet Lab opens customer qualification of its sintered NdFeB magnets（来源：Charged EVs）
-   应用分析：能不能用：我们无法直接采购该特定供应商，但其材料牌号和性能指标是电机选型的重要对标基准。怎么用：在进行 EPS 用永磁同步电机（PMSM）的转矩密度设计和高温抗退磁仿真时，可将此类先进烧结钕铁硼的剩磁密度和矫顽力参数代入模型，评估电机在极端工况下的转矩输出与退磁风险。值不值得投入：非常值得关注，直接关乎电机转矩密度与成本的平衡。
-   https://chargedevs.com/newswire/advanced-magnet-lab-opens-customer-qualification-of-sintered-ndfeb-magnets/
-
-3. Inside Siemens' humanoid robot tests with PIA Automation and AGIBOT（来源：The Robot Report）
-   应用分析：能不能用：技术底层完全互通，可以直接借鉴其在机器人关节伺服控制、减速比匹配及多轴协同上的误差消除方案。怎么用：在调试 EPS 电机控制的转矩脉动抑制、摩擦补偿以及手感调校时，可以参考人形机器人关节在应对复杂外力扰动时的鲁棒控制策略。值不值得投入：高度推荐作为技术跨界对标的重点方向。
-   https://www.therobotreport.com/inside-siemens-humanoid-robot-tests-with-pia-automation-and-agibot
-
-4. ABB wants AI developers to put its robots to work（来源：The Robot Report）
-   应用分析：能不能用：其“数据采集-模型训练-控制验证”的闭环方法论完全可用于汽车底盘控制的智能化标定。怎么用：在利用 AI 改进 EPS 助力曲线自动标定或转向异常检测时，可以参考其通过标准接口收集底层运动与电流、位置日志的设计模式，构建我们的 Simulink 离线/在线训练管道。值不值得投入：对于探索 AI 辅助控制标定的团队非常值得投入。
-   https://www.therobotreport.com/onncore-robotdriver-let-developers-use-cpp-python-and-ros-2-to-control-abb-robots
-
-5. Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs（来源：EE Times）
-   应用分析：能不能用：车载线控转向（SbW）向更高功能安全等级（ISO 26262 ASIL D）演进时，功率级门极驱动的诊断与保护至关重要。怎么用：研究其铁路级门极驱动的故障诊断、退饱和（desat）保护及抗干扰隔离架构，应用到我们高安全要求的 EPS/SbW 功率板硬件设计中。值不值得投入：适合硬件与功能安全工程师深入研究。
-   https://www.eetimes.com/power-integrations-launches-railway-grade-gate-driver-for-high-voltage-igbts/
-
-6. Differential Pair Routing for Signal Integrity and EMI: A Practical Field Guide for High-Speed PCB Layout（来源：EE Times）
-   应用分析：能不能用：可以直接作为控制器硬件设计的工程检查清单。怎么用：在审查 EPS 控制器 PCB 布局时，严格对标文中关于保持差分对电气对称性、避免阻抗不连续的方法，减少电流和位置采样链路的噪声，降低电磁干扰对 FOC 无传感器观测精度的负面影响。值不值得投入：零成本但高收益的基础工程规范，必须严格执行。
-   https://www.eetimes.com/differential-pair-routing-for-signal-integrity-and-emi-a-practical-field-guide-for-high-speed-pcb-layout/
-
-7. An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification（来源：arXiv cs.AI）
-   应用分析：能不能用：可作为探索大模型辅助 EPS 系统架构设计和参数追溯的理论参考。怎么用：在进行多目标机械结构或电机尺寸初步选型时，借鉴其“每个参数必须携带来源、论证和生命周期状态”的证据约束思想，避免工程设计中的信息断层。值不值得投入：处于前沿探索阶段，适合对智能化研发工具感兴趣的工程师关注。
-   https://arxiv.org/abs/2612.22966</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261217-pm.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261217-pm.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261217-pm.mp3" length="1304208" type="audio/mpeg"/>
-      <pubDate>Wed, 16 Dec 2026 19:05:35 +0000</pubDate>
-    </item>
     <item>
       <title>晨报 · 智驾与执行器前沿速递：从ABB机器人驱动接口到车载驱动与高压栅极驱动解析</title>
       <description>工程师朋友们大家好，欢迎收听今天的技术早报。我是你们的技术分析师。今天我们从全球最新资讯中，精选了最具工程价值的七条内容，涵盖人工智能、汽车智能化以及机器人与电机控制交叉领域。接下来，让我们直奔主题。
@@ -1091,6 +1055,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261231-am.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261231-am.mp3" length="1407024" type="audio/mpeg"/>
       <pubDate>Wed, 30 Dec 2026 22:41:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>晚报 · 研发工程师科技早报：聚焦汽车智能化、机器人与前沿电机控制</title>
+      <description>各位工程师朋友，大家早上好！欢迎收听今天的科技早报。今天是跨年之际，我们将目光聚焦在AI前沿、汽车智能化以及机器人这三大硬核方向。接下来，我们将用七分钟的时间，为您梳理今天最值得关注的行业动态和技术干货。
+
+1. AutoFlight's 2-ton hybrid eVTOL sets world record with 905.6 km single flight（来源：CnEVPost）
+   应用分析：作为EPS及电机研发工程师，我们可以关注其采用的高功率密度电机选型和热管理方案。虽然飞行器电机在过载能力和冗余安全等级上要求更苛刻，但其轻量化设计方法和针对极端工况的转矩控制策略，未来完全可以反哺到高性能线控转向和重型车辆的转向驱动中。
+   https://cnevpost.com/2026/12/31/autoflights-2-ton-hybrid-evtol-sets-record-single-flight/?ref=rss
+
+2. NoMIS Power to develop US manufacturing process for 6.5 kV SiC MOSFETs and JBSFETs（来源：Charged EVs）
+   应用分析：目前我们做EPS控制器功率级多采用低压MOS，但在商用车电转向或大功率工业伺服中，对高压功率器件的需求正在增加。我们要持续跟踪碳化硅器件在开关损耗、dv/dt抑制以及高温特性上的突破，为未来更高电压等级的转向控制器软硬件架构预留技术储备。
+   https://chargedevs.com/newswire/nomis-power-to-develop-us-manufacturing-process-for-6-5-kv-sic-mosfets-and-jbsfets/
+
+3. Geely plans to deploy embodied robot EvaBot in specific scenarios in 2027（来源：CnEVPost）
+   应用分析：机器人关节执行器与我们搞的EPS电机控制在底层技术上高度同源，包括FOC控制、转矩脉动抑制以及位置速度闭环。车企自研机器人能够加速电机控制算法、减速器匹配和功能安全的联合迭代。我们可以关注其关节电机的转矩密度和NVH控制表现，作为未来优化转向手感和回正补偿的横向参考。
+   https://cnevpost.com/2026/12/31/geely-plans-deploy-robot-evabot-specific-scenarios-2027/?ref=rss
+
+4. Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI（来源：The Robot Report）
+   应用分析：我们在做EPS和线控转向时，也面临从算法原型到车规级量产的鸿沟。文章提到的工程落地思维，提醒我们在电机控制策略和故障降级设计中，不能只看理想仿真结果，必须在MIL和HIL测试中充分考虑参数辨识误差、温漂和外部扰动，提升鲁棒性。
+   https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/
+
+5. Li Auto chip business gets $29.85 million follow-on investment, to become non-wholly owned unit（来源：CnEVPost）
+   应用分析：车企自研芯片特别是面向控制的MCU和智驾芯片，意味着未来转向控制器在硬件资源、PWM生成单元、ADC采样同步以及ISO 26262功能安全架构上会有更定制化的方案。我们可以提前思考基于国产或自研MCU的FOC控制算法优化和代码生成适配。
+   https://cnevpost.com/2026/12/31/li-auto-chip-business-gets-follow-on-investment/?ref=rss
+
+6. Xpeng flying car unit Aridge reportedly to cut about 60% of staff after missing mass production goal（来源：CnEVPost）
+   应用分析：这给我们敲响了警钟，在进行线控转向等高安全等级、强法规限制的汽车前沿架构研发时，必须把法规认证周期和功能安全合规风险放在首位。技术先进性必须和项目管理的工程化节点紧密咬合，避免因认证受阻导致研发方向被迫大调整。
+   https://cnevpost.com/2026/12/31/xpeng-aridge-cut-staff-missing-production-goal-report/?ref=rss
+
+7. Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth（来源：EE Times）
+   应用分析：功率芯片和MCU的测试验证是保障EPS和机器人伺服系统功能安全的重要一环。我们可以关注半导体测试设备的最新进展，其在极端工况下的芯片级测试方法，对于我们在台架和硬件在环测试中评估电机控制器的可靠性有借鉴意义。
+   https://www.eetimes.com/teradyne-expands-in-bengaluru-targets-india-chip-testing-and-robotics-growth/</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20270101-pm.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20270101-pm.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20270101-pm.mp3" length="1598256" type="audio/mpeg"/>
+      <pubDate>Thu, 31 Dec 2026 16:41:23 +0000</pubDate>
     </item>
   </channel>
 </rss>
