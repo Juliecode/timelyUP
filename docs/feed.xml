@@ -13,47 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 31 Dec 2026 16:41:23 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:41:26 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晨报 · 智驾与执行器前沿速递：从ABB机器人驱动接口到车载驱动与高压栅极驱动解析</title>
-      <description>工程师朋友们大家好，欢迎收听今天的技术早报。我是你们的技术分析师。今天我们从全球最新资讯中，精选了最具工程价值的七条内容，涵盖人工智能、汽车智能化以及机器人与电机控制交叉领域。接下来，让我们直奔主题。
-
-1. ABB wants AI developers to put its robots to work（来源：The Robot Report）
-   应用分析：能不能用：完全可以用作方法论参考。怎么用：我们可以借鉴其将底层伺服与上层AI算法解耦的思路，在EPS台架测试或Simulink模型化设计中，建立标准的数据采集和控制接口，方便后续引入强化学习或神经网络观测器来优化转矩脉动抑制和手感调校。值不值得投入：很值得花时间研究其软件架构和数据流向，以提升我们的算法验证效率。
-   https://www.therobotreport.com/abb-want-ai-developers-to-put-its-robots-to-work/
-
-2. Lucid details Atlas drive unit and Midsize architecture for its next family of EVs（来源：Charged EVs）
-   应用分析：能不能用：可以作为整车电驱动及高级转向系统架构集成的对标参考。怎么用：分析其电驱动单元在效率、体积和热管理上的设计权衡，观察其如何平衡电机控制性能与成本，这对于我们优化P-EPS或DP-EPS的电机选型与功率级热设计很有启发。值不值得投入：值得作为行业标杆技术追踪。
-   https://chargedevs.com/newswire/lucid-details-atlas-drive-unit-and-midsize-architecture-for-its-next-family-of-evs/
-
-3. Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs（来源：Power Electronics News）
-   应用分析：能不能用：不能直接用于12伏或48伏的EPS控制器，但其高可靠性栅极驱动的设计理念完全可迁移。怎么用：在设计EPS的功率级MOSFET/IGBT驱动电路时，可以参考其隔离、故障诊断、退饱和保护以及ISO 26262功能安全设计思路。值不值得投入：值得硬件设计工程师深入研读其规格书。
-   https://www.powerelectronicsnews.com/power-integrations-launches-railway-grade-gate-driver-for-high-voltage-igbts/
-
-4. TDK launches four-line power EMC filters for EV charging and motor drives（来源：Charged EVs）
-   应用分析：能不能用：可以在控制器硬件设计和台架测试阶段参考其滤波拓扑。怎么用：在FOC控制中，PWM开关频率往往会带来严重的传导和辐射骚扰。我们可以参考该滤波器的设计原理，优化EPS控制器硬件的PCB布线、共模电感选型以及滤波器布局，解决NVH和EMC超标问题。值不值得投入：非常值得，EMC是EPS硬件落地的关键难点。
-   https://chargedevs.com/newswire/tdk-launches-four-line-power-emc-filters-for-ev-charging-and-motor-drives/
-
-5. Advanced Magnet Lab opens customer qualification of its sintered NdFeB magnets（来源：Charged EVs）
-   应用分析：能不能用：作为供应链和材料选型的前沿信息。怎么用：关注新型烧结钕铁硼磁体的矫顽力和温度系数，评估其在高温和极端工况下对永磁同步电机转矩输出稳定性的提升，从而在电机选型和弱磁控制策略中进行针对性补偿。值不值得投入：建议技术团队的电机专家保持常规关注。
-   https://chargedevs.com/newswire/advanced-magnet-lab-opens-customer-qualification-of-sintered-ndfeb-magnets/
-
-6. Deep Latent State Propagation for Autoregressive Transformers（来源：arXiv cs.LG）
-   应用分析：能不能用：属于前沿AI架构，不能直接部署在车载MCU上，但算法思想高度相关。怎么用：可以将其作为一种思维启发，探索能否将这种连续潜在状态传播的数学结构引入到非线性系统的状态观测器设计中，用数据驱动方法提升电机无传感器控制的精度。值不值得投入：适合对AI与控制交叉方向感兴趣的工程师进行学术探索。
-   https://arxiv.org/abs/2612.23076
-
-7. B-PAC: Training Ten Million Logic Gates Without Real Numbers（来源：arXiv cs.LG）
-   应用分析：能不能用：在资源极度受限的车规级MCU上实现超高速逻辑推理时具有极高潜力。怎么用：如果未来我们需要在低成本MCU上部署极简的故障诊断或控制逻辑，可以借鉴这种免乘法器的位操作思想，降低硬件算力开销。值不值得投入：作为长期的底层算法储备可以适当了解。
-   https://arxiv.org/abs/2612.23184</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261217-am.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261217-am.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261217-am.mp3" length="999936" type="audio/mpeg"/>
-      <pubDate>Wed, 16 Dec 2026 22:41:15 +0000</pubDate>
-    </item>
     <item>
       <title>晚报 · 科技早报：聚焦汽车智能化、机器人与AI控制前沿</title>
       <description>各位研发工程师朋友们大家早上好，今天是星期四，欢迎收听今天的科技早报。今天我们重点关注汽车智能化、机器人以及前沿AI控制交叉领域的最新动态，共有七条重磅资讯带给大家，让我们直接进入正题。
@@ -1091,6 +1055,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20270101-pm.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20270101-pm.mp3" length="1598256" type="audio/mpeg"/>
       <pubDate>Thu, 31 Dec 2026 16:41:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>晨报 · 研发工程师科技早报：聚焦电动化、底层控制与具身智能前沿</title>
+      <description>各位研发工程师朋友们大家好，今天是二零二六年十二月三十一日，欢迎收听今天的科技早报。今天我们将重点关注汽车智能化、机器人执行器以及底层芯片与控制策略的最新动态。话不多说，让我们开启今天的技术干货。
+
+1. CATL-backed AutoFlight's 2-ton hybrid eVTOL sets world record with 905.6 km single flight（来源：CnEVPost）
+   应用分析：能不能用：电池级的高能量密度和热管理方案可用于高性能电驱动参考。怎么用：关注其混动系统的功率分配策略和热失效防护，特别是大电流放电下的温升控制，能为我们的永磁同步电机控制系统的热保护和降级策略提供工程对标。值不值得投入：值得跟踪其电池包与能量管理系统的架构设计。
+   https://cnevpost.com/2026/12/31/autoflights-2-ton-hybrid-evtol-sets-record-single-flight/?ref=rss
+
+2. Bourns extends AEC-Q component option to more SSD Series digital current sensors（来源：Charged EVs）
+   应用分析：能不能用：完全可以直接用于EPS控制器的电流采样链设计。怎么用：其数字总线输出（如CANbus/RS485）和车载级认证，适合用于冗余电流采样通道或线控转向系统的多节点架构，能有效降低抗干扰设计成本。值不值得投入：在硬件选型和原理图设计阶段强烈建议直接引入评估。
+   https://chargedevs.com/newswire/bourns-extends-aec-q-component-option-to-more-ssd-series-digital-current-sensors/
+
+3. NoMIS Power to develop US manufacturing process for 6.5 kV SiC MOSFETs and JBSFETs（来源：Charged EVs）
+   应用分析：能不能用：6.5千伏的超高压器件虽然主要面向轨道交通或电网，但其底层碳化硅制造工艺的进步将加速车规级低压碳化硅MOSFET的成本下降和性能提升。怎么用：在下一代高压平台（如800V及以上）的EPS逆变器或大功率转向控制器功率级设计中，可以提前关注SiC器件在高速FOC控制下的开关损耗与dv/dt抑制。值不值得投入：适合作为技术预研储备。
+   https://chargedevs.com/newswire/nomis-power-to-develop-us-manufacturing-process-for-6-5-kv-sic-mosfets-and-jsbsfets/
+
+4. Geely plans to deploy embodied robot EvaBot in specific scenarios in 2027（来源：CnEVPost）
+   应用分析：能不能用：其底层伺服控制、多关节协调和状态观测算法可与汽车底盘控制技术互通。怎么用：我们可以借鉴车企在具身智能上的多自由度协同控制、减速器与电机一体化设计经验，反哺汽车转向执行器（如R-EPS或Steer-by-Wire执行机构）的轻量化与高转矩密度设计。值不值得投入：值得密切关注其工程落地中的可靠性表现。
+   https://cnevpost.com/2027/12/31/geely-plans-deploy-robot-evabot-specific-scenarios-2027/?ref=rss
+
+5. Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI（来源：The Robot Report）
+   应用分析：能不能用：不能直接套用，但其将算法从演示（90%）推向高可靠量产（99.9%）的工程方法论完全一致。怎么用：在利用AI或数据驱动方法改进EPS手感调校、自动标定或故障诊断时，必须建立严苛的HIL台架测试和功能安全兜底机制，解决传统AI黑盒的鲁棒性问题。值不值得投入：值得在团队的研发流程和验证体系中借鉴。
+   https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/
+
+6. Li Auto chip business gets $29.85 million follow-on investment, to become non-wholly owned unit（来源：CnEVPost）
+   应用分析：能不能用：作为上游算法和控制工程师，需关注自研芯片生态带来的软硬件协同变化。怎么用：在进行控制器软件架构设计时，要预留好基于国产或自研MCU的接口层与模型代码生成适配能力（如基于Simulink的定制化Code Generation目标文件），确保算法的可移植性。值不值得投入：需紧跟整车厂供应链及芯片平台化趋势。
+   https://cnevpost.com/2026/12/31/li-auto-chip-business-gets-follow-on-investment/?ref=rss
+
+7. Xpeng flying car unit Aridge reportedly to cut about 60% of staff after missing mass production goal（来源：CnEVPost）
+   应用分析：能不能用：无需直接投入该业务，但其教训值得深思。怎么用：在推进线控转向或前沿冗余转向架构开发时，必须充分预留功能安全认证（ISO 26262）和法规准入的时间冗余，避免因技术成熟度与合规脱节导致项目延期。值不值得投入：作为风险管控的反面教材进行内部复盘。
+   https://cnevpost.com/2026/12/31/xpeng-aridge-cut-staff-missing-production-goal-report/?ref=rss</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20270101-am.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20270101-am.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20270101-am.mp3" length="1662768" type="audio/mpeg"/>
+      <pubDate>Thu, 31 Dec 2026 22:41:26 +0000</pubDate>
     </item>
   </channel>
 </rss>
