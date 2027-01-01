@@ -13,47 +13,11 @@
       <link>https://Juliecode.github.io/timelyUP/feed.xml</link>
     </image>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 01 Jan 2027 16:53:55 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 22:41:06 +0000</lastBuildDate>
     <itunes:author>TimelyUP</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://Juliecode.github.io/timelyUP/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <item>
-      <title>晨报 · 研发工程师科技早报：聚焦汽车转向、电机驱动与具身智能前沿</title>
-      <description>各位研发工程师朋友们大家好，欢迎收听今天的科技早报。我是你们的技术分析师。今天我们为您精选了来自汽车智能化、机器人与AI前沿的7条核心资讯，重点关注线控转向、电池架构、以及面向底层控制与具身智能的技术突破。让我们直奔主题。
-
-1. Nio to debut new steering tech on next-gen ET5T with longer wheelbase but tighter turning radius（来源：CnEVPost）
-   应用分析：对于我们从事EPS和线控转向架构开发的工程师来说，这意味着大角度、可变传动比（VGR）以及后轮主动转向的协同控制需求正在成为主流。我们需要在控制策略中重点攻克大转向角下的转矩叠加、回正力矩补偿以及冗余失效时的降级安全策略。
-   https://cnevpost.com/2026/12/17/nio-to-debut-new-steering-tech-next-gen-et5t/
-
-2. Changan’s next-generation electric vehicle features NXP’s software-free battery pack architecture（来源：Charged EVs）
-   应用分析：在我们的底盘域控开发中，电机控制器（Inverter/EPS）与BMS的通讯和功能安全（ISO 26262）至关重要。这种硬件解耦的设计理念可以给我们启发：如何在底层功率级与上层控制软件之间实现更彻底的解耦，从而降低底层MCU的软件负担，并提升故障诊断的模块化和鲁棒性。
-   https://chargedevs.com/newswire/changans-next-generation-electric-vehicle-features-nxps-software-free-battery-pack-architecture/
-
-3. Industrial-Grade Visual Odometry: Tightly Coupled Encoder Fusion in cuVSLAM（来源：arXiv cs.RO）
-   应用分析：对我们做底盘控制和车辆状态估计的工程师而言，轮速传感器的精确建模和多传感器融合（如结合惯导与轮速）是实现无传感器估计或车辆侧向动力学观测的基础。文中紧耦合的处理方式可以直接借鉴到我们对车辆行驶状态、打滑检测及状态观测器的设计中。
-   https://arxiv.org/abs/2612.25196
-
-4. Seres' robotics brand AIROB unveils first consumer product Brio as 'all-around physical AI assistant'（来源：CnEVPost）
-   应用分析：轮腿式机器人的关节执行器与汽车转向、线控底盘的电机控制技术高度同源。我们可以关注这类新型机器人执行器在PMSM电机控制、转矩脉动抑制以及高功率密度设计方面的工程实现，这些技术能够互相迁移到我们的P-EPS或R-EPS高性能电机控制方案中。
-   https://cnevpost.com/2026/12/17/seres-robotics-brand-airob-unveils-brio/
-
-5. AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics（来源：arXiv cs.AI）
-   应用分析：在EPS电机的电磁仿真（如转子槽配合、永磁体排布）和结构热分析中，我们常常需要进行大量有限元仿真迭代。我们可以将这种Agent驱动的仿真优化闭环引入到设计流程中，用来自动寻找满足转矩密度、NVH和温升约束的最优电机结构参数。
-   https://arxiv.org/abs/2612.25217
-
-6. Ad hoc Protocols with Code-as-Policy for Decentralized Multi-Robot Control（来源：arXiv cs.RO）
-   应用分析：在分布式车辆动力学控制或多电机协同驱动（如多轴转向、轮毂电机协同）中，各节点之间的实时通信与底层控制策略至关重要。虽然不能直接让LLM在线运行在车规级MCU上，但其通过自然语言或高阶逻辑生成并固化控制协议的思想，可用于多ECU协同仿真和离线代码生成工作流。
-   https://arxiv.org/abs/2612.25186
-
-7. Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization（来源：arXiv cs.AI）
-   应用分析：在汽车电子芯片（如用于EPS控制器的功率MOSFET或专用MCU外设驱动开发）的底层设计和仿真中，参数标定和脚本编写工作量巨大。我们可以尝试引入这类模板化编码Agent，来自动化处理仿真脚本编写、批量参数扫描和错误排查，提升底层嵌入式软硬件协同设计的效率。
-   https://arxiv.org/abs/2612.25247</description>
-      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20261218-am.mp3</guid>
-      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20261218-am.vtt" type="text/vtt"/>
-      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20261218-am.mp3" length="1575072" type="audio/mpeg"/>
-      <pubDate>Thu, 17 Dec 2026 22:41:58 +0000</pubDate>
-    </item>
     <item>
       <title>晚报 · 智驾与执行器前沿速递：从软硬件解耦到机器人关节控制迁移</title>
       <description>工程师朋友们大家好，欢迎收听今天的科技早报。我是你们的技术分析师。今天我们为您精选了 7 条来自 AI 前沿、汽车智能化与机器人方向的核心资讯，聚焦底层控制、软硬件解耦与前沿算法，帮助大家把技术趋势转化为务实的工程方案。让我们马上开始。
@@ -1092,6 +1056,42 @@
       <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20270102-pm.vtt" type="text/vtt"/>
       <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20270102-pm.mp3" length="1414512" type="audio/mpeg"/>
       <pubDate>Fri, 01 Jan 2027 16:53:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>晨报 · 智驾与机器人执行器专场：从人形机器人关节驱动到汽车底盘电控前沿</title>
+      <description>你好，欢迎收听今天的科技早报。我是你的技术分析师。今天是二零二七年一月二日。新年伊始，各家车企交出了二零二六年终极交付答卷，物理人工智能与机器人关节驱动技术也迎来了新的进展。今天我们精选了七条高度契合汽车底盘、电机控制与机器人执行器的硬核资讯，来看看这些前沿动态对我们的日常研发有哪些切实的参考价值。
+
+1. Photonics in WBG Semiconductor Processing, High-Current Motor Drives for Compact Humanoid Joints, Power Density and Robustness in Flying Capacitor Multilevel Converters: Power Electronics Week Insights（来源：Power Electronics News）
+   应用分析：对于我们正在攻关的紧凑型电机控制器和高转矩密度永磁同步电机驱动，可以借鉴其在紧凑关节空间内实现高电流驱动的拓扑结构与热设计思路，特别是在功率器件选型和高开关频率下的热管理上很有参考价值。
+   https://www.powerelectronicsnews.com/photonics-in-wbg-semiconductor-processing-high-current-motor-drives-for-compact-humanoid-joints-power-density-and-robustness-in-flying-capacitor-multilevel-converters-power-electronics-week-insight/
+
+2. Nio CEO warns of harsher 2027 competition in New Year letter, calls smart EVs largest physical AI product（来源：CnEVPost）
+   应用分析：在我们的EPS和线控转向研发中，不能只局限于传统的闭环控制算法，必须思考如何将AI和数据驱动方法（如神经网络观测器、自动标定）深度融入到助力策略、路感还原和故障诊断中，以应对整车厂对智能底盘不断升级的性能要求。
+   https://cnevpost.com/2027/01/01/nio-ceo-harsher-2027-competition-evs-physical-ai/?ref=rss
+
+3. Bourns extends AEC-Q component option to more SSD Series digital current sensors（来源：Charged EVs）
+   应用分析：电流采样是FOC矢量控制和电机转矩精度控制的命脉。这款车规级数字电流传感器提供了CANbus和RS485总线接口，非常适合我们在分布式驱动、线控转向冗余采样或高精度台架测试中，用来减少线束、提升抗干扰能力并满足功能安全要求。
+   https://chargedevs.com/newswire/bourns-extends-aec-q-component-option-to-more-ssd-series-digital-current-sensors/
+
+4. Amorim’s ETP058 cork composite for EV battery spacers earns UL 94 V-0 certification（来源：Charged EVs）
+   应用分析：虽然主要面向电池包，但这种轻量化、具备优异隔热与阻燃特性的复合材料，对我们在设计高功率密度EPS电机控制器外壳、减震垫或应对严格的热管理与NVH隔离时提供了新的材料选择。
+   https://chargedevs.com/newswire/amorims-etp058-cork-composite-for-ev-battery-spacers-earns-ul-94-v-0-certification/
+
+5. Physical AI’s big year came with warning signs of a possible slowdown（来源：Ars Technica）
+   应用分析：我们在尝试将前沿的机器人控制算法和AI技术迁移到汽车EPS和线控转向系统时，必须清醒认识到车规级功能安全、可靠性和成本的严苛约束，避免过度追求炫酷的AI模型而忽视了嵌入式硬件的算力极限与鲁棒性。
+   https://arstechnica.com/ai/2021/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/
+
+6. Detecting speech without AI in just 18 KiB of C（来源：Hacker News）
+   应用分析：对我们来说，在资源受限的汽车MCU（如微控制器算力紧张、RAM有限）上实现复杂的电机状态监测、振动异常检测或故障诊断时，这种不依赖庞大AI模型、纯靠底层C语言和巧妙数字信号处理的方法，非常值得借鉴用于开发轻量级的故障诊断与降级算法。
+   https://arxiv.org/abs/2612.49265
+
+7. SPACs are back, and robot makers are lining up to use them（来源：TechCrunch）
+   应用分析：资本涌入机器人和智能底盘赛道，意味着行业对高性能伺服电机、一体化关节和线控转向核心零部件的需求将持续爆发，这也为我们在技术选型和职业发展上坚守底层电控技术提供了强劲的市场信心。
+   https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/</description>
+      <guid isPermaLink="false">https://Juliecode.github.io/timelyUP/episodes/episode-20270102-am.mp3</guid>
+      <podcast:transcript url="https://Juliecode.github.io/timelyUP/episodes/episode-20270102-am.vtt" type="text/vtt"/>
+      <enclosure url="https://Juliecode.github.io/timelyUP/episodes/episode-20270102-am.mp3" length="1400256" type="audio/mpeg"/>
+      <pubDate>Fri, 01 Jan 2027 22:41:06 +0000</pubDate>
     </item>
   </channel>
 </rss>
